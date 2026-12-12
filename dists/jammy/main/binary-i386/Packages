@@ -38,37 +38,37 @@ Description: DiepXuan Microsoft APT repository setup
 
 Package: lar
 Source: diepxuan
-Version: 5.8.7+ubuntu~22.04
+Version: 5.8.8+ubuntu~22.04
 Architecture: all
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
-Installed-Size: 11
+Installed-Size: 12
 Depends: ductn-lar
 Homepage: https://ppa.diepxuan.com
 Priority: optional
 Section: devel
-Filename: pool/main/d/diepxuan/lar_5.8.7+ubuntu~22.04_all.deb
-Size: 4406
-SHA256: cd1f9738014843aa84c297e499d0773f7edede305336c72c9407c8cdb44e3608
-SHA1: ecf21f004e252ca6b1e7cecb9d94d2de8cbb4607
-MD5sum: 5d16dd7c07791fcd0ef0337ade968ca7
+Filename: pool/main/d/diepxuan/lar_5.8.8+ubuntu~22.04_all.deb
+Size: 5178
+SHA256: e7ffe3bf663ba817189274b70f02fcc5cff87bdb665cad77b4e4e655d91645ab
+SHA1: 5eeb0f97d704d24bd1cb57183b97e343a7f56ac6
+MD5sum: f36488785c8a70fada1704379cf8a7f7
 Description: Transitional package for ductn-lar
  This package safely migrates existing lar installations to ductn-lar.
 
 Package: m2
 Source: diepxuan
-Version: 5.8.7+ubuntu~22.04
+Version: 5.8.8+ubuntu~22.04
 Architecture: all
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
-Installed-Size: 11
+Installed-Size: 12
 Depends: ductn-m2
 Homepage: https://ppa.diepxuan.com
 Priority: optional
 Section: devel
-Filename: pool/main/d/diepxuan/m2_5.8.7+ubuntu~22.04_all.deb
-Size: 4404
-SHA256: 882281881378d049e6253a2ed7d572a7136a1e39826a158c94fd7a831edc8ce2
-SHA1: 66c57eafc4ee0afedea4cb9966de9991ebdda2b4
-MD5sum: d89a809a5a1c6212d1d3e1e12332b8d1
+Filename: pool/main/d/diepxuan/m2_5.8.8+ubuntu~22.04_all.deb
+Size: 5176
+SHA256: e01b40ccf3fdff61deab24512ad39494bdfef21e552aa3b5076a74386b56156d
+SHA1: 7859ee2d7a69c4a759c8e2579152d63c18a76cab
+MD5sum: 7d435dd090d59a3f37af893b2c92c443
 Description: Transitional package for ductn-m2
  This package safely migrates existing m2 installations to ductn-m2.
 
