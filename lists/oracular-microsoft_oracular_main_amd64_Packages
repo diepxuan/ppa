@@ -240,6 +240,22 @@ SHA256: 19437d4d677ca574ca053772f7a9df47030f1ceab722335d15f7b95ce57d5653
 Size: 161887502
 Filename: pool/main/m/mdatp/mdatp_101.26091.0003_amd64.deb
 
+Package: mdatp
+Version: 101.26102.0001
+Architecture: amd64
+Section: devel
+Priority: optional
+Installed-Size: 419490
+Maintainer: Microsoft Defender Group <mdatplinuxpackages@microsoft.com>
+Description: Microsoft Defender (Production)
+   Microsoft Defender is a complete endpoint
+  security solution. It delivers preventative protection, post-breach
+ detection, automated investigation, and response.
+Depends: libc6 (>= 2.17), iptables
+SHA256: 455df6f4f38b89c1b443c4153d55532a7e4c5a6b4138729a808b42b7633f2e3e
+Size: 155047474
+Filename: pool/main/m/mdatp/mdatp_101.26102.0001_amd64.deb
+
 Package: aadsshlogin-selinux
 Version: 1.0.033220001
 Architecture: amd64

@@ -214,6 +214,22 @@ SHA256: 14d31ea76b8ed5f1283333fe28c3bc5fa139f9d9adf2e17afd399a0066a80d7c
 Size: 2218
 Filename: pool/main/a/aadsshlogin-selinux/aadsshlogin-selinux_1.0.030830001_amd64.deb
 
+Package: mdatp
+Version: 101.26102.0001
+Architecture: amd64
+Section: devel
+Priority: optional
+Installed-Size: 419490
+Maintainer: Microsoft Defender Group <mdatplinuxpackages@microsoft.com>
+Description: Microsoft Defender (Production)
+   Microsoft Defender is a complete endpoint
+  security solution. It delivers preventative protection, post-breach
+ detection, automated investigation, and response.
+Depends: libc6 (>= 2.17), iptables
+SHA256: 455df6f4f38b89c1b443c4153d55532a7e4c5a6b4138729a808b42b7633f2e3e
+Size: 155047474
+Filename: pool/main/m/mdatp/mdatp_101.26102.0001_amd64.deb
+
 Package: aadsshlogin-selinux
 Version: 1.0.031620001
 Architecture: amd64
@@ -345,6 +361,23 @@ License: MIT
 SHA256: 8371ee8e5c103ce0ec850dea0dc6988b4e6679b8b5dc1f51731cd22097ae585f
 Size: 2854222
 Filename: pool/main/libm/libmsquic/libmsquic_2.4.17_amd64.deb
+
+Package: libmsquic
+Version: 2.6.5
+Architecture: amd64
+Section: default
+Priority: optional
+Maintainer: Microsoft QUIC Team <quicdev@microsoft.com>
+Description: Microsoft implementation of the IETF QUIC protocol
+Homepage: https://github.com/microsoft/msquic
+Conflicts: libmsquic-debug
+Depends: libssl3t64, libnuma1
+Provides: libmsquic
+Vendor: Microsoft
+License: MIT
+SHA256: b28f00c7816375ef1983f48883ed9cdff74fa6f7504756fb85d7b8be48d24cc5
+Size: 2888934
+Filename: pool/main/libm/libmsquic/libmsquic_2.6.5_amd64.deb
 
 Package: libmsquic
 Version: 2.5.11
@@ -694,6 +727,23 @@ Pre-Depends: grep, sed
 SHA256: bdf33b5724cd3d7824ac74e12342e69d61bcce516dc889d5f39d47ce612d68e8
 Size: 330984
 Filename: pool/main/a/aadsshlogin/aadsshlogin_1.0.030600001_amd64.deb
+
+Package: libmsquic
+Version: 2.5.14
+Architecture: amd64
+Section: default
+Priority: optional
+Maintainer: Microsoft QUIC Team <quicdev@microsoft.com>
+Description: Microsoft implementation of the IETF QUIC protocol
+Homepage: https://github.com/microsoft/msquic
+Conflicts: libmsquic-debug
+Depends: libssl3t64, libnuma1, libxdp1, libnl-route-3-200
+Provides: libmsquic
+Vendor: Microsoft
+License: MIT
+SHA256: 074688ec37ccad97f7988ca23716ab18139db5bc99c58cfe1ed53c2c75b0de20
+Size: 2949618
+Filename: pool/main/libm/libmsquic/libmsquic_2.5.14_amd64.deb
 
 Package: mdatp
 Version: 101.26072.0005

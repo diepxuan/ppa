@@ -3176,6 +3176,23 @@ SHA256: c50a6d720eb317297a5915f1246f50239f4aaa98208436cbde53f5c7a9d29110
 Size: 2796
 Filename: pool/main/d/dotnet-runtime-deps-6.0/dotnet-runtime-deps-6.0.15-x64.deb
 
+Package: msopenjdk-11
+Version: 11.0.33.1-2
+Architecture: amd64
+Section: java
+Priority: optional
+Installed-Size: 329045
+Maintainer: Microsoft Package Maintainers <openjdk@microsoft.com>
+Description: Microsoft Build of OpenJDK 11
+ Microsoft Build of OpenJDK is an OpenJDK-based development environment to create
+ applications and components using the Java programming language.
+Depends: ca-certificates, java-common, libc6, zlib1g
+Recommends: libasound2, libx11-6, libfontconfig1, libfreetype6, libxext6, libxi6, libxrender1, libxtst6, fonts-dejavu-core, fonts-dejavu-extra
+Provides: java-compiler, java-runtime, java-runtime-headless, java-sdk, java-sdk-headless, java10-runtime, java10-runtime-headless, java10-sdk, java10-sdk-headless, java11-runtime, java11-runtime-headless, java11-sdk, java11-sdk-headless, java2-runtime, java2-runtime-headless, java2-sdk, java2-sdk-headless, java5-runtime, java5-runtime-headless, java5-sdk, java5-sdk-headless, java6-runtime, java6-runtime-headless, java6-sdk, java6-sdk-headless, java7-runtime, java7-runtime-headless, java7-sdk, java7-sdk-headless, java8-runtime, java8-runtime-headless, java8-sdk, java8-sdk-headless, java9-runtime, java9-runtime-headless, java9-sdk, java9-sdk-headless
+SHA256: c650229daff7c096050c869ac3c3497192cab32d4fc61c81adade74e90f5d1a7
+Size: 169043238
+Filename: pool/main/m/msopenjdk-11/msopenjdk-11_11.0.33.1-2_amd64.deb
+
 Package: moby-buildx
 Version: 0.32.0-debian11u1
 Architecture: amd64
@@ -4916,6 +4933,20 @@ Replaces: docker, docker-ce, docker-ee, docker-engine, docker-engine-cs, docker.
 SHA256: dd35432e8a5639f73d62afa835fb992a869e553a6ab22436d394214c1b9c3b8c
 Size: 21401718
 Filename: pool/main/m/moby-containerd/moby-containerd_2.2.2-debian11u1_amd64.deb
+
+Package: jaz
+Version: 1.0.8
+Architecture: amd64
+Section: default
+Priority: extra
+Installed-Size: 12848
+Maintainer: Microsoft Build of OpenJDK Team <openjdk-support@microsoft.com>
+Description: Azure Command Launcher for Java is a lightweight utility that simplifies how Java developers launch their applications on Azure.
+Homepage: https://learn.microsoft.com/java/jaz/overview
+License: EULA
+SHA256: 74cc879171eee631de5fff6ec88d928e31a3bd2999043948b35396ff42098d65
+Size: 5350074
+Filename: pool/main/j/jaz/jaz_1.0.8_amd64.deb
 
 Package: moby-containerd
 Version: 2.0.11-debian11u2
@@ -12982,6 +13013,21 @@ SHA256: 1e9ce788f3a2ecb67ebf252e3b03a15907fe76fd0e9679d24552c185e8e96c15
 Size: 3508078
 Filename: pool/main/d/dotnet-apphost-pack-8.0/dotnet-apphost-pack-8.0_8.0.0-1_amd64.deb
 
+Package: powershell
+Version: 7.6.11-1.deb
+Architecture: amd64
+Section: shells
+Priority: optional
+Installed-Size: 174006
+Maintainer: PowerShell Team <PowerShellTeam@hotmail.com>
+Description: PowerShell is an automation and configuration management platform.
+ It consists of a cross-platform command-line shell and associated scripting language.
+Homepage: https://microsoft.com/powershell
+Depends: libc6, libgcc1, libgssapi-krb5-2, libstdc++6, zlib1g, libicu106|libicu105|libicu104|libicu103|libicu102|libicu101|libicu100|libicu99|libicu98|libicu97|libicu96|libicu95|libicu94|libicu93|libicu92|libicu91|libicu90|libicu89|libicu88|libicu87|libicu86|libicu85|libicu84|libicu83|libicu82|libicu81|libicu80|libicu79|libicu78|libicu77|libicu76|libicu75|libicu74|libicu73|libicu72|libicu71|libicu70|libicu69|libicu68|libicu67|libicu66|libicu65|libicu64|libicu63|libicu62|libicu61|libicu60, libssl3|libssl1.1|libssl1.0.2|libssl1.0.0
+SHA256: dba28fb5352c8f4a305ef5bdcbfac321419adb11183197e8a33b5aaf0b75c6e2
+Size: 54060294
+Filename: pool/main/p/powershell/powershell_7.6.11-1.deb_amd64.deb
+
 Package: dotnet-apphost-pack-6.0
 Version: 6.0.35-1
 Architecture: amd64
@@ -13980,6 +14026,22 @@ Depends: aspnetcore-targeting-pack-7.0 (>= 7.0.11), netstandard-targeting-pack-2
 SHA256: 14819de0322cdb8b9c824ad59523ff57988c1d0bbb84c34e8d76e39797c1dbc8
 Size: 96633586
 Filename: pool/main/d/dotnet-sdk-7.0/dotnet-sdk-7.0_7.0.308-1_amd64.deb
+
+Package: dsc-preview
+Version: 3.4.0-preview.5
+Architecture: amd64
+Section: utils
+Priority: optional
+Maintainer: Microsoft Corporation
+Description: DesiredStateConfiguration v3
+ DSCv3 is the latest iteration of Microsoft's Desired State Configuration
+ platform. DSCv3 is an open source command line application that abstracts
+ the management of software components declaratively and idempotently.
+ DSCv3 runs on Linux, macOS, and Windows without any external dependencies.
+Homepage: https://github.com/PowerShell/DSC
+SHA256: e23efe03398ce37c1d86c83b87208a6ae6d8a1c25395b61f0743bfa0bd27292d
+Size: 9118414
+Filename: pool/main/d/dsc-preview/dsc-preview_3.4.0-preview.5_amd64.deb
 
 Package: azcmagent
 Version: 1.34.02440.1130
@@ -16085,6 +16147,22 @@ SHA256: 5e73956aa56a60e1e89549e0d33fdfa6614b64234632baabb4a5c89076b61b70
 Size: 78676286
 Filename: pool/main/d/dotnet-sdk-6.0/dotnet-sdk-6.0.114-x64.deb
 
+Package: mdatp
+Version: 101.26102.0001
+Architecture: amd64
+Section: devel
+Priority: optional
+Installed-Size: 419490
+Maintainer: Microsoft Defender Group <mdatplinuxpackages@microsoft.com>
+Description: Microsoft Defender (Production)
+   Microsoft Defender is a complete endpoint
+  security solution. It delivers preventative protection, post-breach
+ detection, automated investigation, and response.
+Depends: libc6 (>= 2.17), iptables
+SHA256: 455df6f4f38b89c1b443c4153d55532a7e4c5a6b4138729a808b42b7633f2e3e
+Size: 155047474
+Filename: pool/main/m/mdatp/mdatp_101.26102.0001_amd64.deb
+
 Package: dotnet-targeting-pack-6.0
 Version: 6.0.15-1
 Architecture: amd64
@@ -16719,6 +16797,20 @@ Depends: dotnet-runtime-8.0 (>= 8.0.12)
 SHA256: 62dfb90f9b0c3e2f97860a73de312d74b2ebab25e5536d3d07e33bc931210c7b
 Size: 7702786
 Filename: pool/main/a/aspnetcore-runtime-8.0/aspnetcore-runtime-8.0_8.0.12-1_amd64.deb
+
+Package: jaz
+Version: 1.0.7
+Architecture: amd64
+Section: default
+Priority: extra
+Installed-Size: 12839
+Maintainer: Microsoft Build of OpenJDK Team <openjdk-support@microsoft.com>
+Description: Azure Command Launcher for Java is a lightweight utility that simplifies how Java developers launch their applications on Azure.
+Homepage: https://learn.microsoft.com/java/jaz/overview
+License: EULA
+SHA256: 69b32b93d85908ba8b253e5888a47983e838ab232fe3549745ba637e4a13ffa2
+Size: 5343138
+Filename: pool/main/j/jaz/jaz_1.0.7_amd64.deb
 
 Package: azure-functions-core-tools-4
 Version: 4.1.0-1
@@ -19288,6 +19380,23 @@ Depends: libc6, libgcc1, libgssapi-krb5-2, libstdc++6, zlib1g, libicu104|libicu1
 SHA256: a6dddd815542018f0f1cfb068cf838401fb61ac54f16fef632565157ab7145bd
 Size: 52711722
 Filename: pool/main/p/powershell-lts/powershell-lts_7.4.22-1.deb_amd64.deb
+
+Package: msopenjdk-21
+Version: 21.0.13.1-2
+Architecture: amd64
+Section: java
+Priority: optional
+Installed-Size: 353599
+Maintainer: Microsoft Package Maintainers <openjdk@microsoft.com>
+Description: Microsoft Build of OpenJDK 21
+ Microsoft Build of OpenJDK is an OpenJDK-based development environment to create
+ applications and components using the Java programming language.
+Depends: ca-certificates, java-common, libc6, zlib1g
+Recommends: libasound2, libx11-6, libfontconfig1, libfreetype6, libxext6, libxi6, libxrender1, libxtst6, fonts-dejavu-core, fonts-dejavu-extra
+Provides: java-compiler, java-runtime, java-runtime-headless, java-sdk, java-sdk-headless, java10-runtime, java10-runtime-headless, java10-sdk, java10-sdk-headless, java11-runtime, java11-runtime-headless, java11-sdk, java11-sdk-headless, java12-runtime, java12-runtime-headless, java12-sdk, java12-sdk-headless, java13-runtime, java13-runtime-headless, java13-sdk, java13-sdk-headless, java14-runtime, java14-runtime-headless, java14-sdk, java14-sdk-headless, java15-runtime, java15-runtime-headless, java15-sdk, java15-sdk-headless, java16-runtime, java16-runtime-headless, java16-sdk, java16-sdk-headless, java17-runtime, java17-runtime-headless, java17-sdk, java17-sdk-headless, java18-runtime, java18-runtime-headless, java18-sdk, java18-sdk-headless, java19-runtime, java19-runtime-headless, java19-sdk, java19-sdk-headless, java2-runtime, java2-runtime-headless, java2-sdk, java2-sdk-headless, java20-runtime, java20-runtime-headless, java20-sdk, java20-sdk-headless, java21-runtime, java21-runtime-headless, java21-sdk, java21-sdk-headless, java5-runtime, java5-runtime-headless, java5-sdk, java5-sdk-headless, java6-runtime, java6-runtime-headless, java6-sdk, java6-sdk-headless, java7-runtime, java7-runtime-headless, java7-sdk, java7-sdk-headless, java8-runtime, java8-runtime-headless, java8-sdk, java8-sdk-headless, java9-runtime, java9-runtime-headless, java9-sdk, java9-sdk-headless
+SHA256: 0b8014b75f4b841efebf97d71edba6a14bfc2561c8b6d30e6284886ba2ff4bf4
+Size: 176656438
+Filename: pool/main/m/msopenjdk-21/msopenjdk-21_21.0.13.1-2_amd64.deb
 
 Package: moby-cli
 Version: 28.3.1-debian11u1
@@ -28553,6 +28662,23 @@ SHA256: 45678f8b99c85c90f620c8bedaa058461ad297cdc5e32e585aa472905d8cd552
 Size: 2135156
 Filename: pool/main/d/dotnet-targeting-pack-6.0/dotnet-targeting-pack-6.0_6.0.28-1_amd64.deb
 
+Package: msopenjdk-25
+Version: 25.0.5.1-2
+Architecture: amd64
+Section: java
+Priority: optional
+Installed-Size: 396248
+Maintainer: Microsoft Package Maintainers <openjdk@microsoft.com>
+Description: Microsoft Build of OpenJDK 25
+ Microsoft Build of OpenJDK is an OpenJDK-based development environment to create
+ applications and components using the Java programming language.
+Depends: ca-certificates, java-common, libc6, zlib1g
+Recommends: libasound2, libx11-6, libfontconfig1, libfreetype6, libxext6, libxi6, libxrender1, libxtst6, fonts-dejavu-core, fonts-dejavu-extra
+Provides: java-compiler, java-runtime, java-runtime-headless, java-sdk, java-sdk-headless, java10-runtime, java10-runtime-headless, java10-sdk, java10-sdk-headless, java11-runtime, java11-runtime-headless, java11-sdk, java11-sdk-headless, java12-runtime, java12-runtime-headless, java12-sdk, java12-sdk-headless, java13-runtime, java13-runtime-headless, java13-sdk, java13-sdk-headless, java14-runtime, java14-runtime-headless, java14-sdk, java14-sdk-headless, java15-runtime, java15-runtime-headless, java15-sdk, java15-sdk-headless, java16-runtime, java16-runtime-headless, java16-sdk, java16-sdk-headless, java17-runtime, java17-runtime-headless, java17-sdk, java17-sdk-headless, java18-runtime, java18-runtime-headless, java18-sdk, java18-sdk-headless, java19-runtime, java19-runtime-headless, java19-sdk, java19-sdk-headless, java2-runtime, java2-runtime-headless, java2-sdk, java2-sdk-headless, java20-runtime, java20-runtime-headless, java20-sdk, java20-sdk-headless, java21-runtime, java21-runtime-headless, java21-sdk, java21-sdk-headless, java22-runtime, java22-runtime-headless, java22-sdk, java22-sdk-headless, java23-runtime, java23-runtime-headless, java23-sdk, java23-sdk-headless, java24-runtime, java24-runtime-headless, java24-sdk, java24-sdk-headless, java25-runtime, java25-runtime-headless, java25-sdk, java25-sdk-headless, java5-runtime, java5-runtime-headless, java5-sdk, java5-sdk-headless, java6-runtime, java6-runtime-headless, java6-sdk, java6-sdk-headless, java7-runtime, java7-runtime-headless, java7-sdk, java7-sdk-headless, java8-runtime, java8-runtime-headless, java8-sdk, java8-sdk-headless, java9-runtime, java9-runtime-headless, java9-sdk, java9-sdk-headless
+SHA256: 6aa4973ce646d53a8463f06db2a72184789ea65a22a4c3363826c5e31838072c
+Size: 193201766
+Filename: pool/main/m/msopenjdk-25/msopenjdk-25_25.0.5.1-2_amd64.deb
+
 Package: powershell
 Version: 7.2.5-1.deb
 Architecture: amd64
@@ -31638,6 +31764,21 @@ SHA256: 6d925dbfa3976f255dcf4db5b504f91a1465f1586b73d926a654fdb99e7e95b6
 Size: 57063358
 Filename: pool/main/d/dotnet-sdk-5.0/dotnet-sdk-5.0.209-x64.deb
 
+Package: powershell
+Version: 7.7.1-1.deb
+Architecture: amd64
+Section: shells
+Priority: optional
+Installed-Size: 180636
+Maintainer: PowerShell Team <PowerShellTeam@hotmail.com>
+Description: PowerShell is an automation and configuration management platform.
+ It consists of a cross-platform command-line shell and associated scripting language.
+Homepage: https://microsoft.com/powershell
+Depends: libc6, libgcc1, libgssapi-krb5-2, libstdc++6, zlib1g, libicu106|libicu105|libicu104|libicu103|libicu102|libicu101|libicu100|libicu99|libicu98|libicu97|libicu96|libicu95|libicu94|libicu93|libicu92|libicu91|libicu90|libicu89|libicu88|libicu87|libicu86|libicu85|libicu84|libicu83|libicu82|libicu81|libicu80|libicu79|libicu78|libicu77|libicu76|libicu75|libicu74|libicu73|libicu72|libicu71|libicu70|libicu69|libicu68|libicu67|libicu66|libicu65|libicu64|libicu63|libicu62|libicu61|libicu60, libssl3|libssl1.1|libssl1.0.2|libssl1.0.0
+SHA256: 1ffa95b01af211cfaa694874125ed8944bae4003d08dc62aa000da9913b745da
+Size: 56635038
+Filename: pool/main/p/powershell/powershell_7.7.1-1.deb_amd64.deb
+
 Package: moby-runc
 Version: 1.2.8-debian11u5
 Architecture: amd64
@@ -32490,6 +32631,23 @@ Replaces: docker-buildx-plugin
 SHA256: 5cdd36031aa78c2393d6e3072e44fef551910604ac4793663619768866412cbb
 Size: 34138636
 Filename: pool/main/m/moby-buildx/moby-buildx_0.12.0-debian11u1_amd64.deb
+
+Package: msopenjdk-17
+Version: 17.0.21.1-2
+Architecture: amd64
+Section: java
+Priority: optional
+Installed-Size: 325263
+Maintainer: Microsoft Package Maintainers <openjdk@microsoft.com>
+Description: Microsoft Build of OpenJDK 17
+ Microsoft Build of OpenJDK is an OpenJDK-based development environment to create
+ applications and components using the Java programming language.
+Depends: ca-certificates, java-common, libc6, zlib1g
+Recommends: libasound2, libx11-6, libfontconfig1, libfreetype6, libxext6, libxi6, libxrender1, libxtst6, fonts-dejavu-core, fonts-dejavu-extra
+Provides: java-compiler, java-runtime, java-runtime-headless, java-sdk, java-sdk-headless, java10-runtime, java10-runtime-headless, java10-sdk, java10-sdk-headless, java11-runtime, java11-runtime-headless, java11-sdk, java11-sdk-headless, java12-runtime, java12-runtime-headless, java12-sdk, java12-sdk-headless, java13-runtime, java13-runtime-headless, java13-sdk, java13-sdk-headless, java14-runtime, java14-runtime-headless, java14-sdk, java14-sdk-headless, java15-runtime, java15-runtime-headless, java15-sdk, java15-sdk-headless, java16-runtime, java16-runtime-headless, java16-sdk, java16-sdk-headless, java17-runtime, java17-runtime-headless, java17-sdk, java17-sdk-headless, java2-runtime, java2-runtime-headless, java2-sdk, java2-sdk-headless, java5-runtime, java5-runtime-headless, java5-sdk, java5-sdk-headless, java6-runtime, java6-runtime-headless, java6-sdk, java6-sdk-headless, java7-runtime, java7-runtime-headless, java7-sdk, java7-sdk-headless, java8-runtime, java8-runtime-headless, java8-sdk, java8-sdk-headless, java9-runtime, java9-runtime-headless, java9-sdk, java9-sdk-headless
+SHA256: 848223e0f58d2af87ecd4e4aea09ccceb5c4e03327a860e194493d33764b9cc5
+Size: 165278786
+Filename: pool/main/m/msopenjdk-17/msopenjdk-17_17.0.21.1-2_amd64.deb
 
 Package: moby-cli
 Version: 29.6.1-debian11u3
@@ -33523,6 +33681,21 @@ Package-Type: deb
 SHA256: 2c12c431ca83c3db1ac073c1a52b8cbaeb912a9149a57b784da1b49493760923
 Size: 85995370
 Filename: pool/main/a/azcmagent/azcmagent_1.59.03246.734_amd64.deb
+
+Package: powershell-lts
+Version: 7.6.11-1.deb
+Architecture: amd64
+Section: shells
+Priority: optional
+Installed-Size: 174006
+Maintainer: PowerShell Team <PowerShellTeam@hotmail.com>
+Description: PowerShell is an automation and configuration management platform.
+ It consists of a cross-platform command-line shell and associated scripting language.
+Homepage: https://microsoft.com/powershell
+Depends: libc6, libgcc1, libgssapi-krb5-2, libstdc++6, zlib1g, libicu106|libicu105|libicu104|libicu103|libicu102|libicu101|libicu100|libicu99|libicu98|libicu97|libicu96|libicu95|libicu94|libicu93|libicu92|libicu91|libicu90|libicu89|libicu88|libicu87|libicu86|libicu85|libicu84|libicu83|libicu82|libicu81|libicu80|libicu79|libicu78|libicu77|libicu76|libicu75|libicu74|libicu73|libicu72|libicu71|libicu70|libicu69|libicu68|libicu67|libicu66|libicu65|libicu64|libicu63|libicu62|libicu61|libicu60, libssl3|libssl1.1|libssl1.0.2|libssl1.0.0
+SHA256: c57a571e6a72883d7cc17e2f9309350a5e93df5237768438b99845bf317039d6
+Size: 54057974
+Filename: pool/main/p/powershell-lts/powershell-lts_7.6.11-1.deb_amd64.deb
 
 Package: dotnet-runtime-deps-8.0
 Version: 8.0.0-1
