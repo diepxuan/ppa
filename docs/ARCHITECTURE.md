@@ -22,7 +22,7 @@ Mã nguồn của từng package nằm trong git submodule (xem §4).
 │  conf/     cấu hình reprepro (distributions, updates)         │
 │  db/       database reprepro (packages.db, checksums.db)      │
 │  dists/    10 codename × 3 arch = index APT đã ký             │
-│  pool/     330 file .deb, 144 MB                              │
+│  pool/     330 file .deb, 159 MB                              │
 │  lists/    index Microsoft đã cache (cho Updates)              │
 │  keyrings/ public key Microsoft + diepxuan                    │
 │  key.gpg   public signing key  (7E0EC917A5074BD3)             │
@@ -34,9 +34,9 @@ Mã nguồn của từng package nằm trong git submodule (xem §4).
                   apt-get trên máy Debian/Ubuntu
 ```
 
-Kích thước: working tree 148 MB, `.git` 777 MB, tổng 925 MB. `.git` lớn hơn
-working tree vì mỗi lần publish sinh commit mới chứa binary `.deb`; 245/381
-commit là auto-commit của CI.
+Kích thước: working tree 154 MB, `.git` 862 MB, tổng 1015 MB. `.git` lớn hơn
+working tree vì mỗi lần publish sinh commit mới chứa binary `.deb`; 253/390
+commit là auto-commit của CI. Phương án giảm dung lượng: `docs/GIT-SIZE.md`.
 
 ---
 
@@ -186,7 +186,7 @@ deb [signed-by=/usr/share/keyrings/diepxuan.gpg] https://ppa.diepxuan.com <coden
 
 Vì vậy cùng một version package phải build lại cho từng codename. Hệ quả trực
 tiếp: version trong `pool/` luôn có hậu tố `+<distrib>~<release>`, ví dụ
-`5.8.7+ubuntu~24.04`, `5.8.7+debian~13`.
+`5.8.8+ubuntu~24.04`, `5.8.8+debian~13`.
 
 Một package có mặt ở nhiều arch sẽ có nhiều hơn một file `.deb` cho mỗi
 codename. `all` chỉ build một lần.
@@ -270,8 +270,8 @@ theo ref. `package-build` cần `contents: write` để CI commit `.deb` trở l
 
 | Ràng buộc | Hệ quả |
 |---|---|
-| Repo chứa binary `.deb` | clone 925 MB; lịch sử phình mỗi lần publish. Muốn nhẹ phải đổi cách lưu trữ, không phải `git gc` |
-| `.deb` trong git | mỗi publish sinh commit mới, 245/381 commit là auto-commit |
+| Repo chứa binary `.deb` | clone 1015 MB; lịch sử phình mỗi lần publish. Muốn nhẹ phải đổi cách lưu trữ, không phải `git gc`. Xem `docs/GIT-SIZE.md` |
+| `.deb` trong git | mỗi publish sinh commit mới, 253/390 commit là auto-commit |
 | `SignWith` một key duy nhất | key hết hạn hoặc mất = toàn bộ 10 codename không verify được. `gpgsetup.yml` tồn tại để gia hạn định kỳ |
 | Build đa OS qua Docker + QEMU | CI chậm, `max-parallel: 1` để tránh tranh chấp repo |
 | `reprepro` single-writer | hai job publish đồng thời sẽ hỏng `db/`. Không bỏ `max-parallel: 1` |

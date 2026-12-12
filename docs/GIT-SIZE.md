@@ -1,8 +1,9 @@
 # GIT-SIZE - Phương án giảm dung lượng repo PPA
 
 **Đo ngày:** 2026-12-12
-**Vấn đề:** repo `ppa` nặng 925 MB, trong đó `.git` 777 MB và working tree 148 MB.
-Clone mới tốn **4 phút 31 giây** và **781 MB**.
+**Vấn đề:** repo `ppa` nặng **1015 MB**, trong đó `.git` **862 MB** và working tree
+**154 MB**. Clone mới tốn **4 phút 31 giây** và **781 MB** (đo trước publish 5.8.8;
+repo đã phình thêm từ đó).
 
 Tài liệu này ghi lại các phương án đã **đo thật**, không phải lý thuyết. Mọi
 con số đều tái lập được bằng lệnh ở §6.
@@ -15,14 +16,18 @@ con số đều tái lập được bằng lệnh ở §6.
 
 | Path | Blob trong lịch sử | Ghi chú |
 |---|---:|---|
-| `pool/` | **1949 MB** (1057 blob) | 330 `.deb` hiện tại + ~727 phiên bản cũ |
-| `db/` | 339 MB (839 blob) | reprepro ghi lại mỗi lần export |
-| `lists/` | 88 MB (227 blob) | index Microsoft cache |
-| `dists/` | 11 MB (1541 blob) | index APT |
+| `pool/` | **2039 MB** (1078 blob) | 330 `.deb` hiện tại + phiên bản cũ |
+| `db/` | 351 MB (867 blob) | reprepro ghi lại mỗi lần export |
+| `lists/` | 100 MB (242 blob) | index Microsoft cache |
+| `dists/` | 11 MB (1600 blob) | index APT |
 | `src/`, `docs/`, `conf/` | < 1 MB | nguồn và tài liệu |
 
-Tại HEAD (trạng thái hiện tại), repo chỉ có **167,4 MB**, trong đó `pool/`
-là **153,8 MB (91,9%)**.
+Tại HEAD (trạng thái hiện tại), repo chỉ có **173,4 MB** (đo `du -sb`), trong đó
+`pool/` là **159,3 MB (91,9%)**.
+
+Đơn vị: số trong tài liệu này theo **MB thập phân** (`du -sb`). `du -sh` in ra
+**MiB** nên nhỏ hơn ~5% — cùng một thư mục `pool/` sẽ là `149M` với `du -sh`
+và `159,3 MB` với `du -sb`. Không phải hai số khác nhau, chỉ khác đơn vị.
 
 Kết luận: `pool/` chứa `.deb` — chính là thứ Sếp nói không cần pull.
 
@@ -37,14 +42,15 @@ reprepro xuất bản `dists/` và `pool/` ra web server, git chỉ là nơi lư
 
 | Phương án | `.git` | Working tree | Tổng | Lịch sử đủ | Ghi chú |
 |---|---:|---:|---:|---|---|
-| Clone đầy đủ | 782 MB | 148 MB | **925 MB** | có | baseline |
+| Clone đầy đủ | 782 MB | 148 MB | **925 MB** | có | baseline (trước 5.8.8) |
 | `--depth=1` | 161 MB | 173 MB | 334 MB | **không** | chỉ 1 commit |
 | `--filter=blob:none` | 162 MB | 173 MB | 335 MB | có | vẫn checkout hết |
 | `blob:none` + sparse bỏ `pool/` | **2,7 MB** | 4,9 MB | **7,6 MB** | có | |
-| **`blob:none` + sparse bỏ `pool/db/dists/lists`** | **909 KB** | 253 KB | **1,2 MB** | **có** | **đề xuất** |
+| **`blob:none` + sparse bỏ `pool/db/dists/lists`** | **123 KB** | 26 KB | **149 KB** | **có** | **đề xuất** |
 | `--depth=1` + `blob:none` + sparse | 281 KB | 253 KB | 534 KB | 1 commit | nhẹ nhất, nhưng mất lịch sử |
 
-Đo bằng `du -sb`, làm tròn. Mỗi dòng là một clone riêng, đo sau khi checkout.
+Đo bằng `du -sb` (MB thập phân), làm tròn. Mỗi dòng là một clone riêng, đo sau khi checkout.
+Ba dòng đầu đo trên `1c67916`; bản đề xuất đo lại trên `c227478`.
 
 ### Vì sao không chọn những phương án khác
 
@@ -87,8 +93,9 @@ cd ppa
 git sparse-checkout set --no-cone '/*' '!pool/' '!db/' '!dists/' '!lists/'
 ```
 
-Kết quả đo: `.git` **909 KB**, working tree **253 KB**, tổng **1,2 MB**,
-**390/390 commit**, `git fsck` sạch. Thời gian: **~1,6 giây** (so với 4m31s).
+Kết quả đo (trên `c227478`): `.git` **123 KB**, working tree **26 KB**, tổng
+**149 KB**, **390/390 commit**, `git fsck` sạch, 35 file. Thời gian: **~1,5 giây**
+(so với 4m31s của clone đầy đủ).
 
 Sau lệnh này máy có: `README.md`, `AGENTS.md`, `TOOLS.md`, `SOUL.md`,
 `IDENTITY.md`, `USER.md`, `docs/`, `conf/`, `install.sh`, `key.gpg`,
@@ -101,10 +108,10 @@ Ba cách, chọn theo nhu cầu:
 
 ```bash
 # Cách 1 — tải một .deb cụ thể qua git (lazy fetch, ~1s mỗi file)
-git show HEAD:pool/main/d/ductn/ductn_5.8.7+ubuntu~24.04_amd64.deb > /tmp/ductn.deb
+git show HEAD:pool/main/d/ductn/ductn_5.8.8+ubuntu~24.04_amd64.deb > /tmp/ductn.deb
 
 # Cách 2 — tải qua HTTPS, không cần git (khuyến nghị cho .deb)
-curl -fSLO https://ppa.diepxuan.com/pool/main/d/ductn/ductn_5.8.7+ubuntu~24.04_amd64.deb
+curl -fSLO https://ppa.diepxuan.com/pool/main/d/ductn/ductn_5.8.8+ubuntu~24.04_amd64.deb
 
 # Cách 3 — lấy lại toàn bộ pool/ (tải ~150 MB, một lần)
 git sparse-checkout add pool/
@@ -147,7 +154,7 @@ git checkout main
 git am /tmp/ppa-unpushed/*.patch     # áp lại commit chưa push
 ```
 
-Kiểm tra xong mới xóa `ppa-old` (925 MB). Đây là thao tác xóa — **cần Sếp
+Kiểm tra xong mới xóa `ppa-old` (~1015 MB). Đây là thao tác xóa — **cần Sếp
 xác nhận trước khi chạy**.
 
 ### 3.4 Lưu ý: `no-cone` pattern
@@ -177,7 +184,7 @@ Khớp 100%, không thiếu không thừa.
 
 ## 4. Nếu còn muốn giảm nữa — can thiệp gốc
 
-Bản đề xuất đã đạt 1,2 MB, gần như không thể tốt hơn mà vẫn giữ lịch sử. Nếu
+Bản đề xuất đã đạt 149 KB, gần như không thể tốt hơn mà vẫn giữ lịch sử. Nếu
 muốn giảm cả **phía server** (repo trên GitHub vẫn 782 MB khi clone đầy đủ),
 cần thay đổi chiến lược lưu trữ — **cần Sếp quyết định**, không tự làm:
 
@@ -200,7 +207,7 @@ Nếu sau này `.git` vượt ~2 GB mới nên cân nhắc lại.
 
 | Tôi cần... | Dùng |
 |---|---|
-| Đọc/sửa tài liệu, `install.sh`, `conf/` | §3.1 — 1,2 MB |
+| Đọc/sửa tài liệu, `install.sh`, `conf/` | §3.1 — 149 KB |
 | Xem lịch sử publish | §3.1 — đã có đủ 390 commit |
 | Kiểm tra một `.deb` cụ thể | `curl` từ ppa.diepxuan.com |
 | Kiểm tra tính nhất quán toàn bộ pool | §3.2 cách 3 (`sparse-checkout add pool/`) |
@@ -224,8 +231,8 @@ git clone --no-checkout --filter=blob:none --sparse https://github.com/diepxuan/
 cd light
 git sparse-checkout set --no-cone '/*' '!pool/' '!db/' '!dists/' '!lists/'
 git checkout main
-du -sh .git                           # 909K
-du -sh --exclude=.git .               # 253K
+du -sh .git                           # 123K
+du -sh --exclude=.git .               # 26K
 git rev-list --count HEAD             # 390
 git fsck                              # không lỗi
 
