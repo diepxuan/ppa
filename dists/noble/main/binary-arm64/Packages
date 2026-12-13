@@ -55,6 +55,26 @@ MD5sum: 14424abcceb7891a666a3c97ceeb7d91
 Description: DiepXuan Laravel CLI wrapper
  Provides the lar command and forwards arguments to ductn php:lar.
 
+Package: ductn-m2
+Version: 1.0.0+ubuntu~24.04
+Architecture: all
+Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
+Installed-Size: 10
+Depends: ductn
+Conflicts: m2
+Replaces: m2
+Provides: m2
+Homepage: https://ppa.diepxuan.com
+Priority: optional
+Section: devel
+Filename: pool/main/d/ductn-m2/ductn-m2_1.0.0+ubuntu~24.04_all.deb
+Size: 1496
+SHA256: 18c836b561546a6a24aac85b5e6dde488408f6bd9fd1f49d3b9aab02a1e979c8
+SHA1: 6d10347f14bcdd142b75f3b3a068830d130be05c
+MD5sum: 6e7148675c3539cc62acf6c01790d06d
+Description: DiepXuan Magento 2 CLI wrapper
+ Provides the m2 command and forwards arguments to ductn php:m2.
+
 Package: lar
 Source: diepxuan
 Version: 5.8.10+ubuntu~24.04
