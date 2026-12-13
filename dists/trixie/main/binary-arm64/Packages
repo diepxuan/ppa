@@ -94,7 +94,7 @@ Description: DiepXuan Magento 2 CLI wrapper
 
 Package: lar
 Source: diepxuan
-Version: 5.8.8+debian~13
+Version: 5.8.9+debian~13
 Architecture: all
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 Installed-Size: 12
@@ -102,17 +102,17 @@ Depends: ductn-lar
 Homepage: https://ppa.diepxuan.com
 Priority: optional
 Section: devel
-Filename: pool/main/d/diepxuan/lar_5.8.8+debian~13_all.deb
-Size: 5372
-SHA256: 3b556d922573b03a60ca3785bd9040704f5642c75f08f80da8abdee460293d1f
-SHA1: 3ed64d5c93e0dfed54c783788936f266e8aa7043
-MD5sum: 99e353fb7ba566a7ae18321078e0fe8e
+Filename: pool/main/d/diepxuan/lar_5.8.9+debian~13_all.deb
+Size: 6276
+SHA256: 2042aa6c2bf7991fac866b866d2903dac7165249749056277e7c677e32f471cd
+SHA1: 0439cfa88ee43135693aa6ff7679a118474df710
+MD5sum: 7aa33caf4413c91d0ecfb28e77bf0157
 Description: Transitional package for ductn-lar
  This package safely migrates existing lar installations to ductn-lar.
 
 Package: m2
 Source: diepxuan
-Version: 5.8.8+debian~13
+Version: 5.8.9+debian~13
 Architecture: all
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 Installed-Size: 12
@@ -120,11 +120,11 @@ Depends: ductn-m2
 Homepage: https://ppa.diepxuan.com
 Priority: optional
 Section: devel
-Filename: pool/main/d/diepxuan/m2_5.8.8+debian~13_all.deb
-Size: 5372
-SHA256: f95e18a6b8c56f004c8b732bc7bb860e2edf47d1887f7c10b552565883f34aef
-SHA1: 0e8812fc88a03fe3482fb9bb2ea07066df1d475b
-MD5sum: 491329fb809e30b86cd21078f1429945
+Filename: pool/main/d/diepxuan/m2_5.8.9+debian~13_all.deb
+Size: 6276
+SHA256: 0828b4c578535145eb49825fe3ae53faea57aba919b6b26d3d81a02ab277a673
+SHA1: a4a0ca10b95cceb8a3bb40a6a505e95255f17c83
+MD5sum: 04d69b399d88601a9aa879a4ec120bb2
 Description: Transitional package for ductn-m2
  This package safely migrates existing m2 installations to ductn-m2.
 
