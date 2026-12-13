@@ -18,7 +18,7 @@ Description: DiepXuan Microsoft APT repository setup
   Microsoft packages for PHP SQL Server extensions.
 
 Package: ductn-lar
-Version: 1.0.0+ppa~1
+Version: 1.0.0+ubuntu~20.04
 Architecture: all
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 Installed-Size: 10
@@ -29,11 +29,11 @@ Provides: lar
 Homepage: https://ppa.diepxuan.com
 Priority: optional
 Section: devel
-Filename: pool/main/d/ductn-lar/ductn-lar_1.0.0+ppa~1_all.deb
-Size: 1568
-SHA256: 7583fd568da73fcc71a2e42c4a0ea79429711230efa91c9194cb2384fcdb4426
-SHA1: 7997e8bf7109e6b3b0c1b2f3dd6ccd74b3f4771c
-MD5sum: b322076cba5cd4e10480fa4b7201ec12
+Filename: pool/main/d/ductn-lar/ductn-lar_1.0.0+ubuntu~20.04_all.deb
+Size: 1656
+SHA256: 47dcba8277a30d80ac0049d51a75b5a317fc3a8004ffa60a4380329dd8235732
+SHA1: 5444058f0a179a7b7789fbb0111158fb2dc64a91
+MD5sum: 7a06de2ae9db56ed90fa04923d98cb70
 Description: DiepXuan Laravel CLI wrapper
  Provides the lar command and forwards arguments to ductn php:lar.
 
