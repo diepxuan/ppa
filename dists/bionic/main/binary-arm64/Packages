@@ -54,6 +54,26 @@ Description: DiepXuan super package
   Private package for DiepXuan Co.,Ltd
   Building by Tran Ngoc Duc
 
+Package: ductn-lar
+Version: 1.0.0+ubuntu~18.04
+Architecture: all
+Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
+Installed-Size: 10
+Depends: ductn
+Conflicts: lar
+Replaces: lar
+Provides: lar
+Homepage: https://ppa.diepxuan.com
+Priority: optional
+Section: devel
+Filename: pool/main/d/ductn-lar/ductn-lar_1.0.0+ubuntu~18.04_all.deb
+Size: 1660
+SHA256: 6864e2b0c26164c1889ba730ff6c6fe15a00d0cd37666c0133ee0af1b6631968
+SHA1: d34adc99721d07e16c6530cff76ca4a58e1beec7
+MD5sum: a002ea92ebbc45ef8dc08c6efe475b9a
+Description: DiepXuan Laravel CLI wrapper
+ Provides the lar command and forwards arguments to ductn php:lar.
+
 Package: php-pdo-sqlsrv
 Version: 5.13.1+ubuntu~18.04
 Architecture: all
