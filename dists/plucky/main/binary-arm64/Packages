@@ -56,37 +56,37 @@ Description: DiepXuan super package
 
 Package: lar
 Source: diepxuan
-Version: 5.8.9+ubuntu~25.04
+Version: 5.8.10+ubuntu~25.04
 Architecture: all
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
-Installed-Size: 12
+Installed-Size: 13
 Depends: ductn-lar
 Homepage: https://ppa.diepxuan.com
 Priority: optional
 Section: devel
-Filename: pool/main/d/diepxuan/lar_5.8.9+ubuntu~25.04_all.deb
-Size: 6090
-SHA256: d7940a7478ff0db82800afb9711af5b1452414da80a394d7af1bc55567200bdd
-SHA1: a5a068804112568d978b3347c4990355cf8a7dda
-MD5sum: 533ddccf1e72d9941c94512e30c7c465
+Filename: pool/main/d/diepxuan/lar_5.8.10+ubuntu~25.04_all.deb
+Size: 6304
+SHA256: b3f8a930bad1a66ed3f22e53bb7914142b6dfe3290396a9a6aabe5841cedd1ae
+SHA1: ca96711d422ec3995bbbe27eab9e9679a6080778
+MD5sum: 7ebd76815bb41744880dbe0e31dae574
 Description: Transitional package for ductn-lar
  This package safely migrates existing lar installations to ductn-lar.
 
 Package: m2
 Source: diepxuan
-Version: 5.8.9+ubuntu~25.04
+Version: 5.8.10+ubuntu~25.04
 Architecture: all
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
-Installed-Size: 12
+Installed-Size: 13
 Depends: ductn-m2
 Homepage: https://ppa.diepxuan.com
 Priority: optional
 Section: devel
-Filename: pool/main/d/diepxuan/m2_5.8.9+ubuntu~25.04_all.deb
-Size: 6088
-SHA256: 89982a1c9cc6227573683f89afee1a28402c6b4999ff62826af020146d81bbbe
-SHA1: 2b86699198461ae0150d819de55cafa721d8ba25
-MD5sum: 6e446c0d86c4d0cdb6e6cd73e5da6196
+Filename: pool/main/d/diepxuan/m2_5.8.10+ubuntu~25.04_all.deb
+Size: 6302
+SHA256: 7677556d9eb9c7af824effe2bc9665c3f12603d40b515eb278b317f19e3193f3
+SHA1: 5af581af33f073273e05952a3acbb8eeac3c5b17
+MD5sum: 45c5d0fd2920278f284e78a58a216f1a
 Description: Transitional package for ductn-m2
  This package safely migrates existing m2 installations to ductn-m2.
 
