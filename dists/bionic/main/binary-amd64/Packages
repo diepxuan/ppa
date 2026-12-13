@@ -95,6 +95,26 @@ Description: A package to provide the 'll' command (like ls -l).
   Private package for DiepXuan Co.,Ltd
   Building by Tran Ngoc Duc
 
+Package: ductn-m2
+Version: 1.0.0+ubuntu~18.04
+Architecture: all
+Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
+Installed-Size: 10
+Depends: ductn
+Conflicts: m2
+Replaces: m2
+Provides: m2
+Homepage: https://ppa.diepxuan.com
+Priority: optional
+Section: devel
+Filename: pool/main/d/ductn-m2/ductn-m2_1.0.0+ubuntu~18.04_all.deb
+Size: 1660
+SHA256: 81a851302e27a15630a346e3da5845a921eed664bdffa9cdf4d4c7de262afc79
+SHA1: 87ed5c5e3acd77add089ab743a111521a4bdd990
+MD5sum: 38a7785b65213ac6c7856db4cf70cc77
+Description: DiepXuan Magento 2 CLI wrapper
+ Provides the m2 command and forwards arguments to ductn php:m2.
+
 Package: lar
 Source: diepxuan
 Version: 5.6.2+ubuntu~18.04
