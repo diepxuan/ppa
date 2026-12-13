@@ -54,7 +54,7 @@ Description: DiepXuan ll command wrapper
  Provides the ll command as a convenient ls -lah wrapper.
 
 Package: ductn-m2
-Version: 1.0.0+ppa~1
+Version: 1.0.0+ubuntu~20.04
 Architecture: all
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 Installed-Size: 10
@@ -65,11 +65,11 @@ Provides: m2
 Homepage: https://ppa.diepxuan.com
 Priority: optional
 Section: devel
-Filename: pool/main/d/ductn-m2/ductn-m2_1.0.0+ppa~1_all.deb
-Size: 1576
-SHA256: 41120826d1b501b4461d5fea9e433b354fa010cc198beee2d8d422e3e0e23ce9
-SHA1: b773f1ac8db169016536b5e60b88017fcee85b07
-MD5sum: 003976d63a0c66ff032732528ff18cf1
+Filename: pool/main/d/ductn-m2/ductn-m2_1.0.0+ubuntu~20.04_all.deb
+Size: 1656
+SHA256: b72dc03a40ce066a243c439cdd88dc6e3e8dc6a162aefb0ac73b30c845315534
+SHA1: 05f14decd7a8cc838b1c654a829ed67bee691f83
+MD5sum: 94505aff83c917c62fb397b06a4299c6
 Description: DiepXuan Magento 2 CLI wrapper
  Provides the m2 command and forwards arguments to ductn php:m2.
 
