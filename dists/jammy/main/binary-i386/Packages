@@ -36,6 +36,26 @@ Description: DiepXuan Microsoft APT repository setup
   It enables installation of msodbcsql18, unixodbc-dev and other
   Microsoft packages for PHP SQL Server extensions.
 
+Package: ductn-lar
+Version: 1.0.0+ubuntu~22.04
+Architecture: all
+Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
+Installed-Size: 10
+Depends: ductn
+Conflicts: lar
+Replaces: lar
+Provides: lar
+Homepage: https://ppa.diepxuan.com
+Priority: optional
+Section: devel
+Filename: pool/main/d/ductn-lar/ductn-lar_1.0.0+ubuntu~22.04_all.deb
+Size: 1500
+SHA256: 6b73a386d1756c7cbd4b65ef24082ce4100c71deae549c15801e8773e48d4321
+SHA1: 12baefd4118f81191914f1c9e7b2e335564aaa09
+MD5sum: c4cf7f1061c71e1729b01e23aa0155bd
+Description: DiepXuan Laravel CLI wrapper
+ Provides the lar command and forwards arguments to ductn php:lar.
+
 Package: lar
 Source: diepxuan
 Version: 5.8.10+ubuntu~22.04
