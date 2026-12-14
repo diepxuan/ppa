@@ -73,6 +73,26 @@ MD5sum: a62c8aa8b461d4990f566edbc31331b3
 Description: debug symbols for ductn
 Build-Ids: 0fea5392059042c17eeb05d1db4aa1730b945414
 
+Package: ductn-lar
+Version: 1.0.0+debian~13
+Architecture: all
+Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
+Installed-Size: 10
+Depends: ductn
+Conflicts: lar
+Replaces: lar
+Provides: lar
+Homepage: https://ppa.diepxuan.com
+Priority: optional
+Section: devel
+Filename: pool/main/d/ductn-lar/ductn-lar_1.0.0+debian~13_all.deb
+Size: 1652
+SHA256: 4112f79b8dbe4c3e263a5ab993a3184442555b384e633546252d7de89b5304cf
+SHA1: 7d863e8d8a233c4b71c52ffbfeed521dc88769ad
+MD5sum: 1617fa24fe7e96e880ae9244286dc44d
+Description: DiepXuan Laravel CLI wrapper
+ Provides the lar command and forwards arguments to ductn php:lar.
+
 Package: ductn-ll
 Version: 1:1.0.0+ppa~1
 Architecture: all
