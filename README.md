@@ -40,14 +40,15 @@ sudo apt install ductn
 
 Một số package được phát hành qua PPA này:
 
-- `ductn`
-- `management`
-- `diepxuan-archive-keyring`
-- `php-sqlsrv`
-- `php-pdo_sqlsrv`
-- `php-runkit7`
+- `ductn` — CLI chính
+- `ductn-ll`, `ductn-lar`, `ductn-m2` — wrapper lệnh
+- `lar`, `m2` — transitional, chuyển sang `ductn-lar`/`ductn-m2`
+- `diepxuan-archive-keyring` — cấu hình PPA cho APT
+- `diepxuan-repositories` — cấu hình Microsoft repo
+- `php-sqlsrv`, `php-pdo_sqlsrv`, `php-runkit7` — PHP extensions
 
-Danh sách package khả dụng có thể khác nhau theo distro và codename.
+Danh sách package khả dụng khác nhau theo distro và codename; xem
+[docs/Packages.md](docs/Packages.md) để biết version thật của từng codename.
 
 ## Hệ điều hành hỗ trợ
 
@@ -57,7 +58,7 @@ Ví dụ các codename đang được dùng:
 
 | Hệ điều hành | Codename |
 | --- | --- |
-| Debian 10 | `buster` |
+| Debian 10 | `buster` (không build được — EOL 2024-06-30) |
 | Debian 11 | `bullseye` |
 | Debian 12 | `bookworm` |
 | Debian 13 | `trixie` |
