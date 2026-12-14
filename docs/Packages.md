@@ -93,19 +93,45 @@ DiepXuan PPA cung cấp các packages cho Debian và Ubuntu, bao gồm:
 
 ### 2. Management Tools
 
-#### 2.1 management
+#### 2.1 diepxuan — nguồn của `ductn`, `lar`, `m2`
 
-**Package:** `management`
+**Không có package nào tên `management`.** Tài liệu cũ ghi sai; `apt install
+management` sẽ báo `Unable to locate package`.
+
+Repo `diepxuan/management` là **source package `diepxuan`**, build ra:
+
+| Package | Vai trò |
+|---|---|
+| `ductn` | CLI chính |
+| `lar` | Transitional → `ductn-lar` |
+| `m2` | Transitional → `ductn-m2` |
+| `ductn-dbgsym` | Debug symbols |
+
 **Repository:** `diepxuan/management`
 **URL:** https://github.com/diepxuan/management
 **Submodule path:** `src/diepxuan/management`
-**Mô tả:** Công cụ quản trị hệ thống
+**Source package:** `diepxuan`
 
-**Distributions:**
-- Debian: 10 (Buster), 11 (Bullseye), 12 (Bookworm)
-- Ubuntu: 18.04 (Bionic), 20.04 (Focal), 22.04 (Jammy), 24.04 (Noble), 24.10 (Oracular), 25.04 (Plucky)
+Ngoài ra repo này còn chứa `packages/ductn-ll/` (build `ductn-ll` tại chỗ).
+`ductn-lar` và `ductn-m2` **đã tách sang repo riêng** — xem §2.2.
 
-**Workflow:** `.github/workflows/management.yml`
+**Workflow:** `.github/workflows/main.yml` (ở repo `management`)
+
+#### 2.2 ductn-lar và ductn-m2 — repo riêng
+
+Hai wrapper tách khỏi `management` ngày 2026-12-13.
+
+| Package | Repo | Submodule | CLI |
+|---|---|---|---|
+| `ductn-lar` | [diepxuan/ductn-lar](https://github.com/diepxuan/ductn-lar) | `src/diepxuan/ductn-lar` | `lar` |
+| `ductn-m2` | [diepxuan/ductn-m2](https://github.com/diepxuan/ductn-m2) | `src/diepxuan/ductn-m2` | `m2` |
+
+**Vì sao tách:** khi còn trong pipeline `management`, hai package giữ version
+cố định `1.0.0+ppa~1`. reprepro dùng khoá `(package, version, codename)` nên
+mọi lần rebuild đều bị bỏ qua — chỉ 4/10 codename từng có chúng. Tách sang
+repo riêng cho phép `src/build.sh` ghim version theo codename.
+
+Chi tiết: [LAR-M2-SPLIT.md](LAR-M2-SPLIT.md).
 
 ### 3. Repository Setup
 
@@ -583,14 +609,38 @@ sudo apt install management
 
 ### Phiên bản hiện tại
 
-- **php-sqlsrv:** 5.12.0
-- **php-pdo_sqlsrv:** 5.12.0
-- **php-runkit7:** 4.0.0
-- **management:** 1.0.0
-- **diepxuan-repositories:** 1.0.0
+Bảng dưới **sinh tự động** từ index APT thật trong `dists/`, nên luôn khớp
+thứ người dùng cài được. Không sửa tay.
+
+<!-- BEGIN AUTO-GENERATED PACKAGE VERSIONS -->
+| Source package | `buster` | `bullseye` | `bookworm` | `trixie` | `bionic` | `focal` | `jammy` | `noble` | `oracular` | `plucky` |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **diepxuan** | `4.8.7` | `5.6.6`, `5.8.4` | `5.6.6`, `5.8.10` | `5.6.6`, `5.8.10` | `5.6.2` | `5.8.10` | `5.7.0`, `5.8.10` | `5.7.0`, `5.8.10` | `5.7.0`, `5.8.10` | `5.7.0`, `5.8.10` |
+| **diepxuan-archive-keyring** | – | `1.0.3` | `1.0.3` | `1.0.3` | `1.0.3` | `1.0.3` | `1.0.3` | `1.0.3` | – | `1.0.3` |
+| **diepxuan-repositories** | – | `1.0.2` | – | `1.0.2` | `1.0.2` | – | `1.0.2` | – | – | `1.0.2` |
+| **ductn-lar** | – | `1.0.0` | `1.0.0` | `1.0.0` | `1.0.0` | `1.0.0` | `1.0.0` | `1.0.0` | `1.0.0` | `1.0.0` |
+| **ductn-ll** | – | `1.0.0` | `1.0.0` | `1.0.0` | – | `1.0.0` | – | – | – | – |
+| **ductn-m2** | – | `1.0.0` | `1.0.0` | `1.0.0` | `1.0.0` | `1.0.0` | `1.0.0` | `1.0.0` | `1.0.0` | `1.0.0` |
+| **msodbcsql18** | – | `18.6.2.1-1` | `18.7.2.1-1` | – | – | – | – | `18.7.2.1-1` | `18.5.1.1-1` | – |
+| **php-pdo-sqlsrv** | `5.12.0` | `5.12.0`, `5.13.1` | `5.12.0`, `5.13.1` | `5.13.1` | `5.13.1` | `5.12.0`, `5.13.1` | `5.12.0`, `5.13.1` | `5.12.0`, `5.13.1` | – | `5.12.0`, `5.13.1` |
+| **php-runkit7** | `4.0.0a6` | `4.0.0a7` | `4.0.0a7` | `4.0.0a7` | `4.0.0a7` | `4.0.0a6`, `4.0.0a7` | `4.0.0a7` | `4.0.0a7` | – | `4.0.0a6`, `4.0.0a7` |
+| **php-sqlsrv** | `5.12.0` | `5.12.0`, `5.13.1` | `5.12.0`, `5.13.1` | `5.13.1` | `5.13.1` | `5.12.0`, `5.13.1` | `5.12.0`, `5.13.1` | `5.12.0`, `5.13.1` | – | `5.12.0`, `5.13.1` |
+| **unixodbc** | – | `2.3.11-3` | – | – | – | – | – | – | – | – |
+
+_Sinh tự động từ `dists/*/main/binary-amd64/Packages` bằng `scripts/gen-package-versions.py`. Không sửa tay._
+<!-- END AUTO-GENERATED PACKAGE VERSIONS -->
+
+Cập nhật lại bảng sau khi publish:
+
+```bash
+python3 scripts/gen-package-versions.py --write
+```
+
+CI sẽ chạy `--check` và fail nếu bảng lệch index thật.
 
 ### Cập nhật gần nhất
 
+- **2026-12-13:** Tách `ductn-lar`/`ductn-m2` sang repo riêng, phủ 9/10 codename
 - **2026-04-26:** Cập nhật tài liệu sang tiếng Việt
 - **2026-04-25:** Thêm diepxuan-repositories package
 - **2026-04-22:** Khởi tạo PPA

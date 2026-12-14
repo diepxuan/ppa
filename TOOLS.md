@@ -41,7 +41,8 @@ Theo OpenClaw docs (`concepts/agent-workspace.md`), `TOOLS.md` là
 
 ### Debian
 
-- buster (10)
+- buster (10) — **không build được**: Debian 10 hết LTS 2024-06-30, archive
+  trả 404. Vẫn giữ codename để user cũ cài được các bản đã publish trước đó.
 - bullseye (11)
 - bookworm (12)
 - trixie (13)
@@ -59,16 +60,24 @@ Theo OpenClaw docs (`concepts/agent-workspace.md`), `TOOLS.md` là
 
 ## 4. Packages
 
-| Package | Mô tả |
-|---------|-------|
-| ductn | DiepXuan CLI tool |
-| management | DiepXuan management tools |
-| diepxuan-archive-keyring | APT keyring package |
-| php-sqlsrv | SQL Server driver cho PHP |
-| php-pdo_sqlsrv | PDO SQL Server driver cho PHP |
-| php-runkit7 | PHP runkit7 extension |
+| Package | Mô tả | Nguồn |
+|---------|-------|-------|
+| ductn | DiepXuan CLI tool | `diepxuan/management` |
+| ductn-ll | Wrapper `ll` | `diepxuan/management` (`packages/ductn-ll`) |
+| ductn-lar | Wrapper `lar` | `diepxuan/ductn-lar` |
+| ductn-m2 | Wrapper `m2` | `diepxuan/ductn-m2` |
+| lar, m2 | Transitional → `ductn-lar`/`ductn-m2` | `diepxuan/management` |
+| diepxuan-archive-keyring | Cấu hình PPA cho APT | `diepxuan/diepxuan-archive-keyring` |
+| diepxuan-repositories | Cấu hình Microsoft repo | `diepxuan/package-repositories` |
+| php-sqlsrv | SQL Server driver cho PHP | `diepxuan/php-sqlsrv` |
+| php-pdo_sqlsrv | PDO SQL Server driver cho PHP | `diepxuan/php-pdo_sqlsrv` |
+| php-runkit7 | PHP runkit7 extension | `diepxuan/php-runkit7` |
 
-Danh sách khả dụng thay đổi theo distro/codename. Xem `pool/` cho danh sách thực tế.
+**Không có package tên `management`.** Repo `diepxuan/management` là source
+package `diepxuan`, build ra `ductn`, `lar`, `m2`.
+
+Version thật của từng package theo codename: xem bảng sinh tự động trong
+`docs/Packages.md`, hoặc chạy `python3 scripts/gen-package-versions.py`.
 
 ---
 

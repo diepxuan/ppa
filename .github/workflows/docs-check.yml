@@ -1,0 +1,56 @@
+# Kiểm tài liệu không bị lệch so với index APT thật.
+#
+# Bảng version trong docs/Packages.md sinh tự động từ
+# dists/*/main/binary-amd64/Packages. Mỗi lần publish, index đổi nên bảng
+# phải được sinh lại. Job này chặn trường hợp quên.
+name: docs check
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "docs/**"
+      - "scripts/**"
+      - "dists/**"
+      - ".github/workflows/docs-check.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "docs/**"
+      - "scripts/**"
+      - "dists/**"
+      - ".github/workflows/docs-check.yml"
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  package-versions:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          submodules: false
+
+      - name: Check generated version table
+        run: |
+          python3 scripts/gen-package-versions.py --check
+
+  script-syntax:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          submodules: false
+
+      - name: Python syntax
+        run: |
+          python3 -m py_compile scripts/gen-package-versions.py
+
+      - name: Shell syntax
+        run: |
+          bash -n install.sh

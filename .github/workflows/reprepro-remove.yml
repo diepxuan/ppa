@@ -1,0 +1,88 @@
+# Xoá một package khỏi những codename chỉ định trong database reprepro.
+#
+# Dùng cho trường hợp hiếm: một bản cũ có version cao hơn bản mới (ví dụ
+# `1.0.0+ppa~1` > `1.0.0+debian~12` theo dpkg), nên reprepro từ chối bản mới
+# và không có cách nào publish đè. Phải xoá bản cũ trước.
+#
+# Chỉ chạy tay (workflow_dispatch) vì đây là thao tác không hoàn tác được.
+# Cần GPG_KEY để ký lại index sau khi xoá.
+name: reprepro remove package
+
+on:
+  workflow_dispatch:
+    inputs:
+      packages:
+        description: "Tên package, cách nhau dấu phẩy"
+        required: true
+        default: "ductn-lar,ductn-m2"
+      codenames:
+        description: "Codename, cách nhau dấu phẩy"
+        required: true
+        default: "bullseye,bookworm,trixie"
+      dry_run:
+        description: "Chỉ in ra, không sửa gì"
+        type: boolean
+        required: true
+        default: true
+
+concurrency:
+  group: reprepro-remove
+  cancel-in-progress: false
+
+jobs:
+  remove:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          submodules: false
+
+      - name: Setup GPG
+        uses: diepxuan/.github/.github/actions/gpg-setup@main
+        with:
+          gpg_key: ${{ secrets.GPG_KEY }}
+          gpg_key_id: ${{ secrets.GPG_KEY_ID }}
+          committer_email: ${{ secrets.GIT_COMMITTER_EMAIL }}
+          committer_name: ${{ github.repository_owner }}
+
+      - name: Show current state
+        run: |
+          for pkg in $(echo "${{ inputs.packages }}" | tr ',' ' '); do
+            echo "=== $pkg ==="
+            reprepro -b . ls "$pkg" || true
+          done
+
+      - name: Remove
+        if: ${{ !inputs.dry_run }}
+        run: |
+          set -e
+          for pkg in $(echo "${{ inputs.packages }}" | tr ',' ' '); do
+            for codename in $(echo "${{ inputs.codenames }}" | tr ',' ' '); do
+              echo "=== remove $pkg from $codename ==="
+              reprepro -b . remove "$codename" "$pkg" || true
+            done
+          done
+          reprepro -b . export || true
+          reprepro -b . deleteunreferenced || true
+
+      - name: Verify after removal
+        if: ${{ !inputs.dry_run }}
+        run: |
+          for pkg in $(echo "${{ inputs.packages }}" | tr ',' ' '); do
+            echo "=== $pkg còn lại ==="
+            reprepro -b . ls "$pkg" || echo "(không còn bản nào)"
+          done
+
+      - name: Commit and push
+        if: ${{ !inputs.dry_run }}
+        run: |
+          git add db/ dists/ pool/ conf/ lists/ || true
+          if git diff --cached --quiet; then
+            echo "Không có thay đổi để commit."
+            exit 0
+          fi
+          git commit -m "chore(reprepro): remove ${{ inputs.packages }} from ${{ inputs.codenames }}"
+          git push || { git pull --rebase && git push; }
