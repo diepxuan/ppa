@@ -48,29 +48,39 @@ jobs:
           committer_email: ${{ secrets.GIT_COMMITTER_EMAIL }}
           committer_name: ${{ github.repository_owner }}
 
+      - name: Install reprepro
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends reprepro gnupg
+
       - name: Show current state
         run: |
+          set -euo pipefail
+          command -v reprepro >/dev/null || { echo "::error::reprepro missing"; exit 1; }
           for pkg in $(echo "${{ inputs.packages }}" | tr ',' ' '); do
             echo "=== $pkg ==="
-            reprepro -b . ls "$pkg" || true
+            reprepro -b . ls "$pkg"
           done
 
       - name: Remove
         if: ${{ !inputs.dry_run }}
         run: |
-          set -e
+          set -euo pipefail
+          command -v reprepro >/dev/null || { echo "::error::reprepro missing"; exit 1; }
           for pkg in $(echo "${{ inputs.packages }}" | tr ',' ' '); do
             for codename in $(echo "${{ inputs.codenames }}" | tr ',' ' '); do
               echo "=== remove $pkg from $codename ==="
-              reprepro -b . remove "$codename" "$pkg" || true
+              # 'Not removed as not found' là bình thường nếu bản đó không có.
+              reprepro -b . remove "$codename" "$pkg"
             done
           done
-          reprepro -b . export || true
-          reprepro -b . deleteunreferenced || true
+          reprepro -b . export
+          reprepro -b . deleteunreferenced
 
       - name: Verify after removal
         if: ${{ !inputs.dry_run }}
         run: |
+          set -euo pipefail
           for pkg in $(echo "${{ inputs.packages }}" | tr ',' ' '); do
             echo "=== $pkg còn lại ==="
             reprepro -b . ls "$pkg" || echo "(không còn bản nào)"
