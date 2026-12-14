@@ -54,26 +54,6 @@ MD5sum: 65f7af432f2d57793449187bb6a1bb94
 Description: debug symbols for ductn
 Build-Ids: 0fea5392059042c17eeb05d1db4aa1730b945414
 
-Package: ductn-lar
-Version: 1.0.0+ppa~1
-Architecture: all
-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
-Installed-Size: 10
-Depends: ductn
-Conflicts: lar
-Replaces: lar
-Provides: lar
-Homepage: https://ppa.diepxuan.com
-Priority: optional
-Section: devel
-Filename: pool/main/d/ductn-lar/ductn-lar_1.0.0+ppa~1_all.deb
-Size: 1568
-SHA256: 7583fd568da73fcc71a2e42c4a0ea79429711230efa91c9194cb2384fcdb4426
-SHA1: 7997e8bf7109e6b3b0c1b2f3dd6ccd74b3f4771c
-MD5sum: b322076cba5cd4e10480fa4b7201ec12
-Description: DiepXuan Laravel CLI wrapper
- Provides the lar command and forwards arguments to ductn php:lar.
-
 Package: ductn-ll
 Version: 1:1.0.0+ppa~1
 Architecture: all
@@ -89,26 +69,6 @@ SHA1: e6ff9f970d51cd2aad3d4481787b3c5067929365
 MD5sum: 4a7333c111932a674daa865f24e8f902
 Description: DiepXuan ll command wrapper
  Provides the ll command as a convenient ls -lah wrapper.
-
-Package: ductn-m2
-Version: 1.0.0+ppa~1
-Architecture: all
-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
-Installed-Size: 10
-Depends: ductn
-Conflicts: m2
-Replaces: m2
-Provides: m2
-Homepage: https://ppa.diepxuan.com
-Priority: optional
-Section: devel
-Filename: pool/main/d/ductn-m2/ductn-m2_1.0.0+ppa~1_all.deb
-Size: 1576
-SHA256: 41120826d1b501b4461d5fea9e433b354fa010cc198beee2d8d422e3e0e23ce9
-SHA1: b773f1ac8db169016536b5e60b88017fcee85b07
-MD5sum: 003976d63a0c66ff032732528ff18cf1
-Description: DiepXuan Magento 2 CLI wrapper
- Provides the m2 command and forwards arguments to ductn php:m2.
 
 Package: lar
 Source: diepxuan
