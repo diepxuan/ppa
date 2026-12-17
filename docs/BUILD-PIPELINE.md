@@ -4,7 +4,7 @@ Tài liệu này mô tả **chính xác** đường đi từ lúc Sếp sửa co
 lúc người dùng `apt install` được bản mới. Mọi bước dưới đây đã được đối chiếu
 với workflow thật trong repo, không phải mô tả lý thuyết.
 
-Đo ngày 2026-12-14.
+Đo ngày 2026-12-14, cập nhật 2026-12-17.
 
 ---
 
@@ -219,6 +219,18 @@ src/diepxuan/management     → khớp   (commit con trỏ)
 src/diepxuan/management/foo → khớp   (đổi file bên trong submodule)
 src/diepxuan/management2    → KHÔNG khớp (không bị nhầm)
 ```
+
+Mức độ kiểm chứng của hai sửa đổi trên: **đã test bằng mô phỏng local**
+(chạy đúng đoạn shell trên repo này, cho cả 3 trường hợp, và cả nhánh
+`CHANGES` rỗng vẫn fallback an toàn về build-tất-cả). **Chưa có run CI thật
+nào đi qua nhánh này**, vì thay đổi nằm ở `.github/workflows/main.yml` — mà
+file đó nằm trong `paths-ignore` của chính nó. Lần CI thật đầu tiên sẽ là lần
+publish kế tiếp (push vào submodule hoặc `workflow_dispatch`).
+
+Điều cần theo dõi ở lần đó: `detect-changes` phải in `Will build` với **một**
+module thay vì cả 7. Nếu vẫn ra 7, quay lại xem nhánh `HEAD~1...HEAD` có bị
+rỗng không (shallow clone sẽ làm nó rỗng — checkout đã dùng `fetch-depth: 0`
+nên không gặp).
 
 ### 4.2 `package-build` — matrix
 
