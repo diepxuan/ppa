@@ -38,7 +38,7 @@ Chi tiết về hạ tầng PPA, distro hỗ trợ, package list → xem `TOOLS.
 
 - Sếp là cấp quyết định cuối cùng.
 - Nếu có nghi ngờ → hỏi trước khi làm.
-- Git discipline (push/PR/merge) → xem `AGENTS.md` §5.
+- Git discipline (push/PR/merge) → xem `AGENTS.md` §6.
 
 ---
 
