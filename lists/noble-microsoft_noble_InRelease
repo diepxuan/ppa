@@ -5,40 +5,40 @@ Origin: microsoft-ubuntu-noble-prod noble
 Label: microsoft-ubuntu-noble-prod noble
 Suite: noble
 Codename: noble
-Date: Sat, 12 Dec 2026 05:50:04 +0000
+Date: Thu, 17 Dec 2026 01:08:54 +0000
 Architectures: amd64 arm64 armhf all
 Components: main
 Acquire-By-Hash: yes
 SHA256:
- fa9043c297265df0d31fda011853b02438f91178c295169d53c6bcdb365605c4          5778883 main/binary-amd64/Packages
- e570aeb4479a65bdaecd5daadd406390f78c84e804a65f17b872e5131c5eb79f           941742 main/binary-amd64/Packages.gz
- e6c4ce4170be339a109b1d4ddfc6f23df485f58c79243f6db9f7174621784a80          5538276 main/binary-arm64/Packages
- 893aa318928048ebf724772c5c7ca828113110da8c6264efbd60f451650701d6           864770 main/binary-arm64/Packages.gz
+ 0caa7e93b344fd7b53ba078c8dae2f713912ffad7979dedaaa96e811480ce4db          6011915 main/binary-amd64/Packages
+ ce92d93166c5bb4d358103bc8f9d35e03c43a05163ce215a9e30f618b627da2d           977496 main/binary-amd64/Packages.gz
+ c7cf6d5475cc37a46abc910dd7e0c834f05a469b437da935e286bf16e10f4c06          5771302 main/binary-arm64/Packages
+ 2cfa7dc71e673e0424e654f05a717c525d861acb5e732bef6f9ba759b98709af           899319 main/binary-arm64/Packages.gz
  48805ec22867395f519353a1d045522a1d9c2449e88e084c107f6127836db5cb           127407 main/binary-armhf/Packages
- 855e66384912b0b64aacb706c9f45181aedbf807a9c7a1a749fab7eb34a4507f            12664 main/binary-armhf/Packages.gz
+ f444beb4c549eaf950b4f3139304fa26e8ddfc425ff7c0465414de7d41fe14fc            12664 main/binary-armhf/Packages.gz
  02a286fba8da781e74ece2f278cd134374e6eed4f75be7dc026a9a9fb35aa37b             1593 main/binary-all/Packages
- 6feb2117505fbe16b4591b6328874a3f90c705d8a9c89bfea2968ca0cca4f5fd              640 main/binary-all/Packages.gz
+ 8164faf50952954f7575e3f42a7624ba394af7f14ff8053ff67eb794cdf75623              640 main/binary-all/Packages.gz
  be000a08b1fc8bd4060d3976e8970ae04478fa22c50bb2ebde5ab6772c731496           174745 main/source/Sources
- 9d607752a3211cf3fc92997cf051ac14d7589fda3f802dc782971bf01656898c            54440 main/source/Sources.gz
+ 3766d52842aa005c1adc3c1fd92eab199672e5d77c812bd9c12b5c6b9d149ccd            54440 main/source/Sources.gz
 SHA512:
- 449a69813d58a6f078c69b19961306bc2701a58fd5876125510b333ce56a097a74af97e75232e423bb756c350a15100953e1fd3cd43beed6c5fb80c749d78e7a          5778883 main/binary-amd64/Packages
- fc6c6bcb4f7bf6fc245812044f6687572dcddf40973c6e3c81e578862d99bfcbfce7af20dd5b29d93ffb70a78a77b8a547400f0393feb7c6a4c7336555f7b234           941742 main/binary-amd64/Packages.gz
- 17f6b60c1ad8ad3924d19858d67c75ee46c55f08160643c6bba9a2a5a90d6cbb1e1971268266996e807fd06a0d5edfbd69a8e5957faaab513f4f927a307d22fd          5538276 main/binary-arm64/Packages
- d6d201ccf3296735acc328ef958a3ee6678f3086ae11b215ca1ca5c89d0e66dc97666b849099450e775b491375c46d9a0d3be94406d4cac7eb5d44eb50ed27d5           864770 main/binary-arm64/Packages.gz
+ 3898a7e8efaa689a0fb7ac818644a7645afb2e40898aee956469eb7c70022794b9470b2ff938da6dee00bf8c73d312a8440c59e67ea9cd215cfa4a1578c11581          6011915 main/binary-amd64/Packages
+ 9bd7f5cb097729412bd403439d5661430aa50fd5fb46d10f4f1fd21e5c16162084f0bbe90e1dd41b9f8c51c0f73d08bae253fddf0725c33fe36221891dd4acdb           977496 main/binary-amd64/Packages.gz
+ 220d064fae6788ce8ed5a77692a36f3a792778baebef78b805bfadd408188d24f46eedf46e54aa5f5ed82c4620e6692ac0784c89650c337f77534a7a32843a05          5771302 main/binary-arm64/Packages
+ 3237123d235d2aae97676f4b9629ee84cd7cbba58aa2d9807a3fcb0c98d5a27ad982c0e345689828eea973a961828be1cb5096699f315ecfc043793d6cc020b7           899319 main/binary-arm64/Packages.gz
  6f882754ef956b1057e4ee7f3b25ec125e8373bbd48ded52294f85bb3ff49c06f58938a6070b26f0c981faf8d1ea6833a94e04e1b31dbdebc5de6bb7243da84b           127407 main/binary-armhf/Packages
- c05ea0ac22cc39cb80d32932aaf36efc7e7f983608c4c72ce3cc4765fc94a5d63671a3b66a4da4073ebb60176bbf557d8fd3896f1413cfa8dc29112121add8e7            12664 main/binary-armhf/Packages.gz
+ 03e4a2a4eb4d3a2da684d2fcbcd28526ff6f611a41395f55ed06fbb723fc35507c903cd52f02d3ea58da7ab8aa4418fd1b27cf32a0f5e4286a558f791d2298a5            12664 main/binary-armhf/Packages.gz
  95e155d4ab2aff94c217ed5498a69e03c83898e26ad8732a8f10e7c10d17ecb25cff367610b8d696269a6f6b8cf1eb6e33b38eadd944077dfc81a878d2f25c81             1593 main/binary-all/Packages
- c9a67130263cfb3f700f51957d600866c9cdcbe7036b6e3c90963199451fbd5b9e3899451e605733221940fa1109b0ff50789a31dbd4cbcf1c24bbcb803757b5              640 main/binary-all/Packages.gz
+ 1f5b4c5ce504b0812e3892bacf36577ef10550cfd642a23b308aa490ee193e2f83a2314a6c1c239a66406681ea8272eccbb545066968d83592d7961043dfdca4              640 main/binary-all/Packages.gz
  a77e4bc182c64ee0f195b2d9e270e8bfcaf3ae23f5b0430b230ac4ffa844fb770ec0f1d48a74b0f7113b9aa4c0ee1c2cc39ec7638a6672a2b157c1b20414ee82           174745 main/source/Sources
- c8667d86bd743a020346c606b03debca234bcb7d5ec3ed84a8e1ec8b238f22ed46d613624be29142a0456bf5294cd38ae839034e93cbaab06ea6318db7aab692            54440 main/source/Sources.gz
+ ef470497dc11ef65a609ffac7bd665e09a10067dc597fcfdcde52d416b6f03e17d7c9153cf060e67c6c5899b3163e7b53d8c410bc0272effa976ef737aadaf06            54440 main/source/Sources.gz
 
 -----BEGIN PGP SIGNATURE-----
 Version: BSN Pgp v1.0.0.0
 
-iQEcBAEBCAAGBQJrHOEPAAoJEOs+lK2+EinPtWkIAIiwFm/FQ5vi6MxbTZz5XYRE
-zNTFf5YJJqkGUYv/XU3zula6agnYoD2692CAZ6Nl948UcOUgPfqkI8Gg3WuX1OI2
-Y4QZ0oUI7zQgsY8UubNyrwJV28EBcj3DFaALe6BHyL6VYjSn84KiyK8U9CJb5rwf
-02I+tZV88Fv26pkDtpJpxQ0OMsCfYwxSpsD5U7+cFyASlJnR22m1ytCZ1TswXAAh
-0+xKoeaB7nYcWCALka1kI2fLBMq4776YGTH+79VWwwptrn/BqlrhT2lP7R3bxizd
-68FODRrTGTfGAf0W8uqFpgIyz6FtK+iVgPFaP9zjfUfprG6foCPMzldgPVZosUE=
+iQEcBAEBCAAGBQJrIzazAAoJEOs+lK2+EinP+lMH/1KdVYyQEmFsGdTlLzIBHWme
+U+iuFUmrk/xdfNo5dPc3LRoNoxROVJDjVpirvNM15o2qNXSmEIlJ72F5Rf3zAJe5
+RaMbQrGDMD+VJ23Gp/4ySw+CEX1AuDpjWZ4yyOwXhaQdRTYAR9RMX6uqdQmD2Jqx
+fhDqXk+SH+5ex4+C1NENJ2WE9Ee8LeX3tsYDqrgpN6BjD2w1+aO+GkHX3HblIcIf
+sB4YIfzUh7LIRlT3fdpS0Mx8MVyMnr8/sHrlbKuqaxDA2dyKqS6qjz5reCB0BcxQ
+qa6466L+k7m9eNtHcElRacyoTYop9jFsbH7UPSSjg3WVbTMtsRlDX7fZipKr5do=
 -----END PGP SIGNATURE-----
