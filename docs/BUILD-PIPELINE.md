@@ -50,17 +50,22 @@ nhau bằng **con trỏ submodule**, không phải bằng artifact upload.
 │  .github/workflows/main.yml                                             │
 │      ├─ detect-changes   đọc `git submodule status`, so `git diff`       │
 │      │                                                                  │
-│      └─ package-build    matrix, max-parallel: 1                        │
+│      └─ package-build    matrix, KHÔNG giới hạn song song               │
 │            gọi diepxuan/.github/.../debian-package-ppa.yml@main         │
 │            cho mỗi module × 10 distro × 1 arch = 10 job                 │
 │                                                                         │
-│            mỗi job:                                                     │
+│            mỗi job (chỉ BUILD, không ghi db/):                          │
 │              ├─ docker run <image>:<version> bash .../src/build.sh      │
 │              │     (build lại .deb bên trong container của distro đó)   │
+│              └─ upload artifact deb-<module>-<codename>                 │
+│                                                                         │
+│            rồi MỘT job `publish` cho mỗi module (needs: package-build): │
+│              ├─ download toàn bộ artifact                               │
 │              ├─ reprepro -V includedeb <codename> <file>.deb            │
+│              │     (bỏ qua nếu version đã có / pool đã có file)         │
 │              ├─ reprepro update    (kéo package Microsoft)              │
 │              ├─ reprepro clearvanished / deleteunreferenced             │
-│              └─ git add db/ conf/ pool/ dists/ lists/ ; commit ; push   │
+│              └─ git add -A ; commit ; push (retry, fail rõ)             │
 │                    ↑                                                    │
 │                    └─ commit "Auto-commit add .deb files to APT repo"   │
 └───────────────────────────────────┬─────────────────────────────────────┘
@@ -236,13 +241,25 @@ nên không gặp).
 
 ```yaml
 strategy:
-  max-parallel: 1     # chỉ 1 job tại một thời điểm
+  fail-fast: false
+  # KHÔNG đặt max-parallel. Build song song được vì nó không ghi db/;
+  # việc ghi db/ đã dồn vào job `publish` bên trong workflow dùng chung.
 matrix:
   package: ${{ fromJson(needs.detect-changes.outputs.packages) }}
 uses: diepxuan/.github/.github/workflows/debian-package-ppa.yml@main
 with:
   module: ${{ matrix.package }}
 ```
+
+Vì sao từng có `max-parallel: 1`: `db/packages.db` là **một file Berkeley DB
+nhị phân dùng chung cho cả 10 codename**. Khi mỗi job distro tự
+`reprepro includedeb` rồi commit, hai job bất kỳ sửa cùng một file nhị phân;
+job sau bị từ chối push, `git pull --rebase` conflict, và `git push || true`
+nuốt lỗi nên package mất mà job vẫn xanh.
+
+Nay build tách khỏi ghi: chỉ job `publish` (một job cho mỗi module, và bước
+`includedeb` chạy tuần tự trong job đó) chạm `db/`. Chi tiết và bốn lỗi thật
+đã gặp khi bỏ giới hạn: xem [MAX-PARALLEL.md](MAX-PARALLEL.md).
 
 Bên trong workflow dùng chung, với mỗi module sinh ra **10 job**, mỗi job một
 distro:
@@ -260,10 +277,13 @@ distro:
 | ubuntu-24.10 | `ubuntu:24.10` | oracular |
 | ubuntu-25.04 | `ubuntu:25.04` | plucky |
 
-`max-parallel: 1` là **bắt buộc**: reprepro là single-writer, hai job includedeb
-đồng thời sẽ hỏng `db/`.
+**Không còn `max-parallel`.** Trước đây nó là bắt buộc vì reprepro là
+single-writer: hai job `includedeb` đồng thời sẽ hỏng `db/`. Nay build không
+còn chạm `db/` — chỉ job `publish` ghi, và `publish` chạy một lần cho mỗi
+module với vòng `includedeb` tuần tự bên trong. Vì vậy 10 distro build song
+song an toàn.
 
-### 4.3 Các bước trong một job
+### 4.3 Các bước — job BUILD (song song)
 
 ```bash
 # 1. build lại .deb bên trong container của đúng distro
@@ -272,26 +292,42 @@ docker run --rm --platform=linux/amd64 \
   -v $(pwd):/src \
   <base_image> bash -c "bash /src/<module>/src/build.sh"
 
-# 2. đưa .deb vào APT repository
-reprepro -V includedeb <codename> src/diepxuan/<module>/dists/<file>.deb
+# 2. đẩy .deb ra artifact — KHÔNG chạm db/
+#    actions/upload-artifact@v4
+#      name: deb-<module>-<codename>
+#      path: src/diepxuan/<module>/dists/*.deb
+```
 
-# 3. kéo package Microsoft (msodbcsql18, unixodbc, ...)
+### 4.4 Các bước — job `publish` (một job cho mỗi module, `if: always()`)
+
+```bash
+# 1. tải toàn bộ artifact của module này
+# 2. includedeb tuần tự; bỏ qua nếu (package, version) đã có, hoặc pool đã có
+#    file cùng tên với nội dung khác
+reprepro -V includedeb <codename> <file>.deb
+
+# 3. chỉ khi CÓ bản mới thêm: kéo package Microsoft
 reprepro --ignore=forbiddenchar --noskipold update
 reprepro clearvanished
 reprepro deleteunreferenced
 
-# 4. commit + push
-git add db/ conf/ pool/ dists/ lists/
+# 4. commit + push, có retry; thất bại thì job đỏ (không có '|| true')
+git add -A
 git commit -m "Auto-commit add .deb files to APT repository"
 git push
 ```
 
-Điểm quan trọng: bước `git stash` trước `includedeb` sẽ **xoá** `.deb` nếu
-nó nằm trong thư mục bị `.gitignore`. Vì vậy `src/build.sh` phải ghi artifact
-ra `<repo>/dists/` (không phải `src/dists/`) và `.gitignore` phải dùng `dists/`
-chứ không phải `src/dists/`.
+Điểm quan trọng: `src/build.sh` phải ghi artifact ra `<repo>/dists/` (không
+phải `src/dists/`) và `.gitignore` phải dùng `dists/` chứ không phải
+`src/dists/`. Bước upload artifact đọc đúng đường dẫn đó
+(`src/diepxuan/<module>/dists/*.deb`); ghi nhầm chỗ thì artifact rỗng và
+`if-no-files-found: error` sẽ làm job đỏ ngay.
 
-### 4.4 Chữ ký index
+Bản cũ có `git stash` trước `includedeb`; nó đã bị bỏ cùng với việc tách
+build khỏi publish — và trước đây chính `git stash` là thứ xoá `.deb` khi
+nó nằm trong thư mục bị `.gitignore`.
+
+### 4.5 Chữ ký index
 
 `conf/distributions` khai `SignWith: 7E0EC917A5074BD3`. Mỗi lần export,
 reprepro ký lại `dists/<codename>/InRelease`. Vì vậy job cần `GPG_KEY` (khoá
@@ -456,7 +492,8 @@ Kỳ vọng sau một lần publish thành công: `pool` và index cùng số fi
 ## 10. Điều không làm
 
 - Không sửa tay `pool/`, `dists/`, `db/`. Sinh lại bằng reprepro.
-- Không bỏ `max-parallel: 1` khi chưa có cơ chế lock khác.
+- Không thêm job nào khác chạm `db/` ngoài `publish`. Nếu buộc phải, thêm
+  `concurrency` với group cố định để serialize — xem MAX-PARALLEL.md §5.2.
 - Không commit private key. `key.gpg`, `Release.gpg`, `keyrings/*.gpg` là
   public key — commit bình thường.
 - Không chạy `reprepro-remove` với `dry_run=false` mà chưa xem dry-run trước.
