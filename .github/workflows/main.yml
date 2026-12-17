@@ -99,7 +99,9 @@ jobs:
     permissions:
       contents: write
     strategy:
-      max-parallel: 1 # Chỉ chạy 1 matrix job tại 1 thời điểm
+      # Không giới hạn song song: mỗi module là một lần gọi workflow riêng, và
+      # bên trong mỗi lần chỉ có MỘT job `publish` ghi db/. Việc serialize đã
+      # chuyển xuống tầng đó (xem diepxuan/.github/debian-package-ppa.yml).
       fail-fast: false
       matrix:
         package: ${{ fromJson(needs.detect-changes.outputs.packages) }}
