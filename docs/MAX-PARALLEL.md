@@ -183,7 +183,7 @@ Run tổng vẫn báo `failure` — đúng, vì các distro EOL (buster, bullsey
 oracular) fail build. Nhưng publish cho những distro thành công vẫn chạy nhờ
 `if: always()`, thay vì bị skip như lần đầu.
 
-### 5.1 Năm lỗi lộ ra trong quá trình test
+### 5.1 Sáu lỗi lộ ra trong quá trình test
 
 Bảng dưới là những gì chỉ thấy khi chạy thật, không đoán trước được.
 
@@ -194,6 +194,13 @@ Bảng dưới là những gì chỉ thấy khi chạy thật, không đoán tr�
 | 3 | `Rebase conflict` trên `db/` | job nào cũng commit vì `reprepro update` luôn sửa `db/` | chỉ commit khi có bản mới thật |
 | 4 | `403 Forbidden` Microsoft repo | runner 26.04 có source Microsoft không phát hành | bỏ source đó trước `apt update` |
 | 5 | `Rebase conflict` khi 7 module cùng chạy | bỏ `max-parallel` tầng module → 7 `publish` đồng thời | `concurrency` tầng job, group cố định |
+| 6 | run PR báo `failure` dù `detect-changes` success | `packages=[]` không phải chuỗi rỗng → matrix rỗng vẫn được gọi | ghi chuỗi rỗng, và guard thêm `!= '[]'` |
+
+Lỗi #6 chỉ lộ ra khi mở PR cho chính thay đổi này: `pull_request` cũng
+trigger `main.yml`. Khi `detect-changes` không thấy package nào, nó ghi
+`packages=[]`; chuỗi `"[]"` không rỗng nên điều kiện `!= ''` vẫn đúng, và
+`package-build` được gọi với matrix rỗng → GitHub báo run `failure` dù job duy
+nhất `success`. Lỗi này có từ trước (cùng dấu hiệu ở run `49199482217`).
 
 ### 5.2 Lỗi #3 là quan trọng nhất
 

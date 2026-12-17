@@ -87,7 +87,14 @@ jobs:
 
           if [[ "$CHANGED_PACKAGES" == "[]" ]]; then
             echo "No package changes detected"
-            echo "packages=[]" >> $GITHUB_OUTPUT
+            # Ghi chuỗi RỖNG, không ghi "[]".
+            #
+            # Điều kiện của package-build là `outputs.packages != ''`, nên
+            # giá trị "[]" (chuỗi 2 ký tự) vẫn lọt qua và matrix rỗng được
+            # gọi — GitHub báo failure cho run dù detect-changes thành công.
+            # Đã thấy ở run 50002784291 và 49199482217. Chuỗi rỗng làm điều
+            # kiện sai đúng như ý.
+            echo "packages=" >> $GITHUB_OUTPUT
           else
             echo "packages=$CHANGED_PACKAGES" >> $GITHUB_OUTPUT
             echo "Will build: $CHANGED_PACKAGES"
@@ -95,7 +102,9 @@ jobs:
 
   package-build:
     needs: detect-changes
-    if: needs.detect-changes.outputs.packages != ''
+    # Kiểm cả hai dạng: chuỗi rỗng, và '[]' nếu ai đó sau này quên sửa
+    # detect-changes. Matrix rỗng làm run đỏ dù detect-changes xanh.
+    if: needs.detect-changes.outputs.packages != '' && needs.detect-changes.outputs.packages != '[]'
     permissions:
       contents: write
     strategy:
