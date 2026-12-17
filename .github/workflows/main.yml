@@ -53,7 +53,19 @@ jobs:
           fi
 
           # Get changed files
-          CHANGES=$(git diff --name-only origin/$BASE_REF...HEAD 2>/dev/null || git diff --name-only HEAD~1...HEAD 2>/dev/null || echo "")
+          #
+          # Khi push lên main, `origin/$BASE_REF...HEAD` rỗng vì HEAD ==
+          # origin/main (đã đo trên run 49305248065: "Changes detected:" trống).
+          # Chuỗi `||` không giúp vì lệnh đầu exit 0. Vì vậy phải xét từng
+          # lệnh: chỉ dùng diff ba chấm khi nó CÓ nội dung, còn không thì
+          # so với commit trước.
+          CHANGES=""
+          if [[ -n "$BASE_REF" ]]; then
+            CHANGES=$(git diff --name-only "origin/${BASE_REF}...HEAD" 2>/dev/null || true)
+          fi
+          if [[ -z "$CHANGES" ]]; then
+            CHANGES=$(git diff --name-only "HEAD~1...HEAD" 2>/dev/null || true)
+          fi
 
           echo "Changes detected: $CHANGES"
 
@@ -62,7 +74,10 @@ jobs:
           if [[ -n "$CHANGES" ]]; then
             CHANGED_JSON="[]"
             for submodule in $(git submodule status | awk '{print $2}' | grep '^src/diepxuan/' | sed 's|^src/diepxuan/||' | sed 's|/$||'); do
-              if echo "$CHANGES" | grep -q "^src/diepxuan/$submodule/"; then
+              # Commit chỉ dời con trỏ submodule cho name đúng 'src/diepxuan/<submodule>'
+              # KHÔNG có dấu '/' cuối, nên pattern cũ "^.../$submodule/" không khớp.
+              # Khớp cả hai dạng: có và không có '/'.
+              if echo "$CHANGES" | grep -qE "^src/diepxuan/$submodule(/|$)"; then
                 echo "Package '$submodule' has changes"
                 CHANGED_JSON=$(echo "$CHANGED_JSON" | jq -c ". + [\"$submodule\"]")
               fi
