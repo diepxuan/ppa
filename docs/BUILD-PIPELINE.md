@@ -444,6 +444,14 @@ Bảng dưới là những lỗi đã làm hỏng CI thật, ghi lại để kh�
 | 17 | php 10/10 distro fail từ một commit | `debian/compat` thêm ngày 2026-05-02, không ai thấy vì index vẫn phục vụ bản cũ | kiểm tra job count; đừng chỉ xem index |
 | 18 | `package-sync` force-push sang repo con khi PR | job không có điều kiện event | `if: github.event_name == 'push' && github.ref == 'refs/heads/main'` |
 | 19 | Sync php bump submodule package khác | `git submodule update --remote` toàn bộ + `git add src/` | chỉ update 4 submodule php |
+| 20 | `! [rejected] main -> main (non-fast-forward)` rồi `CONFLICT in db/packages.db`, publish đỏ và **package mất** | job publish checkout theo SHA trigger; main tiến lên trong lúc chạy; code cũ `git rebase` trên file nhị phân | mỗi lần thử publish lấy `main` mới nhất rồi chạy lại reprepro (idempotent), không rebase |
+| 21 | Publish `cancelled` giữa đường, `.deb` không vào index | publish auto-commit lên main → tự kích hoạt run mới → cùng concurrency group + `cancel-in-progress: true` | `paths-ignore` cho db/, dists/, pool/, incoming/, key.gpg; `cancel-in-progress: false` |
+| 22 | 4/7 publish `cancelled` dù `cancel-in-progress: false` | GitHub chỉ giữ 1 running + 1 pending mỗi concurrency group; 7 module dùng chung group → job thứ 3 cancel job pending | `concurrency.group` có `${{ inputs.module }}` |
+| 23 | `dh_dwz: dwz ... returned exit code 1` (buster/bionic) | dwz 0.12 cũ không xử lý binary PyInstaller | `override_dh_dwz: @true` |
+| 24 | `pecl download sqlsrv-` / `parsePackageName(): ""` | `pecl search` output không ổn định và rỗng | lấy version qua https://pecl.php.net/rest/r/<module>/latest.txt trước |
+| 25 | `TypeError: 'type' object is not subscriptable` (bionic) | Python 3.6 không có PEP 585; build.sh thiếu `tuple[...]`/`set[...]` | rewrite bằng tokenize, xoá `from __future__ import annotations`, sửa cả `X[...] \| None` |
+| 26 | `UnicodeDecodeError: 'ascii' codec can't decode byte 0xe1` (bionic) | pip 3.6 đọc requirements.txt bằng locale codec, comment tiếng Việt | giữ requirements.txt thuần ASCII |
+| 27 | sury 200 cho Release nhưng mọi .deb 404 (bullseye) | sury bỏ pool Debian 11, vẫn để dists | probe Filename của gói PHP (php-common) thay vì Release; gunzip Packages.gz |
 
 Hai bẫy đáng nhớ nhất:
 
