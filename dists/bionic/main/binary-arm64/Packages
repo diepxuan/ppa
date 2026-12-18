@@ -74,6 +74,22 @@ MD5sum: a002ea92ebbc45ef8dc08c6efe475b9a
 Description: DiepXuan Laravel CLI wrapper
  Provides the lar command and forwards arguments to ductn php:lar.
 
+Package: ductn-ll
+Version: 1:1.0.0+ppa~1+ubuntu~18.04
+Architecture: all
+Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
+Installed-Size: 10
+Homepage: https://ppa.diepxuan.com
+Priority: optional
+Section: utils
+Filename: pool/main/d/ductn-ll/ductn-ll_1.0.0+ppa~1+ubuntu~18.04_all.deb
+Size: 1536
+SHA256: a4b5ffd3eebee21203fb39940ab3ab99a11173c6fd45bdd44b47823e143b1d43
+SHA1: a0f8d00ce05059b5f0e51aab27422096bdcc6b3c
+MD5sum: 267b8b96fb1281204ed99180b4575d1b
+Description: DiepXuan ll command wrapper
+ Provides the ll command as a convenient ls -lah wrapper.
+
 Package: ductn-m2
 Version: 1.0.0+ubuntu~18.04
 Architecture: all
@@ -93,6 +109,42 @@ SHA1: 87ed5c5e3acd77add089ab743a111521a4bdd990
 MD5sum: 38a7785b65213ac6c7856db4cf70cc77
 Description: DiepXuan Magento 2 CLI wrapper
  Provides the m2 command and forwards arguments to ductn php:m2.
+
+Package: lar
+Source: diepxuan
+Version: 5.8.10+ubuntu~18.04
+Architecture: all
+Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
+Installed-Size: 13
+Depends: ductn-lar
+Homepage: https://ppa.diepxuan.com
+Priority: optional
+Section: devel
+Filename: pool/main/d/diepxuan/lar_5.8.10+ubuntu~18.04_all.deb
+Size: 6548
+SHA256: 4409cf63c8077e762efc8b73b0f1a83b7cfdbb1bd70bc58108e42b52c96675b8
+SHA1: 5c49733df78d3c56ce1b4ee613b5282f3af5b221
+MD5sum: 67f027dde481c1e5b89671462587ab66
+Description: Transitional package for ductn-lar
+ This package safely migrates existing lar installations to ductn-lar.
+
+Package: m2
+Source: diepxuan
+Version: 5.8.10+ubuntu~18.04
+Architecture: all
+Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
+Installed-Size: 13
+Depends: ductn-m2
+Homepage: https://ppa.diepxuan.com
+Priority: optional
+Section: devel
+Filename: pool/main/d/diepxuan/m2_5.8.10+ubuntu~18.04_all.deb
+Size: 6548
+SHA256: 200ff99537ebe0c90ecd662dbeee35fa113168c3e6f500d9a80dd9dd4309f6d7
+SHA1: 317001aeb60587a9f8113b6cc47f2291ea2a415e
+MD5sum: 398181df1c0650b8e61ea69210e0061d
+Description: Transitional package for ductn-m2
+ This package safely migrates existing m2 installations to ductn-m2.
 
 Package: php-pdo-sqlsrv
 Version: 5.13.3+ubuntu~18.04
