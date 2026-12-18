@@ -9,6 +9,18 @@ on:
       - "**.md"
       - "docs/**"
       - ".github/workflows/main.yml"
+      # Job `publish` tự push commit "Auto-commit add .deb files to APT
+      # repository" chỉ đổi các thư mục dưới đây (db/, dists/, pool/, incoming/,
+      # key.gpg). Nếu những path này không bị bỏ qua thì CHÍNH commit đó lại
+      # kích hoạt một run mới, và với cancel-in-progress: true nó huỷ luôn run
+      # vừa push — kể cả các job publish còn đang chạy. Đo run 50303342145 /
+      # 50309486971 / 50311484530: publish bị cancelled giữa đường, package
+      # mất (bookworm còn ở 5.13.1 dù đã build 5.13.3).
+      - "db/**"
+      - "dists/**"
+      - "pool/**"
+      - "incoming/**"
+      - "key.gpg"
   pull_request:
     branches: [main]
     paths-ignore:
@@ -19,7 +31,17 @@ on:
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: true
+  # KHÔNG được cancel-in-progress. Một push lên main (submodule được bump từ
+  # repo nguồn, commit sync, hay auto-commit của chính job publish) sẽ vào
+  # cùng group này và huỷ run đang chạy. Run bị huỷ giữa lúc job `publish`
+  # đang làm việc => .deb đã build nhưng không vào index, và job publish
+  # không tự thử lại (nó đã nhận cancelled, không phải failure).
+  #   Run 50304335712: php-sqlsrv publish xong nhưng 9 distro khác bị cancel.
+  #   Run 50311484530: điều tương tự khi chỉ còn 2 publish chưa chạy.
+  # Với false, run đang chạy được bảo toàn và run mới (cùng group) sẽ XẾP
+  # HÀNG (GitHub chỉ giữ một run pending); các bước publish đã idempotent
+  # (bản đã có trong index thì bỏ qua) nên chạy lại không sinh lỗi.
+  cancel-in-progress: false
 
 jobs:
   detect-changes:
