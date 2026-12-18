@@ -75,18 +75,18 @@ Description: DiepXuan Laravel CLI wrapper
  Provides the lar command and forwards arguments to ductn php:lar.
 
 Package: ductn-ll
-Version: 1:1.0.0+ppa~1
+Version: 1:1.0.0+ppa~1+debian~11
 Architecture: all
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 Installed-Size: 10
 Homepage: https://ppa.diepxuan.com
 Priority: optional
 Section: utils
-Filename: pool/main/d/ductn-ll/ductn-ll_1.0.0+ppa~1_all.deb
-Size: 1456
-SHA256: bbd46d0d069b6c6e13b623837779fd67f26d294ee5aaffc1c5a504b6f21e7360
-SHA1: e6ff9f970d51cd2aad3d4481787b3c5067929365
-MD5sum: 4a7333c111932a674daa865f24e8f902
+Filename: pool/main/d/ductn-ll/ductn-ll_1.0.0+ppa~1+debian~11_all.deb
+Size: 1536
+SHA256: f81bf734145a685408f2b52e39e3cc6d6a27543dcaca362d4a44c3c2457dfeef
+SHA1: 8000bd09dd46df667498eb2b875afcbb8330f11b
+MD5sum: a53901f60c42002e655cc29a702b39f1
 Description: DiepXuan ll command wrapper
  Provides the ll command as a convenient ls -lah wrapper.
 
@@ -112,37 +112,37 @@ Description: DiepXuan Magento 2 CLI wrapper
 
 Package: lar
 Source: diepxuan
-Version: 5.8.4+debian~11
+Version: 5.8.10+debian~11
 Architecture: all
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
-Installed-Size: 16
+Installed-Size: 13
 Depends: ductn-lar
 Homepage: https://ppa.diepxuan.com
 Priority: optional
 Section: devel
-Filename: pool/main/d/diepxuan/lar_5.8.4+debian~11_all.deb
-Size: 10444
-SHA256: 75f0675533073e7a87f7f377a2d06e03c59b26b5225a5c4ac411af5e4739755c
-SHA1: 749240e5e0117d846f9bf77122c60bfd3ec2f2e5
-MD5sum: 14ab3b34f0b3c5ea5b806ddfe1a3e7fb
+Filename: pool/main/d/diepxuan/lar_5.8.10+debian~11_all.deb
+Size: 6544
+SHA256: 9069bd6f5e53ee66364505a90ac0d18bffd766bc5a38bdb99290e6b39ecc2abc
+SHA1: 03158482d3c713e2137686e6b3f312d6f81bb4a7
+MD5sum: e3a662a0c6ec8495dee6f794c7c2a7fa
 Description: Transitional package for ductn-lar
  This package safely migrates existing lar installations to ductn-lar.
 
 Package: m2
 Source: diepxuan
-Version: 5.8.4+debian~11
+Version: 5.8.10+debian~11
 Architecture: all
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
-Installed-Size: 16
+Installed-Size: 13
 Depends: ductn-m2
 Homepage: https://ppa.diepxuan.com
 Priority: optional
 Section: devel
-Filename: pool/main/d/diepxuan/m2_5.8.4+debian~11_all.deb
-Size: 10444
-SHA256: 7b25402415d5fdf64ac3026eda5f23ca2b8e1cc3cc5b5c26cdacd5f276ea02b8
-SHA1: 27ff69db001ab7406762d48303e4b1f023fb3853
-MD5sum: 6e7b837f4f029059a1cbbfc5662e85a6
+Filename: pool/main/d/diepxuan/m2_5.8.10+debian~11_all.deb
+Size: 6536
+SHA256: 1cdb7c493fe4fbb7a1cde909ada1ad2340f7f4681902adfbeb2cc5708be82e25
+SHA1: 451886bfc9f6dc057252d6381307de956d5477ce
+MD5sum: 562fe759c38b1d0d114bcaa8f92553d6
 Description: Transitional package for ductn-m2
  This package safely migrates existing m2 installations to ductn-m2.
 
