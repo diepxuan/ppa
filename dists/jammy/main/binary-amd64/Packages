@@ -254,7 +254,7 @@ Description: runkit7 module for PHP
 Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 
 Package: php-sqlsrv
-Version: 5.13.1+ubuntu~22.04
+Version: 5.13.3+ubuntu~22.04
 Architecture: all
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 Installed-Size: 12
@@ -264,11 +264,11 @@ Recommends: ghostscript, ttf-dejavu-core
 Homepage: https://pecl.php.net/package/sqlsrv
 Priority: optional
 Section: php
-Filename: pool/main/p/php-sqlsrv/php-sqlsrv_5.13.1+ubuntu~22.04_all.deb
-Size: 4048
-SHA256: 97a3d4deced90d40832f5f067197dc9bc80a4bfb07f8fd4d551a4ce3afa95882
-SHA1: b039826f486fa2b3a4b940ec01e5cefbb70394f9
-MD5sum: eadeabd89227b57aa828d8ac146918a5
+Filename: pool/main/p/php-sqlsrv/php-sqlsrv_5.13.3+ubuntu~22.04_all.deb
+Size: 3740
+SHA256: bd189516fc7fd2f05d6585c5668a2ddac50790daf48aec7f6547e2775ce660b8
+SHA1: 575ddb944846b5d99ed9e03f2cf6e38c6a60c623
+MD5sum: 794d17d506078bc4916632abd61b2997
 Description: sqlsrv module for PHP
  .
  .
@@ -281,21 +281,21 @@ Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 
 Package: php-sqlsrv-all-dev
 Source: php-sqlsrv
-Version: 5.13.1+ubuntu~22.04
+Version: 5.13.3+ubuntu~22.04
 Architecture: all
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 Installed-Size: 12
 Pre-Depends: php-common (>= 2:69~)
-Depends: php8.5-sqlsrv (>= 5.13.1+ubuntu~22.04~), php8.4-sqlsrv (>= 5.13.1+ubuntu~22.04~), php8.3-sqlsrv (>= 5.13.1+ubuntu~22.04~), php-all-dev
+Depends: php8.5-sqlsrv (>= 5.13.3+ubuntu~22.04~), php8.4-sqlsrv (>= 5.13.3+ubuntu~22.04~), php8.3-sqlsrv (>= 5.13.3+ubuntu~22.04~), php-all-dev
 Recommends: ghostscript, ttf-dejavu-core
 Homepage: https://pecl.php.net/package/sqlsrv
 Priority: optional
 Section: php
-Filename: pool/main/p/php-sqlsrv/php-sqlsrv-all-dev_5.13.1+ubuntu~22.04_all.deb
-Size: 4082
-SHA256: 3e6b6af76d84a825e2a686714971afabc5c118a797e0fe95bf173c4979ff8196
-SHA1: 7977181eae5fbdb12019163a98f8a4a46b2f1a89
-MD5sum: 3c90d57353ee08a94cd51c788080a53b
+Filename: pool/main/p/php-sqlsrv/php-sqlsrv-all-dev_5.13.3+ubuntu~22.04_all.deb
+Size: 3778
+SHA256: 8c912ff4061e6011d7d0ecb963b74fd7563349e42a9d1b5a7282292b1e28a21d
+SHA1: 97d5bb60c25c9cf5aceacc94499dc3f58d6ad153
+MD5sum: 136f92ade192b70ac662272e9016de22
 Description: sqlsrv module for PHP
  .
  .
@@ -644,24 +644,24 @@ Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 
 Package: php8.3-sqlsrv
 Source: php-sqlsrv
-Version: 5.13.1+ubuntu~22.04
+Version: 5.13.3+ubuntu~22.04
 Architecture: amd64
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
-Installed-Size: 334
+Installed-Size: 293
 Pre-Depends: php-common (>= 2:69~)
-Depends: php8.3-common, phpapi-20230831, libc6 (>= 2.25), libgcc-s1 (>= 3.3.1), libodbc2 (>= 2.3.1), libodbcinst2 (>= 2.3.1), libstdc++6 (>= 11)
+Depends: php8.3-common, phpapi-20230831, libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libodbc2 (>= 2.3.1), libodbcinst2 (>= 2.3.1), libstdc++6 (>= 11)
 Recommends: ghostscript, ttf-dejavu-core
-Breaks: php-sqlsrv (<< 5.13.1+ubuntu~22.04~)
-Replaces: php-sqlsrv (<< 5.13.1+ubuntu~22.04~)
+Breaks: php-sqlsrv (<< 5.13.3+ubuntu~22.04~)
+Replaces: php-sqlsrv (<< 5.13.3+ubuntu~22.04~)
 Provides: php-sqlsrv
 Homepage: https://pecl.php.net/package/sqlsrv
 Priority: optional
 Section: php
-Filename: pool/main/p/php-sqlsrv/php8.3-sqlsrv_5.13.1+ubuntu~22.04_amd64.deb
-Size: 131480
-SHA256: 68084cc65c3eb1b393f0f17a1143b1702e3416280deb7d7ad7b9f28d9958f39e
-SHA1: 66ed363f6f6b75aae1752f7a63443a1175156f27
-MD5sum: 1ac13f3666c1b14caa20ec909696a419
+Filename: pool/main/p/php-sqlsrv/php8.3-sqlsrv_5.13.3+ubuntu~22.04_amd64.deb
+Size: 120048
+SHA256: e057aeb72cde98082a2d4f092f50c312aefeff40f9cec41f201af844001bd879
+SHA1: e3534a61f923bed9885af1cdbdfeec5740873d38
+MD5sum: 5779a5f19f1e65b48a00f0883aeb7e2a
 Description: sqlsrv module for PHP
  .
  .
@@ -728,24 +728,24 @@ Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 
 Package: php8.4-sqlsrv
 Source: php-sqlsrv
-Version: 5.13.1+ubuntu~22.04
+Version: 5.13.3+ubuntu~22.04
 Architecture: amd64
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
-Installed-Size: 334
+Installed-Size: 294
 Pre-Depends: php-common (>= 2:69~)
-Depends: php8.4-common, phpapi-20240924, libc6 (>= 2.25), libgcc-s1 (>= 3.3.1), libodbc2 (>= 2.3.1), libodbcinst2 (>= 2.3.1), libstdc++6 (>= 11)
+Depends: php8.4-common, phpapi-20240924, libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libodbc2 (>= 2.3.1), libodbcinst2 (>= 2.3.1), libstdc++6 (>= 11)
 Recommends: ghostscript, ttf-dejavu-core
-Breaks: php-sqlsrv (<< 5.13.1+ubuntu~22.04~)
-Replaces: php-sqlsrv (<< 5.13.1+ubuntu~22.04~)
+Breaks: php-sqlsrv (<< 5.13.3+ubuntu~22.04~)
+Replaces: php-sqlsrv (<< 5.13.3+ubuntu~22.04~)
 Provides: php-sqlsrv
 Homepage: https://pecl.php.net/package/sqlsrv
 Priority: optional
 Section: php
-Filename: pool/main/p/php-sqlsrv/php8.4-sqlsrv_5.13.1+ubuntu~22.04_amd64.deb
-Size: 131436
-SHA256: 6087d057b9e7c1707388ecd6129424c3aec3b52d9a57c13933182a94e0b55505
-SHA1: e7005d246c93228cd655d0d9b5eb4e3008bcfd94
-MD5sum: dd6f4b3afc0535578e6e6d345b8c3ac6
+Filename: pool/main/p/php-sqlsrv/php8.4-sqlsrv_5.13.3+ubuntu~22.04_amd64.deb
+Size: 120264
+SHA256: 418eb88f6f9a7f7668ff20bd31378787829426dbb872b42172285f94fa94874e
+SHA1: e65ff905244985d2438f677f9bb9a8a684a4301b
+MD5sum: 1ad771abcdde3e8e48efa8ebba8086ce
 Description: sqlsrv module for PHP
  .
  .
@@ -812,24 +812,24 @@ Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 
 Package: php8.5-sqlsrv
 Source: php-sqlsrv
-Version: 5.13.1+ubuntu~22.04
+Version: 5.13.3+ubuntu~22.04
 Architecture: amd64
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
-Installed-Size: 334
+Installed-Size: 294
 Pre-Depends: php-common (>= 2:69~)
-Depends: php8.5-common, phpapi-20250925, libc6 (>= 2.25), libgcc-s1 (>= 3.3.1), libodbc2 (>= 2.3.1), libodbcinst2 (>= 2.3.1), libstdc++6 (>= 11)
+Depends: php8.5-common, phpapi-20250925, libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libodbc2 (>= 2.3.1), libodbcinst2 (>= 2.3.1), libstdc++6 (>= 11)
 Recommends: ghostscript, ttf-dejavu-core
-Breaks: php-sqlsrv (<< 5.13.1+ubuntu~22.04~)
-Replaces: php-sqlsrv (<< 5.13.1+ubuntu~22.04~)
+Breaks: php-sqlsrv (<< 5.13.3+ubuntu~22.04~)
+Replaces: php-sqlsrv (<< 5.13.3+ubuntu~22.04~)
 Provides: php-sqlsrv
 Homepage: https://pecl.php.net/package/sqlsrv
 Priority: optional
 Section: php
-Filename: pool/main/p/php-sqlsrv/php8.5-sqlsrv_5.13.1+ubuntu~22.04_amd64.deb
-Size: 131448
-SHA256: d008eb09c778c764220e056fa9431087a4df2c8c0075eb54bda4cbb10acf62ee
-SHA1: fb88430896c0fb0aa29c3a8d06c674a1bb140c41
-MD5sum: b5e6f10febe7322138c0c317694a9d48
+Filename: pool/main/p/php-sqlsrv/php8.5-sqlsrv_5.13.3+ubuntu~22.04_amd64.deb
+Size: 120258
+SHA256: fee99aef0230ce618605f2664174a938b0f7cffd9aff5f24b71c57018a129c1c
+SHA1: 91bb564f83f5453f0ff659efb5a12edaffefaf54
+MD5sum: 594564d5e73b2dc684c30a1e132599cb
 Description: sqlsrv module for PHP
  .
  .

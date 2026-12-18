@@ -235,7 +235,7 @@ Description: runkit7 module for PHP
 Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 
 Package: php-sqlsrv
-Version: 5.13.1+ubuntu~25.04
+Version: 5.13.3+ubuntu~25.04
 Architecture: all
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 Installed-Size: 12
@@ -245,11 +245,11 @@ Recommends: ghostscript, ttf-dejavu-core
 Homepage: https://pecl.php.net/package/sqlsrv
 Priority: optional
 Section: php
-Filename: pool/main/p/php-sqlsrv/php-sqlsrv_5.13.1+ubuntu~25.04_all.deb
-Size: 4044
-SHA256: 0c52516eb4a0ab47f46d1377784e28c42882daa9dcf8e4fe7bc338ac4dcb3893
-SHA1: 8c016dfa2c8ab5bcb6b096436d479491d6919832
-MD5sum: b193cfe6bd6fb6a545065ce2202f7031
+Filename: pool/main/p/php-sqlsrv/php-sqlsrv_5.13.3+ubuntu~25.04_all.deb
+Size: 3748
+SHA256: d9e67f5193d685f00be970b16498783eb4d7353a781738e18a7183741a31cd18
+SHA1: dbdde62b1e472e09a4442b3f69fd7b3b4dc4eff0
+MD5sum: 1058860d296215523305c102cff3295d
 Description: sqlsrv module for PHP
  .
  .
@@ -262,21 +262,21 @@ Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 
 Package: php-sqlsrv-all-dev
 Source: php-sqlsrv
-Version: 5.13.1+ubuntu~25.04
+Version: 5.13.3+ubuntu~25.04
 Architecture: all
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 Installed-Size: 12
 Pre-Depends: php-common (>= 2:69~)
-Depends: php8.4-sqlsrv (>= 5.13.1+ubuntu~25.04~), php-all-dev
+Depends: php8.4-sqlsrv (>= 5.13.3+ubuntu~25.04~), php-all-dev
 Recommends: ghostscript, ttf-dejavu-core
 Homepage: https://pecl.php.net/package/sqlsrv
 Priority: optional
 Section: php
-Filename: pool/main/p/php-sqlsrv/php-sqlsrv-all-dev_5.13.1+ubuntu~25.04_all.deb
-Size: 4068
-SHA256: 069e2ad6a74f46a8bce814e2cf8ad49c80e9eb252d3d9e11f69661083d0170c7
-SHA1: c87de0b2e3335ea0faf8a2d30196a5d3c91b454d
-MD5sum: 388e9ce9c50bb1e0218bb0ff97793c11
+Filename: pool/main/p/php-sqlsrv/php-sqlsrv-all-dev_5.13.3+ubuntu~25.04_all.deb
+Size: 3778
+SHA256: 9146dde060a7993b65b6769c71ab615ba43fbb6fb2d108099228805864a71919
+SHA1: 1957f9e942ebd0df1828b18126ece4e32de98045
+MD5sum: 185c5b785474e784cd510a6aaa7b50c3
 Description: sqlsrv module for PHP
  .
  .

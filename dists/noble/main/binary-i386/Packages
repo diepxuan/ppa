@@ -216,7 +216,7 @@ Description: runkit7 module for PHP
 Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 
 Package: php-sqlsrv
-Version: 5.13.1+ubuntu~24.04
+Version: 5.13.3+ubuntu~24.04
 Architecture: all
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 Installed-Size: 12
@@ -226,11 +226,11 @@ Recommends: ghostscript, ttf-dejavu-core
 Homepage: https://pecl.php.net/package/sqlsrv
 Priority: optional
 Section: php
-Filename: pool/main/p/php-sqlsrv/php-sqlsrv_5.13.1+ubuntu~24.04_all.deb
-Size: 4040
-SHA256: e50c5efc5bc6528d03a8252df314c4a79080b35c9ef1be001bb230651f859834
-SHA1: 17fa5e6aa62f5690f59766fa028fd101fc7caf80
-MD5sum: a0aa74ebe38c433b146d088bf4535828
+Filename: pool/main/p/php-sqlsrv/php-sqlsrv_5.13.3+ubuntu~24.04_all.deb
+Size: 3748
+SHA256: 1c747475d7b78397ada16088cebd92f5c4b9307239733ba4bcd71ed1699ca1d3
+SHA1: c61ed759214494816c30ce265245ce97acab13cc
+MD5sum: bcd8d82c05250f50d951dcfa6f6220b8
 Description: sqlsrv module for PHP
  .
  .
@@ -243,21 +243,21 @@ Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 
 Package: php-sqlsrv-all-dev
 Source: php-sqlsrv
-Version: 5.13.1+ubuntu~24.04
+Version: 5.13.3+ubuntu~24.04
 Architecture: all
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 Installed-Size: 12
 Pre-Depends: php-common (>= 2:69~)
-Depends: php8.5-sqlsrv (>= 5.13.1+ubuntu~24.04~), php8.4-sqlsrv (>= 5.13.1+ubuntu~24.04~), php8.3-sqlsrv (>= 5.13.1+ubuntu~24.04~), php-all-dev
+Depends: php8.5-sqlsrv (>= 5.13.3+ubuntu~24.04~), php8.4-sqlsrv (>= 5.13.3+ubuntu~24.04~), php8.3-sqlsrv (>= 5.13.3+ubuntu~24.04~), php-all-dev
 Recommends: ghostscript, ttf-dejavu-core
 Homepage: https://pecl.php.net/package/sqlsrv
 Priority: optional
 Section: php
-Filename: pool/main/p/php-sqlsrv/php-sqlsrv-all-dev_5.13.1+ubuntu~24.04_all.deb
-Size: 4076
-SHA256: 03c3422426ccd35d4c1c5dcfa77b9b02f88daaffe17fb7accf94b1ae85f88bf8
-SHA1: e59836ec24dd0f650f330a6ddb7a18b961476bf9
-MD5sum: 4abe6a0d126e1826aa97153613ca5746
+Filename: pool/main/p/php-sqlsrv/php-sqlsrv-all-dev_5.13.3+ubuntu~24.04_all.deb
+Size: 3784
+SHA256: 4104ed84f49478843c916fcb7f042262ec4f0eb295653545768a913dfcf6b11b
+SHA1: 38cbb8fe9900b1f6f7202dbad1854890920cf52b
+MD5sum: 464f60f0d56ba3ea09cf22159026ebfb
 Description: sqlsrv module for PHP
  .
  .

@@ -144,21 +144,21 @@ Description: runkit7 module for PHP
 Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 
 Package: php-sqlsrv
-Version: 5.12.0+debian~10
+Version: 5.13.3+debian~10
 Architecture: all
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
-Installed-Size: 26
+Installed-Size: 25
 Pre-Depends: php-common (>= 2:69~)
 Depends: phpapi-20180731
 Recommends: ghostscript, ttf-dejavu-core
 Homepage: https://pecl.php.net/package/sqlsrv
 Priority: optional
 Section: php
-Filename: pool/main/p/php-sqlsrv/php-sqlsrv_5.12.0+debian~10_all.deb
-Size: 4948
-SHA256: 3a94558d330ba70ccd52f9c55923c7c6701daa757b8c7ce1bc338575d3870832
-SHA1: f0e6b38f69ff92f4ffc460f641268e5a82186a65
-MD5sum: 4fe0ee6b2a82520368c3011523246ba6
+Filename: pool/main/p/php-sqlsrv/php-sqlsrv_5.13.3+debian~10_all.deb
+Size: 4848
+SHA256: cbf24f414f02f6153d5edec0403ee850fd1a8caf51108ba9e055aec6c604f75d
+SHA1: 08281fc8e140b763f0915140600a9cd8edf50559
+MD5sum: 5c86475b61d22c660d63ae25efd92556
 Description: sqlsrv module for PHP
  .
  .

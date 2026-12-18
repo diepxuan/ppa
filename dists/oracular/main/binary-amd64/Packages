@@ -198,6 +198,59 @@ Description: runkit7 module for PHP
  This is empty package that depends on all PHP versions.
 Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 
+Package: php-sqlsrv
+Version: 5.13.3+ubuntu~24.10
+Architecture: all
+Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
+Installed-Size: 12
+Pre-Depends: php-common (>= 2:69~)
+Depends: php8.3-sqlsrv
+Recommends: ghostscript, ttf-dejavu-core
+Homepage: https://pecl.php.net/package/sqlsrv
+Priority: optional
+Section: php
+Filename: pool/main/p/php-sqlsrv/php-sqlsrv_5.13.3+ubuntu~24.10_all.deb
+Size: 3748
+SHA256: 62b5cf05f8ddf6a5d29d4643f1affc1e20d833bfb36e170bef99e68ab3a61528
+SHA1: 13ab2967850c2fb09c13ad788e1b8efaba564154
+MD5sum: 2d37a6c58b6408abc2970cf6e579c2cd
+Description: sqlsrv module for PHP
+ .
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+ .
+ This is empty package that depends on default PHP version.
+Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
+
+Package: php-sqlsrv-all-dev
+Source: php-sqlsrv
+Version: 5.13.3+ubuntu~24.10
+Architecture: all
+Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
+Installed-Size: 12
+Pre-Depends: php-common (>= 2:69~)
+Depends: php8.3-sqlsrv (>= 5.13.3+ubuntu~24.10~), php-all-dev
+Recommends: ghostscript, ttf-dejavu-core
+Homepage: https://pecl.php.net/package/sqlsrv
+Priority: optional
+Section: php
+Filename: pool/main/p/php-sqlsrv/php-sqlsrv-all-dev_5.13.3+ubuntu~24.10_all.deb
+Size: 3774
+SHA256: fed1e7113f649cb3ac2497be90f7ccc8c2d473a5dcd8a225ce9d42e8bcbb339b
+SHA1: a90eca5fa456c37169cae6e35991e4d95125a76c
+MD5sum: 3ae28a66cd71fba4ac83ae5a8ef5d055
+Description: sqlsrv module for PHP
+ .
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+ .
+ This is empty package that depends on all PHP versions.
+Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
+
 Package: php8.3-runkit7
 Source: php-runkit7
 Version: 4.0.0a7+ubuntu~24.10
@@ -219,6 +272,34 @@ SHA256: 173fbbbb2f41376caee06335c7541d8db5d3ccc95bd8bffbf7ba3d417f6a3ec0
 SHA1: ba570151d298baa345809eb889386f950e1806ea
 MD5sum: 3929ad2237ebc54daa28f73a8c1482ff
 Description: runkit7 module for PHP
+ .
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
+
+Package: php8.3-sqlsrv
+Source: php-sqlsrv
+Version: 5.13.3+ubuntu~24.10
+Architecture: amd64
+Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
+Installed-Size: 298
+Pre-Depends: php-common (>= 2:69~)
+Depends: php8.3-common, phpapi-20230831, libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libodbc2 (>= 2.3.1), libodbcinst2 (>= 2.3.1), libstdc++6 (>= 13.1)
+Recommends: ghostscript, ttf-dejavu-core
+Breaks: php-sqlsrv (<< 5.13.3+ubuntu~24.10~)
+Replaces: php-sqlsrv (<< 5.13.3+ubuntu~24.10~)
+Provides: php-sqlsrv
+Homepage: https://pecl.php.net/package/sqlsrv
+Priority: optional
+Section: php
+Filename: pool/main/p/php-sqlsrv/php8.3-sqlsrv_5.13.3+ubuntu~24.10_amd64.deb
+Size: 122540
+SHA256: a5ee74e66518de93c2dea2dbfbd3b93e39b510b3feeeb2ed94a93342a63af878
+SHA1: 1f858357a75eee017922af7aafee1982d0b388bc
+MD5sum: 56e8999d22c1fee0cc37a6a986793bfc
+Description: sqlsrv module for PHP
  .
  .
  PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
