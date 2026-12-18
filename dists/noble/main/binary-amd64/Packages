@@ -146,7 +146,7 @@ Depends: libc6 (>= 2.19), libstdc++6 (>= 4.8.2), libkrb5-3, openssl, debconf (>=
 Filename: pool/main/m/msodbcsql18/msodbcsql18_18.7.2.1-1_amd64.deb
 
 Package: php-pdo-sqlsrv
-Version: 5.13.1+ubuntu~24.04
+Version: 5.13.3+ubuntu~24.04
 Architecture: all
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 Installed-Size: 12
@@ -156,11 +156,11 @@ Recommends: ghostscript, ttf-dejavu-core
 Homepage: https://pecl.php.net/package/pdo_sqlsrv
 Priority: optional
 Section: php
-Filename: pool/main/p/php-pdo-sqlsrv/php-pdo-sqlsrv_5.13.1+ubuntu~24.04_all.deb
-Size: 4046
-SHA256: ae4a5f4c53a029b76f3cd76bf2ebe3c56009507b7d6f3d25b9a856b9e3cdaee8
-SHA1: bf44da4ecf857dcc838a343ca3c0967fc166c103
-MD5sum: f77c2626c54f476c1278c1ff606e5ac3
+Filename: pool/main/p/php-pdo-sqlsrv/php-pdo-sqlsrv_5.13.3+ubuntu~24.04_all.deb
+Size: 3754
+SHA256: 8476c3f8ea7b55b4149af4be736c40569edc62f14b97739c1649268ff30b058b
+SHA1: 33f1471a8cb350b1de903a7bdcbda6afe265d69d
+MD5sum: 007222528fcac65bc32d81123e1fbf69
 Description: pdo_sqlsrv module for PHP
  .
  .
@@ -173,21 +173,21 @@ Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 
 Package: php-pdo-sqlsrv-all-dev
 Source: php-pdo-sqlsrv
-Version: 5.13.1+ubuntu~24.04
+Version: 5.13.3+ubuntu~24.04
 Architecture: all
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 Installed-Size: 12
 Pre-Depends: php-common (>= 2:69~)
-Depends: php8.5-pdo-sqlsrv (>= 5.13.1+ubuntu~24.04~), php8.4-pdo-sqlsrv (>= 5.13.1+ubuntu~24.04~), php8.3-pdo-sqlsrv (>= 5.13.1+ubuntu~24.04~), php-all-dev
+Depends: php8.3-pdo-sqlsrv (>= 5.13.3+ubuntu~24.04~), php8.4-pdo-sqlsrv (>= 5.13.3+ubuntu~24.04~), php8.5-pdo-sqlsrv (>= 5.13.3+ubuntu~24.04~), php-all-dev
 Recommends: ghostscript, ttf-dejavu-core
 Homepage: https://pecl.php.net/package/pdo_sqlsrv
 Priority: optional
 Section: php
-Filename: pool/main/p/php-pdo-sqlsrv/php-pdo-sqlsrv-all-dev_5.13.1+ubuntu~24.04_all.deb
-Size: 4082
-SHA256: 8cb20512746c7978c7ee4ba26e77305332b58f94a4962f65be56e5f3cc822902
-SHA1: d4e7ee877f0aef5825d5849af3570acb33b8dfb2
-MD5sum: d65a43be7db8af489bbcc7a937f43aea
+Filename: pool/main/p/php-pdo-sqlsrv/php-pdo-sqlsrv-all-dev_5.13.3+ubuntu~24.04_all.deb
+Size: 3790
+SHA256: 2f94ab543bb830031a6365691862e6fcbc4341ffa47533b00c216c84c665c83d
+SHA1: 0fb7d5f98feb4c1bb0005a15c039c39d7545fdc6
+MD5sum: 35f32db4d11f81ce5cc11e5bcfd330d3
 Description: pdo_sqlsrv module for PHP
  .
  .
@@ -586,24 +586,24 @@ Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 
 Package: php8.3-pdo-sqlsrv
 Source: php-pdo-sqlsrv
-Version: 5.13.1+ubuntu~24.04
+Version: 5.13.3+ubuntu~24.04
 Architecture: amd64
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
-Installed-Size: 325
+Installed-Size: 281
 Pre-Depends: php-common (>= 2:69~)
 Depends: php8.3-common, phpapi-20230831, libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libodbc2 (>= 2.3.1), libodbcinst2 (>= 2.3.1), libstdc++6 (>= 13.1)
 Recommends: ghostscript, ttf-dejavu-core
-Breaks: php-pdo-sqlsrv (<< 5.13.1+ubuntu~24.04~)
-Replaces: php-pdo-sqlsrv (<< 5.13.1+ubuntu~24.04~)
+Breaks: php-pdo-sqlsrv (<< 5.13.3+ubuntu~24.04~)
+Replaces: php-pdo-sqlsrv (<< 5.13.3+ubuntu~24.04~)
 Provides: php-pdo-sqlsrv
 Homepage: https://pecl.php.net/package/pdo_sqlsrv
 Priority: optional
 Section: php
-Filename: pool/main/p/php-pdo-sqlsrv/php8.3-pdo-sqlsrv_5.13.1+ubuntu~24.04_amd64.deb
-Size: 129998
-SHA256: 1b9c54a3afddd405366f568d3e4cb65a844313f6fa319902b7b58749987037ff
-SHA1: 92674ead23a7549506c83b071e0220e1c08e6613
-MD5sum: ad2dd948c5ea5419a20041143735feea
+Filename: pool/main/p/php-pdo-sqlsrv/php8.3-pdo-sqlsrv_5.13.3+ubuntu~24.04_amd64.deb
+Size: 117062
+SHA256: f8912dfc5445dda955090fcae657fd0ce0bd5386d78bc0c062312edb57897c00
+SHA1: f123f2b8e3bc73c6efefa1eed6cf734285d7a349
+MD5sum: 056c037237307b4ff546e07aedbcb741
 Description: pdo_sqlsrv module for PHP
  .
  .
@@ -670,24 +670,24 @@ Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 
 Package: php8.4-pdo-sqlsrv
 Source: php-pdo-sqlsrv
-Version: 5.13.1+ubuntu~24.04
+Version: 5.13.3+ubuntu~24.04
 Architecture: amd64
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
-Installed-Size: 325
+Installed-Size: 281
 Pre-Depends: php-common (>= 2:69~)
 Depends: php8.4-common, phpapi-20240924, libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libodbc2 (>= 2.3.1), libodbcinst2 (>= 2.3.1), libstdc++6 (>= 13.1)
 Recommends: ghostscript, ttf-dejavu-core
-Breaks: php-pdo-sqlsrv (<< 5.13.1+ubuntu~24.04~)
-Replaces: php-pdo-sqlsrv (<< 5.13.1+ubuntu~24.04~)
+Breaks: php-pdo-sqlsrv (<< 5.13.3+ubuntu~24.04~)
+Replaces: php-pdo-sqlsrv (<< 5.13.3+ubuntu~24.04~)
 Provides: php-pdo-sqlsrv
 Homepage: https://pecl.php.net/package/pdo_sqlsrv
 Priority: optional
 Section: php
-Filename: pool/main/p/php-pdo-sqlsrv/php8.4-pdo-sqlsrv_5.13.1+ubuntu~24.04_amd64.deb
-Size: 129944
-SHA256: 9abb4487abbcfefdea417732e13ff8c6cf466a9b371abae623c25916e9270df3
-SHA1: 6781d2dd51ecd8d75cc1449c2942cc98bcc2db79
-MD5sum: 196f436b9918f91fe4beb919cbb891a8
+Filename: pool/main/p/php-pdo-sqlsrv/php8.4-pdo-sqlsrv_5.13.3+ubuntu~24.04_amd64.deb
+Size: 117084
+SHA256: abfe9461bbdf986fc3b69ff1d2a8d7a7b96d7f3387db035199552a13b8733d36
+SHA1: 9380a6c18b9145c416d77d8b8c23554581f9cae8
+MD5sum: 6181ea84a69a4da047d010cffd907bd6
 Description: pdo_sqlsrv module for PHP
  .
  .
@@ -754,24 +754,24 @@ Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 
 Package: php8.5-pdo-sqlsrv
 Source: php-pdo-sqlsrv
-Version: 5.13.1+ubuntu~24.04
+Version: 5.13.3+ubuntu~24.04
 Architecture: amd64
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
-Installed-Size: 325
+Installed-Size: 281
 Pre-Depends: php-common (>= 2:69~)
 Depends: php8.5-common, phpapi-20250925, libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libodbc2 (>= 2.3.1), libodbcinst2 (>= 2.3.1), libstdc++6 (>= 13.1)
 Recommends: ghostscript, ttf-dejavu-core
-Breaks: php-pdo-sqlsrv (<< 5.13.1+ubuntu~24.04~)
-Replaces: php-pdo-sqlsrv (<< 5.13.1+ubuntu~24.04~)
+Breaks: php-pdo-sqlsrv (<< 5.13.3+ubuntu~24.04~)
+Replaces: php-pdo-sqlsrv (<< 5.13.3+ubuntu~24.04~)
 Provides: php-pdo-sqlsrv
 Homepage: https://pecl.php.net/package/pdo_sqlsrv
 Priority: optional
 Section: php
-Filename: pool/main/p/php-pdo-sqlsrv/php8.5-pdo-sqlsrv_5.13.1+ubuntu~24.04_amd64.deb
-Size: 130184
-SHA256: 9cc77d8e812e3a13d85ff87c714a21fedd74e1e0caf440ed92802949fb04ebdd
-SHA1: 7b67f69e933cb17a1bcd896404d20ea6847b525a
-MD5sum: 256e420eed7978c3016735ae0a7a95c4
+Filename: pool/main/p/php-pdo-sqlsrv/php8.5-pdo-sqlsrv_5.13.3+ubuntu~24.04_amd64.deb
+Size: 117428
+SHA256: 3c4bc0148faf6d2bc9033a27cd4dd1521d26cef43c20ff0550ba2a62baee2075
+SHA1: dba7cbdd9ab9d47a7e01c84c0c17e9cd2fa501d6
+MD5sum: f18c1073d70b438093157d33b2b1b86a
 Description: pdo_sqlsrv module for PHP
  .
  .

@@ -147,7 +147,7 @@ Description: Transitional package for ductn-m2
  This package safely migrates existing m2 installations to ductn-m2.
 
 Package: php-pdo-sqlsrv
-Version: 5.13.1+ubuntu~25.04
+Version: 5.13.3+ubuntu~25.04
 Architecture: all
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 Installed-Size: 12
@@ -157,11 +157,11 @@ Recommends: ghostscript, ttf-dejavu-core
 Homepage: https://pecl.php.net/package/pdo_sqlsrv
 Priority: optional
 Section: php
-Filename: pool/main/p/php-pdo-sqlsrv/php-pdo-sqlsrv_5.13.1+ubuntu~25.04_all.deb
-Size: 4054
-SHA256: 10c7627d554dbc32aa98799cd86679e1cce75dfe4352c0ca05618a975f24568e
-SHA1: 82bcc7e0b7c0c9c2c0c1c951959b4ad05ebbc359
-MD5sum: 7c4b9e9f58df63b3c932d232f9ecbca1
+Filename: pool/main/p/php-pdo-sqlsrv/php-pdo-sqlsrv_5.13.3+ubuntu~25.04_all.deb
+Size: 3760
+SHA256: f5a0a80bac322d521d9b22576d8472a39efabd415f939c2ea089eb32b6bc63d0
+SHA1: 85a6ba5af03bc6d21c2f39741465148ae745df25
+MD5sum: d0ee6b73f9ac4e0b1bbd193ca19af673
 Description: pdo_sqlsrv module for PHP
  .
  .
@@ -174,21 +174,21 @@ Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 
 Package: php-pdo-sqlsrv-all-dev
 Source: php-pdo-sqlsrv
-Version: 5.13.1+ubuntu~25.04
+Version: 5.13.3+ubuntu~25.04
 Architecture: all
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 Installed-Size: 12
 Pre-Depends: php-common (>= 2:69~)
-Depends: php8.4-pdo-sqlsrv (>= 5.13.1+ubuntu~25.04~), php-all-dev
+Depends: php8.4-pdo-sqlsrv (>= 5.13.3+ubuntu~25.04~), php-all-dev
 Recommends: ghostscript, ttf-dejavu-core
 Homepage: https://pecl.php.net/package/pdo_sqlsrv
 Priority: optional
 Section: php
-Filename: pool/main/p/php-pdo-sqlsrv/php-pdo-sqlsrv-all-dev_5.13.1+ubuntu~25.04_all.deb
-Size: 4084
-SHA256: 8095537010b0746a51e58fa9f3409496d5ec0377eb00bbd6e9cd1a10a8cd8b4c
-SHA1: 5f138aee97a37c2fa1c6ef77324e219358b383a2
-MD5sum: f4c5cb76e4f7f4c99419c41dad30d841
+Filename: pool/main/p/php-pdo-sqlsrv/php-pdo-sqlsrv-all-dev_5.13.3+ubuntu~25.04_all.deb
+Size: 3790
+SHA256: 9d975857ae22eb1290cf110d05cc60bb7c740eb8ec6ba3981efd7761842cfd22
+SHA1: 58bf1b1509383090970f7662a8e499d00400ff57
+MD5sum: 50e2c5126f008ee4700fd9b657d464ab
 Description: pdo_sqlsrv module for PHP
  .
  .

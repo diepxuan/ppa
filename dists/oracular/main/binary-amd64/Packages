@@ -145,6 +145,59 @@ Conflicts: libodbc1-utf16, odbcinst-utf16, odbcinst1debian2-utf16, unixodbc-utf1
 Depends: libc6 (>= 2.19), libstdc++6 (>= 4.8.2), libkrb5-3, openssl, debconf (>= 0.5), unixodbc (>= 2.3.1), odbcinst
 Filename: pool/main/m/msodbcsql18/msodbcsql18_18.5.1.1-1_amd64.deb
 
+Package: php-pdo-sqlsrv
+Version: 5.13.3+ubuntu~24.10
+Architecture: all
+Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
+Installed-Size: 12
+Pre-Depends: php-common (>= 2:69~)
+Depends: php8.3-pdo-sqlsrv
+Recommends: ghostscript, ttf-dejavu-core
+Homepage: https://pecl.php.net/package/pdo_sqlsrv
+Priority: optional
+Section: php
+Filename: pool/main/p/php-pdo-sqlsrv/php-pdo-sqlsrv_5.13.3+ubuntu~24.10_all.deb
+Size: 3756
+SHA256: 95101923496586dacdb21a6c5bdcbebf029214484e0451f4fb9af04e401b204d
+SHA1: ec5cd26a72403b26ed39d1168bbcbf2119c6122c
+MD5sum: b35189c5dc86a7f643100622310c075b
+Description: pdo_sqlsrv module for PHP
+ .
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+ .
+ This is empty package that depends on default PHP version.
+Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
+
+Package: php-pdo-sqlsrv-all-dev
+Source: php-pdo-sqlsrv
+Version: 5.13.3+ubuntu~24.10
+Architecture: all
+Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
+Installed-Size: 12
+Pre-Depends: php-common (>= 2:69~)
+Depends: php8.3-pdo-sqlsrv (>= 5.13.3+ubuntu~24.10~), php-all-dev
+Recommends: ghostscript, ttf-dejavu-core
+Homepage: https://pecl.php.net/package/pdo_sqlsrv
+Priority: optional
+Section: php
+Filename: pool/main/p/php-pdo-sqlsrv/php-pdo-sqlsrv-all-dev_5.13.3+ubuntu~24.10_all.deb
+Size: 3788
+SHA256: ef40c8a2780ef8f0ec6fde2a274e0b9673ea05c5084b2edb7aedcf5547725788
+SHA1: 1a4ae2ca60a4ded0d85d741cbbedcf39c23f83bf
+MD5sum: ef90d3da31c418cb9057401cbd1d8b8b
+Description: pdo_sqlsrv module for PHP
+ .
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+ .
+ This is empty package that depends on all PHP versions.
+Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
+
 Package: php-runkit7
 Version: 4.0.0a7+ubuntu~24.10
 Architecture: all
@@ -249,6 +302,34 @@ Description: sqlsrv module for PHP
  for web development and can be embedded into HTML.
  .
  This is empty package that depends on all PHP versions.
+Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
+
+Package: php8.3-pdo-sqlsrv
+Source: php-pdo-sqlsrv
+Version: 5.13.3+ubuntu~24.10
+Architecture: amd64
+Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
+Installed-Size: 281
+Pre-Depends: php-common (>= 2:69~)
+Depends: php8.3-common, phpapi-20230831, libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libodbc2 (>= 2.3.1), libodbcinst2 (>= 2.3.1), libstdc++6 (>= 13.1)
+Recommends: ghostscript, ttf-dejavu-core
+Breaks: php-pdo-sqlsrv (<< 5.13.3+ubuntu~24.10~)
+Replaces: php-pdo-sqlsrv (<< 5.13.3+ubuntu~24.10~)
+Provides: php-pdo-sqlsrv
+Homepage: https://pecl.php.net/package/pdo_sqlsrv
+Priority: optional
+Section: php
+Filename: pool/main/p/php-pdo-sqlsrv/php8.3-pdo-sqlsrv_5.13.3+ubuntu~24.10_amd64.deb
+Size: 116928
+SHA256: 7153d19bb9f6ca678ab9e8b4804a9cc30b0703835044d67715f893036ba8848f
+SHA1: b84fedeed8b86ae67779fc650dd34f0fdb7bb3ac
+MD5sum: 35ca37daa4a3d69c6c58a3aeb7275633
+Description: pdo_sqlsrv module for PHP
+ .
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
 Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 
 Package: php8.3-runkit7

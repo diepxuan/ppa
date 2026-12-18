@@ -109,6 +109,59 @@ MD5sum: 2b8b1bdae3b5360d0aaea18ef587db53
 Description: Transitional package for ductn-m2
  This package safely migrates existing m2 installations to ductn-m2.
 
+Package: php-pdo-sqlsrv
+Version: 5.13.3+ubuntu~24.10
+Architecture: all
+Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
+Installed-Size: 12
+Pre-Depends: php-common (>= 2:69~)
+Depends: php8.3-pdo-sqlsrv
+Recommends: ghostscript, ttf-dejavu-core
+Homepage: https://pecl.php.net/package/pdo_sqlsrv
+Priority: optional
+Section: php
+Filename: pool/main/p/php-pdo-sqlsrv/php-pdo-sqlsrv_5.13.3+ubuntu~24.10_all.deb
+Size: 3756
+SHA256: 95101923496586dacdb21a6c5bdcbebf029214484e0451f4fb9af04e401b204d
+SHA1: ec5cd26a72403b26ed39d1168bbcbf2119c6122c
+MD5sum: b35189c5dc86a7f643100622310c075b
+Description: pdo_sqlsrv module for PHP
+ .
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+ .
+ This is empty package that depends on default PHP version.
+Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
+
+Package: php-pdo-sqlsrv-all-dev
+Source: php-pdo-sqlsrv
+Version: 5.13.3+ubuntu~24.10
+Architecture: all
+Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
+Installed-Size: 12
+Pre-Depends: php-common (>= 2:69~)
+Depends: php8.3-pdo-sqlsrv (>= 5.13.3+ubuntu~24.10~), php-all-dev
+Recommends: ghostscript, ttf-dejavu-core
+Homepage: https://pecl.php.net/package/pdo_sqlsrv
+Priority: optional
+Section: php
+Filename: pool/main/p/php-pdo-sqlsrv/php-pdo-sqlsrv-all-dev_5.13.3+ubuntu~24.10_all.deb
+Size: 3788
+SHA256: ef40c8a2780ef8f0ec6fde2a274e0b9673ea05c5084b2edb7aedcf5547725788
+SHA1: 1a4ae2ca60a4ded0d85d741cbbedcf39c23f83bf
+MD5sum: ef90d3da31c418cb9057401cbd1d8b8b
+Description: pdo_sqlsrv module for PHP
+ .
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+ .
+ This is empty package that depends on all PHP versions.
+Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
+
 Package: php-runkit7
 Version: 4.0.0a7+ubuntu~24.10
 Architecture: all

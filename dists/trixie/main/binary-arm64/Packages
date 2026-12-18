@@ -129,21 +129,21 @@ Description: Transitional package for ductn-m2
  This package safely migrates existing m2 installations to ductn-m2.
 
 Package: php-pdo-sqlsrv
-Version: 5.13.1+debian~13
+Version: 5.13.3+debian~13
 Architecture: all
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 Installed-Size: 12
 Pre-Depends: php-common (>= 2:69~)
-Depends: php8.5-pdo-sqlsrv
+Depends: php8.6-pdo-sqlsrv
 Recommends: ghostscript, ttf-dejavu-core
 Homepage: https://pecl.php.net/package/pdo_sqlsrv
 Priority: optional
 Section: php
-Filename: pool/main/p/php-pdo-sqlsrv/php-pdo-sqlsrv_5.13.1+debian~13_all.deb
-Size: 4050
-SHA256: d9611a489ad6443252c54f6afb74198aaa88cd09e0b9846a90f566d669621f55
-SHA1: 211f4e919c10b59de5e7cd5387a230a2ffc15d8e
-MD5sum: c4b5c960a98ce833c0c636f88dcf3b9a
+Filename: pool/main/p/php-pdo-sqlsrv/php-pdo-sqlsrv_5.13.3+debian~13_all.deb
+Size: 3748
+SHA256: 53ef9a9d5cc91e291e81103ab583be878464b585c61812725346b272856bbd52
+SHA1: 6375e3a5b6ade3353f78e3413c409cf76572d97b
+MD5sum: 4000170953eac95959aa8064a54b6571
 Description: pdo_sqlsrv module for PHP
  .
  .
@@ -156,21 +156,21 @@ Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 
 Package: php-pdo-sqlsrv-all-dev
 Source: php-pdo-sqlsrv
-Version: 5.13.1+debian~13
+Version: 5.13.3+debian~13
 Architecture: all
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 Installed-Size: 12
 Pre-Depends: php-common (>= 2:69~)
-Depends: php8.5-pdo-sqlsrv (>= 5.13.1+debian~13~), php8.4-pdo-sqlsrv (>= 5.13.1+debian~13~), php8.3-pdo-sqlsrv (>= 5.13.1+debian~13~), php-all-dev
+Depends: php8.3-pdo-sqlsrv (>= 5.13.3+debian~13~), php8.4-pdo-sqlsrv (>= 5.13.3+debian~13~), php8.5-pdo-sqlsrv (>= 5.13.3+debian~13~), php-all-dev
 Recommends: ghostscript, ttf-dejavu-core
 Homepage: https://pecl.php.net/package/pdo_sqlsrv
 Priority: optional
 Section: php
-Filename: pool/main/p/php-pdo-sqlsrv/php-pdo-sqlsrv-all-dev_5.13.1+debian~13_all.deb
-Size: 4086
-SHA256: 8877ccd3a39aa2bf8c658ba26cb307dfe18681de96af936b7a39b5e7a6164dde
-SHA1: c0409ce5f29d20e43e95c9508c5184e1fcf6616a
-MD5sum: b59bc19f9a2a5be0887cdf5806dae11b
+Filename: pool/main/p/php-pdo-sqlsrv/php-pdo-sqlsrv-all-dev_5.13.3+debian~13_all.deb
+Size: 3782
+SHA256: faf9e4197c0fcbe5fd4c8abb2676e2d7873c27491afd6224b92ba3fd4fcf774a
+SHA1: 1d0a4df434b17017b7384d17658ba2c21c7a0285
+MD5sum: 511dc24d300a3311f03ba2d93155db35
 Description: pdo_sqlsrv module for PHP
  .
  .
