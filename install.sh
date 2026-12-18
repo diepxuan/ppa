@@ -135,8 +135,16 @@ install_or_refresh_keyring() {
     fi
 
     if [[ "$installed_fingerprint" == "$EXPECTED_KEY_FINGERPRINT" ]]; then
-        echo "GPG keyring is already valid: $KEYRING_PATH"
-        return
+        # Fingerprint khớp KHÔNG đủ: key công khai từng bị ghi đè binding
+        # signature mỗi lần CI (gpg `expire 0` + `git add -A`), cùng fingerprint
+        # nhưng nội dung khác. APT trên Debian 13 dùng sqv và từ chối InRelease
+        # ký trước binding mới, nên keyring trên máy phải được thay bằng bản
+        # hiện tại (binding cũ, hợp lệ cho cả InRelease cũ lẫn mới).
+        if cmp -s "$dearmored_key" "$KEYRING_PATH"; then
+            echo "GPG keyring is already valid: $KEYRING_PATH"
+            return
+        fi
+        echo "Refreshing GPG keyring: same fingerprint but different content."
     fi
 
     if [[ -n "$installed_fingerprint" ]]; then
