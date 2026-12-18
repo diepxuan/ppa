@@ -128,6 +128,20 @@ SHA256: ebbca11bb59ac74a5926d52d9e5c84da452dcde8225db6414231c6a97fbef721
 Size: 23683224
 Filename: pool/main/m/moby-engine/moby-engine_29.4.2-ubuntu24.04u3_amd64.deb
 
+Package: kubectl
+Version: 1.36.8-ubuntu24.04u5
+Architecture: amd64
+Section: -
+Installed-Size: 152669
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Command-line utility for interacting with a Kubernetes cluster
+Homepage: https://github.com/kubernetes/kubernetes
+Conflicts: kubernetes, kubernetes-client
+Depends: libc6 (>= 2.34), libssl3
+SHA256: a85c7e6121ed90a01757d543674bf352e1f7ddef98b0d4ffdb5ee2cac554ad90
+Size: 35201054
+Filename: pool/main/k/kubectl/kubectl_1.36.8-ubuntu24.04u5_amd64.deb
+
 Package: ig
 Version: 0.53.2-ubuntu24.04u4
 Architecture: amd64
@@ -418,6 +432,21 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: d674c030e6e4485dfa91cc1ad94e37d02b8d00f82106519b5ac158a5968420ef
 Size: 18198690
 Filename: pool/main/k/kubelet/kubelet_1.34.4-ubuntu24.04u15_amd64.deb
+
+Package: moby-compose
+Version: 5.8.1-ubuntu24.04u2
+Architecture: amd64
+Section: -
+Installed-Size: 30867
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: A Docker CLI plugin which allows you to run Docker Compose applications from the Docker CLI
+Homepage: https://github.com/docker/compose
+Conflicts: docker-ce, docker-compose-plugin, docker-ee
+Depends: libc6 (>= 2.34)
+Recommends: moby-cli
+SHA256: 16cf19d331c2b3d79865573be214286421629e22626cef5735b193e3cff2a0c9
+Size: 9126886
+Filename: pool/main/m/moby-compose/moby-compose_5.8.1-ubuntu24.04u2_amd64.deb
 
 Package: kubectl-gadget
 Version: 0.45.0-ubuntu24.04u25
@@ -3055,6 +3084,19 @@ SHA256: 77b6029df2b77673aa36c80dbd1c2ebd5be7f3a70b4bdceb4b02848f1b02e2a0
 Size: 9976
 Filename: pool/main/libk/libkmpp-containers-dev-beta/libkmpp-containers-dev-beta_5.0.0-257-1_amd64.deb
 
+Package: kubectx
+Version: 0.11.0-ubuntu24.04u38
+Architecture: amd64
+Section: -
+Installed-Size: 17717
+Maintainer: Azure Container Upstream
+Description: Faster way to switch between clusters (contexts) in kubectl
+Homepage: https://github.com/ahmetb/kubectx
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 2a7e8cf3b819582c45f29e865950502c2f0525eacd1d18dd23f2b435cf349146
+Size: 5432936
+Filename: pool/main/k/kubectx/kubectx_0.11.0-ubuntu24.04u38_amd64.deb
+
 Package: mdatp
 Version: 101.26021.0002
 Architecture: amd64
@@ -5124,6 +5166,19 @@ SHA256: 9196d0782dd2ff3bd3ecabcb9fa04df8e5d8f27af26f13c546346862c99b3350
 Size: 19974828
 Filename: pool/main/k/kubeadm/kubeadm_1.35.3-ubuntu24.04u24_amd64.deb
 
+Package: azurelustre-csi
+Version: 0.5.0-ubuntu24.04u23
+Architecture: amd64
+Section: -
+Installed-Size: 67277
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: This driver allows Kubernetes to access Azure Lustre file system.
+Homepage: https://github.com/kubernetes-sigs/azurelustre-csi-driver
+Depends: libc6 (>= 2.34), ca-certificates, curl, gpg, iproute2, kmod, libssl3
+SHA256: dd0944340ea7ba3a1f9ac1cb2aa20a562da8d93799b229b9b331871eb2aa5bcd
+Size: 13548286
+Filename: pool/main/a/azurelustre-csi/azurelustre-csi_0.5.0-ubuntu24.04u23_amd64.deb
+
 Package: azure-acr-credential-provider
 Version: 1.31.18-ubuntu24.04u3
 Architecture: amd64
@@ -5400,6 +5455,19 @@ Depends: libc6 (>= 2.34), libssl3t64
 SHA256: ca415111954bd23abbe0d647a86ae66ee70fdd93aca17ce00e75df9181259869
 Size: 55339042
 Filename: pool/main/t/trivy/trivy_0.74.0-ubuntu24.04u5_amd64.deb
+
+Package: aks-flex-node
+Version: 0.2.0-ubuntu24.04u11
+Architecture: amd64
+Section: -
+Installed-Size: 57367
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: AKS Flex Node agent for customer-managed Linux hosts.
+Homepage: https://github.com/Azure/aksflexnode
+Depends: libc6 (>= 2.2.5)
+SHA256: 52d391787ea1903039887a3a5128bc91c6d29077608310376dd1c420088c1ad9
+Size: 12583170
+Filename: pool/main/a/aks-flex-node/aks-flex-node_0.2.0-ubuntu24.04u11_amd64.deb
 
 Package: kubelet
 Version: 1.36.2-ubuntu24.04u30
@@ -12904,6 +12972,21 @@ Size: 21307026
 Filename: pool/main/k/kubelet/kubelet_1.27.103-ubuntu24.04u49_amd64.deb
 
 Package: kubeadm
+Version: 1.36.8-ubuntu24.04u5
+Architecture: amd64
+Section: -
+Installed-Size: 96260
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Command-line utility for administering a Kubernetes cluster
+Homepage: https://github.com/kubernetes/kubernetes
+Depends: libc6 (>= 2.34), libssl3
+Provides: kubernetes-kubeadm (= 1.36.8)
+Replaces: kubernetes-kubeadm (<< 1.36.8)
+SHA256: c1f9c61a31a04cf2f632385c111d41c30fae7547af495def14ba87b51a4da35f
+Size: 20238692
+Filename: pool/main/k/kubeadm/kubeadm_1.36.8-ubuntu24.04u5_amd64.deb
+
+Package: kubeadm
 Version: 1.36.2-ubuntu24.04u2
 Architecture: amd64
 Section: -
@@ -16313,6 +16396,21 @@ Size: 32662376
 Filename: pool/main/k/kubectl/kubectl_1.30.100-ubuntu24.04u54_amd64.deb
 
 Package: kubeadm
+Version: 1.33.100-ubuntu24.04u9
+Architecture: amd64
+Section: -
+Installed-Size: 114235
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Command-line utility for administering a Kubernetes cluster
+Homepage: https://github.com/aks-lts/kubernetes
+Depends: libc6 (>= 2.34), libssl3
+Provides: kubernetes-kubeadm (= 1.33.100)
+Replaces: kubernetes-kubeadm (<< 1.33.100)
+SHA256: d917ea76f8904c5d7fc3b3bc00559689d243ef68045ff7a542446298e1b877b0
+Size: 20658432
+Filename: pool/main/k/kubeadm/kubeadm_1.33.100-ubuntu24.04u9_amd64.deb
+
+Package: kubeadm
 Version: 1.34.0-ubuntu24.04u42
 Architecture: amd64
 Section: -
@@ -16956,6 +17054,20 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: a1cbecbfc981e6a6040f15acc1922ecf84152b1af890f3b5213f15977d6ecb24
 Size: 35228884
 Filename: pool/main/k/kubectl/kubectl_1.36.2-ubuntu24.04u26_amd64.deb
+
+Package: kubectl
+Version: 1.35.12-ubuntu24.04u5
+Architecture: amd64
+Section: -
+Installed-Size: 150812
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Command-line utility for interacting with a Kubernetes cluster
+Homepage: https://github.com/kubernetes/kubernetes
+Conflicts: kubernetes, kubernetes-client
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 806cf73eb7719cdeac1ed1217f88c049c92f21c9f579c1d89e4e1c088d9a2b86
+Size: 34815322
+Filename: pool/main/k/kubectl/kubectl_1.35.12-ubuntu24.04u5_amd64.deb
 
 Package: kubelet
 Version: 1.35.2-ubuntu24.04u37
@@ -18553,6 +18665,19 @@ Depends: libatomic1, symcrypt, libjansson4, libtss2-esys-3.0.2-0, libtss2-rc0, l
 SHA256: cc21503fb9f5e58e665cc17d15f4132ae017605ba8f176a3cfef26b7805fcd3b
 Size: 737158
 Filename: pool/main/libk/libkmpp-containers-client/libkmpp-containers-client_5.0.1-266-1_amd64.deb
+
+Package: aks-flex-node
+Version: 0.5.0-ubuntu24.04u1
+Architecture: amd64
+Section: -
+Installed-Size: 59899
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: AKS Flex Node agent for customer-managed Linux hosts.
+Homepage: https://github.com/Azure/aksflexnode
+Depends: libc6 (>= 2.2.5)
+SHA256: 5737152f76b40c6803ab4727b78e237b8ff34f2bd812650df54a0f4e961a5d4a
+Size: 13536418
+Filename: pool/main/a/aks-flex-node/aks-flex-node_0.5.0-ubuntu24.04u1_amd64.deb
 
 Package: kubeadm
 Version: 1.36.0-ubuntu24.04u46
@@ -22695,6 +22820,21 @@ SHA256: 164e6609b43583944cf9f6b7d9890ead34fd8763b2a3468d6ab9d21f683e2858
 Size: 34797816
 Filename: pool/main/k/kubectl/kubectl_1.35.3-ubuntu24.04u35_amd64.deb
 
+Package: moby-compose
+Version: 5.7.2-ubuntu24.04u2
+Architecture: amd64
+Section: -
+Installed-Size: 31144
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: A Docker CLI plugin which allows you to run Docker Compose applications from the Docker CLI
+Homepage: https://github.com/docker/compose
+Conflicts: docker-ce, docker-compose-plugin, docker-ee
+Depends: libc6 (>= 2.34)
+Recommends: moby-cli
+SHA256: c6cee22cc47e40f068a0e81f2950caeb45c56caa5a222c499bdc012af9d11f18
+Size: 9138272
+Filename: pool/main/m/moby-compose/moby-compose_5.7.2-ubuntu24.04u2_amd64.deb
+
 Package: azcu-fluent-bit
 Version: 5.0.9-ubuntu24.04u10
 Architecture: amd64
@@ -23468,6 +23608,20 @@ Replaces: kubernetes-kubeadm (<< 1.35.9)
 SHA256: ad7a4ec6467bbb040b345309873f0875e28cfc7244e72dc28d511626b0464b28
 Size: 20024822
 Filename: pool/main/k/kubeadm/kubeadm_1.35.9-ubuntu24.04u7_amd64.deb
+
+Package: kubectl
+Version: 1.34.4-ubuntu24.04u103
+Architecture: amd64
+Section: -
+Installed-Size: 155617
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Command-line utility for interacting with a Kubernetes cluster
+Homepage: https://github.com/kubernetes/kubernetes
+Conflicts: kubernetes, kubernetes-client
+Depends: libc6 (>= 2.34), libssl3
+SHA256: e61c460b8475bda55079d0db19d5c606f54a5ef9e1f369621d6f1e175dda182f
+Size: 35760750
+Filename: pool/main/k/kubectl/kubectl_1.34.4-ubuntu24.04u103_amd64.deb
 
 Package: kubernetes-cri-tools
 Version: 1.36.0-ubuntu24.04u5
@@ -28362,6 +28516,21 @@ SHA256: 624b77708ef51d15529ba9e653ccb1215b507f0a2b6ea72c537c81ba6a584043
 Size: 22131988
 Filename: pool/main/k/kubelet/kubelet_1.29.100-ubuntu24.04u31_amd64.deb
 
+Package: moby-compose
+Version: 5.6.0-ubuntu24.04u5
+Architecture: amd64
+Section: -
+Installed-Size: 29722
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: A Docker CLI plugin which allows you to run Docker Compose applications from the Docker CLI
+Homepage: https://github.com/docker/compose
+Conflicts: docker-ce, docker-compose-plugin, docker-ee
+Depends: libc6 (>= 2.34)
+Recommends: moby-cli
+SHA256: 493fe8ecc3d23150f8788086f11082825fc48fc98aba8c1dbd2300f06a259a1c
+Size: 8838318
+Filename: pool/main/m/moby-compose/moby-compose_5.6.0-ubuntu24.04u5_amd64.deb
+
 Package: kubeadm
 Version: 1.34.7-ubuntu24.04u102
 Architecture: amd64
@@ -29978,6 +30147,21 @@ Replaces: k8s-device-plugin (<< 0.17.4)
 SHA256: a9f70b725307c8230c877dba00e6a3b558f1bb02dfb6ba6d63a01bb7ea4e0322
 Size: 30182408
 Filename: pool/main/n/nvidia-device-plugin/nvidia-device-plugin_0.19.1-ubuntu24.04u3_amd64.deb
+
+Package: moby-buildx
+Version: 0.38.0-ubuntu24.04u5
+Architecture: amd64
+Section: -
+Installed-Size: 67273
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Buildx is a Docker CLI plugin for extended build capabilities with BuildKit.
+Homepage: https://github.com/docker/buildx
+Conflicts: docker-buildx-plugin, docker-ce, docker-ee
+Depends: libc6 (>= 2.34), libssl3
+Recommends: moby-cli
+SHA256: 0e8a66ad70ede627f1f59d69ea1d74fc565f554e9dbe8ff78dcf0d8746dca7f9
+Size: 18759700
+Filename: pool/main/m/moby-buildx/moby-buildx_0.38.0-ubuntu24.04u5_amd64.deb
 
 Package: azure-acr-credential-provider
 Version: 1.30.17-ubuntu24.04u6
@@ -37186,6 +37370,21 @@ SHA256: 110db6d5616f73d4d19c0d93c2aa91704b9a2d8f4b3c229b562ac4da2605af9d
 Size: 430749346
 Filename: pool/main/a/azure-functions-core-tools/azure-functions-core-tools_4.6.0-1_amd64.deb
 
+Package: moby-buildx
+Version: 0.37.1-ubuntu24.04u5
+Architecture: amd64
+Section: -
+Installed-Size: 64903
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Buildx is a Docker CLI plugin for extended build capabilities with BuildKit.
+Homepage: https://github.com/docker/buildx
+Conflicts: docker-buildx-plugin, docker-ce, docker-ee
+Depends: libc6 (>= 2.34), libssl3
+Recommends: moby-cli
+SHA256: 85651b8c5edcd4e2d1da190d3f8e28317b7afffd8f794075766c3fc20b65858e
+Size: 18238048
+Filename: pool/main/m/moby-buildx/moby-buildx_0.37.1-ubuntu24.04u5_amd64.deb
+
 Package: kubelet
 Version: 1.34.2-ubuntu24.04u18
 Architecture: amd64
@@ -43221,6 +43420,21 @@ SHA256: 26f5974509ee9d8e1508701be4087e71e30d4e1a71b31bdfeee362de63085cd8
 Size: 9165588
 Filename: pool/main/m/moby-cli/moby-cli_29.9.2-ubuntu24.04u1_amd64.deb
 
+Package: msft-golang
+Version: 1.27.5-ubuntu24.04u1
+Architecture: amd64
+Section: -
+Installed-Size: 273174
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: The Microsoft build of the Go toolset
+Homepage: https://github.com/microsoft/go
+Conflicts: golang
+Recommends: g++, gcc, libc6-dev, pkg-config
+Provides: golang (= 1.27.5)
+SHA256: 9b8e30b8741531c5c4c693f20f973cd6d3466c7c8fbb2fdd8cfd888c0138e096
+Size: 66138142
+Filename: pool/main/m/msft-golang/msft-golang_1.27.5-ubuntu24.04u1_amd64.deb
+
 Package: kubelet
 Version: 1.35.6-ubuntu24.04u16
 Architecture: amd64
@@ -43275,6 +43489,21 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: 2dd0bd92f9b7f6d638a796a6f2c58465cf6ecfe7c7b41e043a3790d1cd989a70
 Size: 5437900
 Filename: pool/main/n/node-exporter-kubernetes/node-exporter-kubernetes_1.12.1-ubuntu24.04u1_amd64.deb
+
+Package: moby-buildx
+Version: 0.38.2-ubuntu24.04u3
+Architecture: amd64
+Section: -
+Installed-Size: 67273
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Buildx is a Docker CLI plugin for extended build capabilities with BuildKit.
+Homepage: https://github.com/docker/buildx
+Conflicts: docker-buildx-plugin, docker-ce, docker-ee
+Depends: libc6 (>= 2.34), libssl3
+Recommends: moby-cli
+SHA256: e498c151e8fa2475c6c5d83deee4cc8a5824832ef6004ea62bc4c4305d744051
+Size: 18760466
+Filename: pool/main/m/moby-buildx/moby-buildx_0.38.2-ubuntu24.04u3_amd64.deb
 
 Package: azure-acr-credential-provider
 Version: 1.31.5-ubuntu24.04u7
@@ -45426,6 +45655,21 @@ Replaces: docker, docker-ce, docker-ce-cli, docker-ee, docker-ee-cli, docker-eng
 SHA256: 8708a4f46f428b49a3e40a732120953f1c30e4789319c3dfd6edd1730eb276f3
 Size: 8766826
 Filename: pool/main/m/moby-cli/moby-cli_29.4.2-ubuntu24.04u5_amd64.deb
+
+Package: kubeadm
+Version: 1.34.4-ubuntu24.04u103
+Architecture: amd64
+Section: -
+Installed-Size: 112553
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Command-line utility for administering a Kubernetes cluster
+Homepage: https://github.com/kubernetes/kubernetes
+Depends: libc6 (>= 2.34), libssl3
+Provides: kubernetes-kubeadm (= 1.34.4)
+Replaces: kubernetes-kubeadm (<< 1.34.4)
+SHA256: 6753b6755555ebef22cac0e15490eeb049ba0036bef84189cf2682e90a3f416a
+Size: 20413452
+Filename: pool/main/k/kubeadm/kubeadm_1.34.4-ubuntu24.04u103_amd64.deb
 
 Package: k3s
 Version: 1.35.4-ubuntu24.04u4
@@ -50290,6 +50534,20 @@ SHA256: ab3db3e72a27988a94a37ae0277ff38819aef8457ffa9c8f1be4b022e1cc1b99
 Size: 14871582
 Filename: pool/main/k/kubelet/kubelet_1.34.11-ubuntu24.04u14_amd64.deb
 
+Package: kubelet
+Version: 1.35.12-ubuntu24.04u5
+Architecture: amd64
+Section: -
+Installed-Size: 59054
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Node agent for Kubernetes clusters
+Homepage: https://github.com/kubernetes/kubernetes
+Conflicts: kubernetes
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 75dd3947fee7e02442d667f2de6ce96f7907363e05b7c4e044be8804f0e85a91
+Size: 14717750
+Filename: pool/main/k/kubelet/kubelet_1.35.12-ubuntu24.04u5_amd64.deb
+
 Package: ig
 Version: 0.51.1-ubuntu24.04u7
 Architecture: amd64
@@ -53289,6 +53547,21 @@ Replaces: docker, docker-ce, docker-ce-cli, docker-ee, docker-ee-cli, docker-eng
 SHA256: af02c462e53b2d3167fca9c39182bfbfe0759db1d8e01b3e780b5deecb6a77c5
 Size: 17890622
 Filename: pool/main/m/moby-cli/moby-cli_27.5.1-ubuntu24.04u1_amd64.deb
+
+Package: kubeadm
+Version: 1.34.3-ubuntu24.04u103
+Architecture: amd64
+Section: -
+Installed-Size: 112545
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Command-line utility for administering a Kubernetes cluster
+Homepage: https://github.com/kubernetes/kubernetes
+Depends: libc6 (>= 2.34), libssl3
+Provides: kubernetes-kubeadm (= 1.34.3)
+Replaces: kubernetes-kubeadm (<< 1.34.3)
+SHA256: de4056e21b0a22081435cf119381847f2202c4eb25acadca4e2e96df287191a4
+Size: 20427492
+Filename: pool/main/k/kubeadm/kubeadm_1.34.3-ubuntu24.04u103_amd64.deb
 
 Package: kubelet
 Version: 1.35.4-ubuntu24.04u4
@@ -59024,6 +59297,20 @@ SHA256: 4f4ed0c035e7d5e9a261e113c0313c1f6ace46be63de72ba1d3f8d0b33996202
 Size: 21128798
 Filename: pool/main/k/kubectl-gadget/kubectl-gadget_0.51.1-ubuntu24.04u49_amd64.deb
 
+Package: kubelet
+Version: 1.34.3-ubuntu24.04u103
+Architecture: amd64
+Section: -
+Installed-Size: 83453
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Node agent for Kubernetes clusters
+Homepage: https://github.com/kubernetes/kubernetes
+Conflicts: kubernetes
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 74ab44964d56ce6408f52e9113110dfef07328fbc9eee89e1c3b62ffa65a5562
+Size: 18444620
+Filename: pool/main/k/kubelet/kubelet_1.34.3-ubuntu24.04u103_amd64.deb
+
 Package: azcu-fluent-bit
 Version: 5.0.10-ubuntu24.04u1
 Architecture: amd64
@@ -61018,6 +61305,21 @@ SHA256: 43eab5dff1cf3aab7cb3b2a94e35aa2d5ab8f3bf6ea06e8f01db6e23ab62dfc2
 Size: 21428156
 Filename: pool/main/k/kubectl-gadget/kubectl-gadget_0.56.2-ubuntu24.04u14_amd64.deb
 
+Package: containernetworking-plugins
+Version: 1.9.1-ubuntu24.04u84
+Architecture: amd64
+Section: -
+Installed-Size: 71990
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: reference cni plugins (not azure but used by kubenet and containerd)
+Homepage: https://github.com/containernetworking/plugins
+Depends: libc6 (>= 2.34), libssl3
+Provides: cni-plugins (= 1.9.1)
+Replaces: cni-plugins (<< 1.9.1)
+SHA256: 609ac80dfc6d01667742e271d159b3321df40fca3ff299394ec674268ae01eeb
+Size: 10880598
+Filename: pool/main/c/containernetworking-plugins/containernetworking-plugins_1.9.1-ubuntu24.04u84_amd64.deb
+
 Package: kubectl-gadget
 Version: 0.52.0-ubuntu24.04u45
 Architecture: amd64
@@ -61648,6 +61950,20 @@ Replaces: runc (<= 1.3.5), runc-io (<= 1.3.5)
 SHA256: 689b78e77d04087f36e7d07353284347aabfffaf14cd429985810ce36e6d7993
 Size: 3549052
 Filename: pool/main/m/moby-runc/moby-runc_1.3.5-ubuntu24.04u13_amd64.deb
+
+Package: kubectl
+Version: 1.37.4-ubuntu24.04u5
+Architecture: amd64
+Section: -
+Installed-Size: 159435
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Command-line utility for interacting with a Kubernetes cluster
+Homepage: https://github.com/kubernetes/kubernetes
+Conflicts: kubernetes, kubernetes-client
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 7d8d2223abe9bf0079657f3fb5c94bfc7e3b7a5616c65bde27382a82fe58989f
+Size: 36364096
+Filename: pool/main/k/kubectl/kubectl_1.37.4-ubuntu24.04u5_amd64.deb
 
 Package: kubeadm
 Version: 1.37.0-ubuntu24.04u16
@@ -63578,6 +63894,20 @@ Depends: libatomic1, symcrypt, libtss2-esys-3.0.2-0, libtss2-rc0, libtss2-fapi1
 SHA256: 2a45e0fd605f63dcb085d5f4e07d596143acd67a182ede9683bcffb370784337
 Size: 481944
 Filename: pool/main/libk/libkmpp/libkmpp_2.0.0-188-1_amd64.deb
+
+Package: kubelet
+Version: 1.34.4-ubuntu24.04u103
+Architecture: amd64
+Section: -
+Installed-Size: 83457
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Node agent for Kubernetes clusters
+Homepage: https://github.com/kubernetes/kubernetes
+Conflicts: kubernetes
+Depends: libc6 (>= 2.34), libssl3
+SHA256: bb4352629aae5d5044152684b33e7db537b210458962db2c0aebbbc58c39ecbb
+Size: 18445834
+Filename: pool/main/k/kubelet/kubelet_1.34.4-ubuntu24.04u103_amd64.deb
 
 Package: kubelet
 Version: 1.34.12-ubuntu24.04u2
@@ -67586,6 +67916,21 @@ SHA256: e81bde03ab51378b043063966fba8569f2b9c4a5a360573724a6c31976e24842
 Size: 9281664
 Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.32.8-ubuntu24.04u6_amd64.deb
 
+Package: moby-compose
+Version: 5.8.0-ubuntu24.04u2
+Architecture: amd64
+Section: -
+Installed-Size: 31459
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: A Docker CLI plugin which allows you to run Docker Compose applications from the Docker CLI
+Homepage: https://github.com/docker/compose
+Conflicts: docker-ce, docker-compose-plugin, docker-ee
+Depends: libc6 (>= 2.34)
+Recommends: moby-cli
+SHA256: b69851b418f3dcc451f129531dd53a9423304e62fb1fe305f8738367e130f4ea
+Size: 9209756
+Filename: pool/main/m/moby-compose/moby-compose_5.8.0-ubuntu24.04u2_amd64.deb
+
 Package: nvidia-device-plugin
 Version: 0.19.2-ubuntu24.04u4
 Architecture: amd64
@@ -68939,6 +69284,21 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: b6c771f19051c3104720d62f5e25793d22405bafe6730db099b72ec33cb90204
 Size: 45558598
 Filename: pool/main/i/ig/ig_0.51.1-ubuntu24.04u97_amd64.deb
+
+Package: moby-buildx
+Version: 0.38.1-ubuntu24.04u4
+Architecture: amd64
+Section: -
+Installed-Size: 67273
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Buildx is a Docker CLI plugin for extended build capabilities with BuildKit.
+Homepage: https://github.com/docker/buildx
+Conflicts: docker-buildx-plugin, docker-ce, docker-ee
+Depends: libc6 (>= 2.34), libssl3
+Recommends: moby-cli
+SHA256: c0b4deacb4e3546cc38563d98a7c84483cb4dcc99c391405dd6202cc8a417822
+Size: 18759372
+Filename: pool/main/m/moby-buildx/moby-buildx_0.38.1-ubuntu24.04u4_amd64.deb
 
 Package: azcu-fluent-bit
 Version: 5.1.3-ubuntu24.04u6
@@ -71488,6 +71848,21 @@ Replaces: kubernetes-kubeadm (<< 1.37.1)
 SHA256: ccbf96e0193f6f480dc1ab32456bcb8c8e34127a45e89d7bd9f9dda153b30770
 Size: 20086562
 Filename: pool/main/k/kubeadm/kubeadm_1.37.1-ubuntu24.04u103_amd64.deb
+
+Package: kubeadm
+Version: 1.38.0-ubuntu24.04u2
+Architecture: amd64
+Section: -
+Installed-Size: 58768
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Command-line utility for administering a Kubernetes cluster
+Homepage: https://github.com/kubernetes/kubernetes
+Depends: libc6 (>= 2.34), libssl3
+Provides: kubernetes-kubeadm (= 1.38.0)
+Replaces: kubernetes-kubeadm (<< 1.38.0)
+SHA256: 06e6327ce2e57b130cf6411e32c265b2c5ab07803c2c35f399ade5011fb27e30
+Size: 12474396
+Filename: pool/main/k/kubeadm/kubeadm_1.38.0-ubuntu24.04u2_amd64.deb
 
 Package: kubeadm
 Version: 1.29.100-ubuntu24.04u23
@@ -75661,6 +76036,21 @@ SHA256: 2d1ea176890c5d7d385a935241fc8680b86eed89881050fbc5d23329719ba366
 Size: 18408884
 Filename: pool/main/k/kubelet/kubelet_1.34.2-ubuntu24.04u46_amd64.deb
 
+Package: containernetworking-plugins
+Version: 1.9.0-ubuntu24.04u81
+Architecture: amd64
+Section: -
+Installed-Size: 81241
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: reference cni plugins (not azure but used by kubenet and containerd)
+Homepage: https://github.com/containernetworking/plugins
+Depends: libc6 (>= 2.34), libssl3
+Provides: cni-plugins (= 1.9.0)
+Replaces: cni-plugins (<< 1.9.0)
+SHA256: 14397c1591cd6cf85a38642b58fb9a784132e5cacffe09a7fd2f6c5cd5ca6004
+Size: 12625438
+Filename: pool/main/c/containernetworking-plugins/containernetworking-plugins_1.9.0-ubuntu24.04u81_amd64.deb
+
 Package: msopenjdk-11
 Version: 11.0.27-1
 Architecture: amd64
@@ -77111,6 +77501,20 @@ Depends: libc6 (>= 2.34), datacenter-gpu-manager-4-core (= 1:4.5.3-1), datacente
 SHA256: 2bb02596d65baf2b1ad1ff2945ea6fcbb1cba57d7a8216979c342f46d52f3b49
 Size: 11538674
 Filename: pool/main/d/dcgm-exporter/dcgm-exporter_4.8.2-ubuntu24.04u6_amd64.deb
+
+Package: kubectl
+Version: 1.34.3-ubuntu24.04u103
+Architecture: amd64
+Section: -
+Installed-Size: 155617
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Command-line utility for interacting with a Kubernetes cluster
+Homepage: https://github.com/kubernetes/kubernetes
+Conflicts: kubernetes, kubernetes-client
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 1542d3a20046384ceadfb073553b9661669c5ff0b3a2420f71bdbef59c9ccafe
+Size: 35763536
+Filename: pool/main/k/kubectl/kubectl_1.34.3-ubuntu24.04u103_amd64.deb
 
 Package: node-problem-detector-kubernetes
 Version: 0.8.25-ubuntu24.04u25
@@ -79363,6 +79767,19 @@ SHA256: f0c2fccdbe7498e0c3bdb4f79891b6006001ceb743c05e4256294281eb77a00c
 Size: 8852
 Filename: pool/main/libk/libkmpp-containers-dev/libkmpp-containers-dev_3.1.0-212-1_amd64.deb
 
+Package: azurelustre-csi
+Version: 0.4.0-ubuntu24.04u50
+Architecture: amd64
+Section: -
+Installed-Size: 64833
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: This driver allows Kubernetes to access Azure Lustre file system.
+Homepage: https://github.com/kubernetes-sigs/azurelustre-csi-driver
+Depends: libc6 (>= 2.34), ca-certificates, curl, gpg, iproute2, kmod, libssl3
+SHA256: 171a859a3e413e6a6807d8a56cce0260b19e5ea4830566eb8340a3bd4f3c4ca4
+Size: 13221110
+Filename: pool/main/a/azurelustre-csi/azurelustre-csi_0.4.0-ubuntu24.04u50_amd64.deb
+
 Package: ig
 Version: 0.51.0-ubuntu24.04u2
 Architecture: amd64
@@ -80197,6 +80614,20 @@ SHA256: 0ddcfae59345023c883e389d3eaaf8c48fe29b2137fab357eef12e26c424f044
 Size: 9403194
 Filename: pool/main/a/aznfs/aznfs_3.0.18_amd64.deb
 
+Package: kubectl
+Version: 1.38.0-ubuntu24.04u1
+Architecture: amd64
+Section: -
+Installed-Size: 122992
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Command-line utility for interacting with a Kubernetes cluster
+Homepage: https://github.com/kubernetes/kubernetes
+Conflicts: kubernetes, kubernetes-client
+Depends: libc6 (>= 2.34), libssl3
+SHA256: f6e678890117031634b849b51fbaa5d158d9903cb0c0232678ac8388adf0def6
+Size: 25118866
+Filename: pool/main/k/kubectl/kubectl_1.38.0-ubuntu24.04u1_amd64.deb
+
 Package: kubectx
 Version: 0.11.0-ubuntu24.04u15
 Architecture: amd64
@@ -80751,6 +81182,21 @@ SHA256: f6fbb9f34ab4643da743969ce3d78d0e0f15dc12de33cf29ee3ce7731754adfa
 Size: 61130
 Filename: pool/main/libk/libkmpp-containers-test/libkmpp-containers-test_2.1.0-203-1_amd64.deb
 
+Package: moby-compose
+Version: 5.7.0-ubuntu24.04u3
+Architecture: amd64
+Section: -
+Installed-Size: 30876
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: A Docker CLI plugin which allows you to run Docker Compose applications from the Docker CLI
+Homepage: https://github.com/docker/compose
+Conflicts: docker-ce, docker-compose-plugin, docker-ee
+Depends: libc6 (>= 2.34)
+Recommends: moby-cli
+SHA256: 7473c259a65036dd971a04be844d02ddc2bd0ced5e8f9d8ba9fd753d016a6d9a
+Size: 9056064
+Filename: pool/main/m/moby-compose/moby-compose_5.7.0-ubuntu24.04u3_amd64.deb
+
 Package: kubectl-gadget
 Version: 0.53.2-ubuntu24.04u1
 Architecture: amd64
@@ -81192,6 +81638,21 @@ SHA256: 47cb46eb1cc3c56613351a1fe1079ae98a58d913855d1d9c26038bd9905362f6
 Size: 4988926
 Filename: pool/main/a/azcu-fluent-bit/azcu-fluent-bit_5.1.4-ubuntu24.04u3_amd64.deb
 
+Package: moby-compose
+Version: 5.7.1-ubuntu24.04u3
+Architecture: amd64
+Section: -
+Installed-Size: 31048
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: A Docker CLI plugin which allows you to run Docker Compose applications from the Docker CLI
+Homepage: https://github.com/docker/compose
+Conflicts: docker-ce, docker-compose-plugin, docker-ee
+Depends: libc6 (>= 2.34)
+Recommends: moby-cli
+SHA256: 873e4ce99b1896e1fc861296a0020949e55433072f8764bedb3e0824cc3afb20
+Size: 9112290
+Filename: pool/main/m/moby-compose/moby-compose_5.7.1-ubuntu24.04u3_amd64.deb
+
 Package: kubectl-gadget
 Version: 0.51.0-ubuntu24.04u6
 Architecture: amd64
@@ -81541,6 +82002,20 @@ Depends: libc6 (>= 2.38), libssl3
 SHA256: af2ff13ac4f937ae7625014a3d3cf9fd5fbb4e155ce7701d3a08f3a3a292d409
 Size: 21444658
 Filename: pool/main/k/kubectl-gadget/kubectl-gadget_0.48.1-ubuntu24.04u25_amd64.deb
+
+Package: kubelet
+Version: 1.38.0-ubuntu24.04u2
+Architecture: amd64
+Section: -
+Installed-Size: 57429
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Node agent for Kubernetes clusters
+Homepage: https://github.com/kubernetes/kubernetes
+Conflicts: kubernetes
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 02dea68ecd2f3bee5f539d91b3d77cfc15aaf9c0beaa54e874d4ba3e6dc2e151
+Size: 14366672
+Filename: pool/main/k/kubelet/kubelet_1.38.0-ubuntu24.04u2_amd64.deb
 
 Package: azure-acr-credential-provider
 Version: 1.33.14-ubuntu24.04u7
@@ -84006,6 +84481,21 @@ SHA256: c17d39b3392a6221054d50a9ead8c0098b590aec772a23276ec72b47d83afed4
 Size: 2757024
 Filename: pool/main/m/moby-runc/moby-runc_1.5.2-ubuntu24.04u8_amd64.deb
 
+Package: moby-buildx
+Version: 0.37.2-ubuntu24.04u5
+Architecture: amd64
+Section: -
+Installed-Size: 64911
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Buildx is a Docker CLI plugin for extended build capabilities with BuildKit.
+Homepage: https://github.com/docker/buildx
+Conflicts: docker-buildx-plugin, docker-ce, docker-ee
+Depends: libc6 (>= 2.34), libssl3
+Recommends: moby-cli
+SHA256: c8c49c9434bd19c22c19b23941e14bc0302e82745343c9bf52d67eda111a50d4
+Size: 18249348
+Filename: pool/main/m/moby-buildx/moby-buildx_0.37.2-ubuntu24.04u5_amd64.deb
+
 Package: moby-compose
 Version: 5.7.2-ubuntu24.04u1
 Architecture: amd64
@@ -85584,6 +86074,21 @@ Replaces: kubernetes-kubeadm (<< 1.34.7)
 SHA256: f6fa0de3df2cec8ed5cf7101feeeb69cc3361278f7a45f61ff1e74dbdea4aedb
 Size: 20246874
 Filename: pool/main/k/kubeadm/kubeadm_1.34.7-ubuntu24.04u1_amd64.deb
+
+Package: moby-buildx
+Version: 0.37.0-ubuntu24.04u5
+Architecture: amd64
+Section: -
+Installed-Size: 64903
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Buildx is a Docker CLI plugin for extended build capabilities with BuildKit.
+Homepage: https://github.com/docker/buildx
+Conflicts: docker-buildx-plugin, docker-ce, docker-ee
+Depends: libc6 (>= 2.34), libssl3
+Recommends: moby-cli
+SHA256: 9ffd384e5a1437d0587c81f2b96d225cc865250a38ddb7c5d9bce06684bdcacf
+Size: 18249394
+Filename: pool/main/m/moby-buildx/moby-buildx_0.37.0-ubuntu24.04u5_amd64.deb
 
 Package: kubectl
 Version: 1.34.0-ubuntu24.04u5
@@ -88876,6 +89381,19 @@ SHA256: 3bdb15ae2f79f5a522c8d810801c2a1385f36b0328633e70982023c2fe33ab91
 Size: 14981764
 Filename: pool/main/k/kubelet/kubelet_1.36.1-ubuntu24.04u103_amd64.deb
 
+Package: aks-flex-node
+Version: 0.3.0-ubuntu24.04u6
+Architecture: amd64
+Section: -
+Installed-Size: 57976
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: AKS Flex Node agent for customer-managed Linux hosts.
+Homepage: https://github.com/Azure/aksflexnode
+Depends: libc6 (>= 2.2.5)
+SHA256: 87c0e1dbc426c3cd48d6d0eb4224fbd8a873293fa017a8e33db860eb51dcf869
+Size: 12764100
+Filename: pool/main/a/aks-flex-node/aks-flex-node_0.3.0-ubuntu24.04u6_amd64.deb
+
 Package: kubelet
 Version: 1.32.5-ubuntu24.04u1
 Architecture: amd64
@@ -89072,6 +89590,21 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: 75ec2ff97021bd693389cb18f3cca83e656efc84552ce64e4643b5b24c31f050
 Size: 35820084
 Filename: pool/main/k/kubectl/kubectl_1.34.9-ubuntu24.04u102_amd64.deb
+
+Package: msft-golang
+Version: 1.26.12-ubuntu24.04u1
+Architecture: amd64
+Section: -
+Installed-Size: 259452
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: The Microsoft build of the Go toolset
+Homepage: https://github.com/microsoft/go
+Conflicts: golang
+Recommends: g++, gcc, libc6-dev, pkg-config
+Provides: golang (= 1.26.12)
+SHA256: ad1a758474995ca890f255e974a156a829a9ae03944e5ce2bbf114bf5af19298
+Size: 60366006
+Filename: pool/main/m/msft-golang/msft-golang_1.26.12-ubuntu24.04u1_amd64.deb
 
 Package: kubectl
 Version: 1.33.5-ubuntu24.04u4
@@ -96557,6 +97090,20 @@ SHA256: 97824ea8048ba7cab2ca4a129f6c6d8e740f1389192de0f717a330ab94fbae87
 Size: 17762314
 Filename: pool/main/k/kubelet/kubelet_1.33.12-ubuntu24.04u1_amd64.deb
 
+Package: kubelet
+Version: 1.38.0-ubuntu24.04u1
+Architecture: amd64
+Section: -
+Installed-Size: 57429
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Node agent for Kubernetes clusters
+Homepage: https://github.com/kubernetes/kubernetes
+Conflicts: kubernetes
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 806f3ecfc8c576bc6c161a54aa0152499b9b1021844bdf71b07d0dafa79cad2c
+Size: 14366648
+Filename: pool/main/k/kubelet/kubelet_1.38.0-ubuntu24.04u1_amd64.deb
+
 Package: kubeadm
 Version: 1.36.1-ubuntu24.04u1
 Architecture: amd64
@@ -100063,6 +100610,21 @@ SHA256: 1585a25463596816451b9be74892db14f5f0232ab58979efb8a0b55489c8de50
 Size: 35782762
 Filename: pool/main/k/kubectl/kubectl_1.34.11-ubuntu24.04u103_amd64.deb
 
+Package: kubeadm
+Version: 1.35.12-ubuntu24.04u5
+Architecture: amd64
+Section: -
+Installed-Size: 95722
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Command-line utility for administering a Kubernetes cluster
+Homepage: https://github.com/kubernetes/kubernetes
+Depends: libc6 (>= 2.34), libssl3
+Provides: kubernetes-kubeadm (= 1.35.12)
+Replaces: kubernetes-kubeadm (<< 1.35.12)
+SHA256: 4ecceaf1ea169201555c822d60ed98a238e7315cda9158d8b439332b2cc52678
+Size: 20209846
+Filename: pool/main/k/kubeadm/kubeadm_1.35.12-ubuntu24.04u5_amd64.deb
+
 Package: kubelet
 Version: 1.36.2-ubuntu24.04u18
 Architecture: amd64
@@ -102408,6 +102970,19 @@ SHA256: ff156ece1e37a49d6da8d639a76c5604fe696ace63f6a57935b29912579d713c
 Size: 20018612
 Filename: pool/main/k/kubeadm/kubeadm_1.35.0-ubuntu24.04u103_amd64.deb
 
+Package: azurelustre-csi
+Version: 0.7.0-ubuntu24.04u11
+Architecture: amd64
+Section: -
+Installed-Size: 70813
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: This driver allows Kubernetes to access Azure Lustre file system.
+Homepage: https://github.com/kubernetes-sigs/azurelustre-csi-driver
+Depends: libc6 (>= 2.34), ca-certificates, curl, gpg, iproute2, kmod, libatomic1, libssl3, symcrypt, symcrypt-openssl
+SHA256: 3f9592c2be0ff7077dad919d0f124b1d55b63d72602f85fdea923b3134abb6e3
+Size: 14109338
+Filename: pool/main/a/azurelustre-csi/azurelustre-csi_0.7.0-ubuntu24.04u11_amd64.deb
+
 Package: azure-acr-credential-provider
 Version: 1.34.20-ubuntu24.04u1
 Architecture: amd64
@@ -102659,6 +103234,21 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: 937a47c25b0cb176fc16996780daff58b900ed9aca1541c4c214f0dbf162a66c
 Size: 6731638
 Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.36.0-ubuntu24.04u1_amd64.deb
+
+Package: moby-buildx
+Version: 0.39.0-ubuntu24.04u3
+Architecture: amd64
+Section: -
+Installed-Size: 67955
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Buildx is a Docker CLI plugin for extended build capabilities with BuildKit.
+Homepage: https://github.com/docker/buildx
+Conflicts: docker-buildx-plugin, docker-ce, docker-ee
+Depends: libc6 (>= 2.34), libssl3
+Recommends: moby-cli
+SHA256: 9db1fad0f2a946249f97994844a1c4410a54dc08ba8c05d08248f6844d63b526
+Size: 18954744
+Filename: pool/main/m/moby-buildx/moby-buildx_0.39.0-ubuntu24.04u3_amd64.deb
 
 Package: kubeadm
 Version: 1.34.10-ubuntu24.04u13
@@ -106724,6 +107314,20 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: 48cfa0ef97e305c98c9fceaed796e4bf5c3b57e8f9714e1e627b02318d95eb8b
 Size: 35179082
 Filename: pool/main/k/kubectl/kubectl_1.36.5-ubuntu24.04u102_amd64.deb
+
+Package: kubectl
+Version: 1.33.100-ubuntu24.04u9
+Architecture: amd64
+Section: -
+Installed-Size: 182877
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Command-line utility for interacting with a Kubernetes cluster
+Homepage: https://github.com/aks-lts/kubernetes
+Conflicts: kubernetes, kubernetes-client
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 0054b94654c3034930f22b04f32b89aa68250c5d64583ea9bd725756510ddd8a
+Size: 35673182
+Filename: pool/main/k/kubectl/kubectl_1.33.100-ubuntu24.04u9_amd64.deb
 
 Package: azure-acr-credential-provider
 Version: 1.35.5-ubuntu24.04u2
@@ -117256,6 +117860,19 @@ SHA256: 49e301ca5af1ad4971552a5dfb879d854d1e0f35eb12a42f2b05135d06b573c7
 Size: 14721188
 Filename: pool/main/k/kubelet/kubelet_1.35.8-ubuntu24.04u103_amd64.deb
 
+Package: kubens
+Version: 0.11.0-ubuntu24.04u38
+Architecture: amd64
+Section: -
+Installed-Size: 35838
+Maintainer: Azure Container Upstream
+Description: Faster way to switch between namespaces in kubectl
+Homepage: https://github.com/ahmetb/kubectx
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 17597d083578a079455ee2e63e59dfcc27aabc44e2166dae1d3f0d34ddc6fea1
+Size: 8305748
+Filename: pool/main/k/kubens/kubens_0.11.0-ubuntu24.04u38_amd64.deb
+
 Package: kubectl
 Version: 1.32.100-ubuntu24.04u9
 Architecture: amd64
@@ -121879,6 +122496,36 @@ SHA256: f1f6e83494ce02a380b0104b3942f29937bfcd7dc3f9efd83a96f8422d7199e9
 Size: 438646302
 Filename: pool/main/a/azure-functions-core-tools-4/azure-functions-core-tools-4_4.14.0-1_amd64.deb
 
+Package: kubelet
+Version: 1.33.100-ubuntu24.04u9
+Architecture: amd64
+Section: -
+Installed-Size: 100052
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Node agent for Kubernetes clusters
+Homepage: https://github.com/aks-lts/kubernetes
+Conflicts: kubernetes
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 8168179a2eeb8087ed5522279ddc79f4b1e1f9bfd72294da0d6455e03589e56a
+Size: 18204974
+Filename: pool/main/k/kubelet/kubelet_1.33.100-ubuntu24.04u9_amd64.deb
+
+Package: azcopy
+Version: 10.34.4
+Architecture: amd64
+Section: default
+Priority: optional
+Installed-Size: 74198
+Maintainer: Azcopy v-Team <azcopyvteam@microsoft.com>
+Description: A command-line utility that is used to copy data to and from containers and file shares in Azure Storage accounts
+Homepage: https://github.com/Azure/azure-storage-azcopy
+Conflicts: azcopy-fips
+Vendor: none
+License: unknown
+SHA256: f2eed9f5eda2699f07a3d7c07d0c7421de4d2bfedb055c61209d7820008d4e77
+Size: 31828824
+Filename: pool/main/a/azcopy/azcopy_10.34.4_amd64.deb
+
 Package: dra-driver-nvidia-gpu
 Version: 0.5.1-ubuntu24.04u12
 Architecture: amd64
@@ -124561,6 +125208,20 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: 5d127975bf7efb3b04105c39c4cccfde18277f0f03213909fe689dcd23260a6a
 Size: 21426652
 Filename: pool/main/k/kubectl-gadget/kubectl-gadget_0.56.2-ubuntu24.04u11_amd64.deb
+
+Package: kubectl
+Version: 1.38.0-ubuntu24.04u2
+Architecture: amd64
+Section: -
+Installed-Size: 122996
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Command-line utility for interacting with a Kubernetes cluster
+Homepage: https://github.com/kubernetes/kubernetes
+Conflicts: kubernetes, kubernetes-client
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 0de0be6f4c5aa356788750ff229630840c527cde3451f12015d6dd998d48a82c
+Size: 25129708
+Filename: pool/main/k/kubectl/kubectl_1.38.0-ubuntu24.04u2_amd64.deb
 
 Package: kubectl-gadget
 Version: 0.53.2-ubuntu24.04u7
@@ -127769,6 +128430,21 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: 8d06d977aeaa866379d53075b3c105d423c6ada9598b382f814aecf659fc9776
 Size: 21240702
 Filename: pool/main/k/kubectl-gadget/kubectl-gadget_0.53.2-ubuntu24.04u18_amd64.deb
+
+Package: kubeadm
+Version: 1.37.4-ubuntu24.04u5
+Architecture: amd64
+Section: -
+Installed-Size: 98252
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Command-line utility for administering a Kubernetes cluster
+Homepage: https://github.com/kubernetes/kubernetes
+Depends: libc6 (>= 2.34), libssl3
+Provides: kubernetes-kubeadm (= 1.37.4)
+Replaces: kubernetes-kubeadm (<< 1.37.4)
+SHA256: 39609745d554b506a99d19dc24aee7aa4ed870dad244deb2a6815d6529d15c78
+Size: 20344564
+Filename: pool/main/k/kubeadm/kubeadm_1.37.4-ubuntu24.04u5_amd64.deb
 
 Package: msopenjdk-21
 Version: 21.0.5-1
@@ -131716,6 +132392,21 @@ SHA256: d13fb9ff63a7367b880617bae4ba5e762a0a80579e4fffadb16c113cd97a480d
 Size: 36319766
 Filename: pool/main/k/kubectl/kubectl_1.37.2-ubuntu24.04u16_amd64.deb
 
+Package: kubeadm
+Version: 1.38.0-ubuntu24.04u1
+Architecture: amd64
+Section: -
+Installed-Size: 58768
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Command-line utility for administering a Kubernetes cluster
+Homepage: https://github.com/kubernetes/kubernetes
+Depends: libc6 (>= 2.34), libssl3
+Provides: kubernetes-kubeadm (= 1.38.0)
+Replaces: kubernetes-kubeadm (<< 1.38.0)
+SHA256: d79adcd39a0e9c60f128a4448e35f298315612618dde70f566d8850964fc3e54
+Size: 12474928
+Filename: pool/main/k/kubeadm/kubeadm_1.38.0-ubuntu24.04u1_amd64.deb
+
 Package: sysmonforlinux
 Version: 1.3.7
 Architecture: amd64
@@ -135653,6 +136344,20 @@ Size: 35350776
 Filename: pool/main/k/kubectl/kubectl_1.33.2-ubuntu24.04u9_amd64.deb
 
 Package: kubelet
+Version: 1.36.8-ubuntu24.04u5
+Architecture: amd64
+Section: -
+Installed-Size: 60074
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Node agent for Kubernetes clusters
+Homepage: https://github.com/kubernetes/kubernetes
+Conflicts: kubernetes
+Depends: libc6 (>= 2.34), libssl3
+SHA256: bf6bba6cf60786caae5ca013f3af918615ca22a31334919a25b06dd29bf6f9b4
+Size: 14992120
+Filename: pool/main/k/kubelet/kubelet_1.36.8-ubuntu24.04u5_amd64.deb
+
+Package: kubelet
 Version: 1.35.8-ubuntu24.04u11
 Architecture: amd64
 Section: -
@@ -139242,6 +139947,19 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: 78cb58a367edbbcb804ad4ebb7335b956d691bfbfe0987b27387993e7d325d87
 Size: 14679990
 Filename: pool/main/k/kubelet/kubelet_1.35.9-ubuntu24.04u4_amd64.deb
+
+Package: azurelustre-csi
+Version: 0.6.0-ubuntu24.04u17
+Architecture: amd64
+Section: -
+Installed-Size: 67277
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: This driver allows Kubernetes to access Azure Lustre file system.
+Homepage: https://github.com/kubernetes-sigs/azurelustre-csi-driver
+Depends: libc6 (>= 2.34), ca-certificates, curl, gpg, iproute2, kmod, libssl3
+SHA256: 04bdae7a917f67a1750c7771cf87921b4fbb16f70199fa042c676f186aebdaec
+Size: 13547766
+Filename: pool/main/a/azurelustre-csi/azurelustre-csi_0.6.0-ubuntu24.04u17_amd64.deb
 
 Package: kubelet
 Version: 1.28.101-ubuntu24.04u3
@@ -145036,6 +145754,19 @@ SHA256: abd7b2f3ea032086c6303e8d6aa2724ed1101e0a426224684b99a0bd405fc4b1
 Size: 2684542
 Filename: pool/main/p/procmon/procmon_2.2.0_amd64.deb
 
+Package: aks-flex-node
+Version: 0.4.0-ubuntu24.04u1
+Architecture: amd64
+Section: -
+Installed-Size: 59229
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: AKS Flex Node agent for customer-managed Linux hosts.
+Homepage: https://github.com/Azure/aksflexnode
+Depends: libc6 (>= 2.2.5)
+SHA256: 98ca8f4c656b5e71b91bd95533decca0a89f289a8617248520796f17eeade2ab
+Size: 13376730
+Filename: pool/main/a/aks-flex-node/aks-flex-node_0.4.0-ubuntu24.04u1_amd64.deb
+
 Package: kubectl-gadget
 Version: 0.54.1-ubuntu24.04u9
 Architecture: amd64
@@ -146529,6 +147260,20 @@ Replaces: kubernetes-kubeadm (<< 1.29.100)
 SHA256: f33ba96a81c0b7307f86aa81655cb9362d4e1af0c18080935ba1c720889e7897
 Size: 16661510
 Filename: pool/main/k/kubeadm/kubeadm_1.29.100-ubuntu24.04u24_amd64.deb
+
+Package: kubelet
+Version: 1.37.4-ubuntu24.04u5
+Architecture: amd64
+Section: -
+Installed-Size: 60833
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Node agent for Kubernetes clusters
+Homepage: https://github.com/kubernetes/kubernetes
+Conflicts: kubernetes
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 29cf5767fe0747cf5fdcfea9045e67f066cf3880ab784abcf4a865f3adfdae93
+Size: 14968144
+Filename: pool/main/k/kubelet/kubelet_1.37.4-ubuntu24.04u5_amd64.deb
 
 Package: kubelet
 Version: 1.34.6-ubuntu24.04u42

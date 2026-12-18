@@ -1131,6 +1131,22 @@ SHA256: 23bc865a53e4b3dd76acc6931275d6b58d82333788ba680d9bb01d11720fff25
 Size: 14092670
 Filename: pool/main/k/kubeadm/kubeadm-dbgsym_1.35.10-debian12u10_amd64.deb
 
+Package: moby-buildx-dbgsym
+Source: moby-buildx
+Version: 0.38.1-debian12u4
+Architecture: amd64
+Section: debug
+Priority: optional
+Installed-Size: 26543
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: debug symbols for moby-buildx
+Depends: moby-buildx (= 0.38.1-debian12u4)
+Build-Ids: 617106a2044d1359d149a0c28ab95a4001fe4f29
+Auto-Built-Package: debug-symbols
+SHA256: 283fbe0b5c91a8aa1413bd25a8b47eb2bd83b97f6305d64acd16a447f8c8bd16
+Size: 20848502
+Filename: pool/main/m/moby-buildx/moby-buildx-dbgsym_0.38.1-debian12u4_amd64.deb
+
 Package: moby-containerd
 Version: 2.0.14-debian12u1
 Architecture: amd64
@@ -4787,6 +4803,21 @@ SHA256: 0415789bb8fdefe12fe5eb7890763e41815665dcffb10d6fee888acb2ac8c4f5
 Size: 18139210
 Filename: pool/main/k/kubeadm/kubeadm_1.36.6-debian12u1_amd64.deb
 
+Package: msft-golang
+Version: 1.26.12-debian12u1
+Architecture: amd64
+Section: -
+Installed-Size: 259452
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: The Microsoft build of the Go toolset
+Homepage: https://github.com/microsoft/go
+Conflicts: golang
+Recommends: g++, gcc, libc6-dev, pkg-config
+Provides: golang (= 1.26.12)
+SHA256: a5aba0b71efe0ad65c5b64a82d1393fd58e5d8a76db337c30d4b22ce11be5241
+Size: 57055022
+Filename: pool/main/m/msft-golang/msft-golang_1.26.12-debian12u1_amd64.deb
+
 Package: kubectl
 Version: 1.37.1-debian12u15
 Architecture: amd64
@@ -7115,6 +7146,21 @@ Auto-Built-Package: debug-symbols
 SHA256: 6d373d9e7a15511d80956f8fb10ae58bc95af5121a1aff15d8a0cc357adb1816
 Size: 3030006
 Filename: pool/main/m/moby-runc/moby-runc-dbgsym_1.5.1-debian12u33_amd64.deb
+
+Package: moby-buildx
+Version: 0.37.0-debian12u5
+Architecture: amd64
+Section: -
+Installed-Size: 64903
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Buildx is a Docker CLI plugin for extended build capabilities with BuildKit.
+Homepage: https://github.com/docker/buildx
+Conflicts: docker-buildx-plugin, docker-ce, docker-ee
+Depends: libc6 (>= 2.34), libssl3
+Recommends: moby-cli
+SHA256: 9080bf3957939dd8e8529e89255d998abf63766c8d2fb0145726be33804bc0af
+Size: 16872050
+Filename: pool/main/m/moby-buildx/moby-buildx_0.37.0-debian12u5_amd64.deb
 
 Package: kubeadm
 Version: 1.36.3-debian12u19
@@ -10746,6 +10792,21 @@ SHA256: f2d39acb8fce3835a375dc1da3a07abd315b25ba9e2ffc00c7d3d8bdffda6798
 Size: 13371022
 Filename: pool/main/k/kubelet/kubelet_1.35.8-debian12u8_amd64.deb
 
+Package: kubeadm
+Version: 1.35.12-debian12u5
+Architecture: amd64
+Section: -
+Installed-Size: 95722
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Command-line utility for administering a Kubernetes cluster
+Homepage: https://github.com/kubernetes/kubernetes
+Depends: libc6 (>= 2.34), libssl3
+Provides: kubernetes-kubeadm (= 1.35.12)
+Replaces: kubernetes-kubeadm (<< 1.35.12)
+SHA256: 101c602393a730969d74a63bc43caf72650248310d0c22539d0028dd23b1042b
+Size: 18294694
+Filename: pool/main/k/kubeadm/kubeadm_1.35.12-debian12u5_amd64.deb
+
 Package: msopenjdk-11
 Version: 11.0.33.1-2
 Architecture: amd64
@@ -12038,6 +12099,20 @@ Auto-Built-Package: debug-symbols
 SHA256: 3edd5af83356eca44f7ec0e2ffa4fab7c3b28d77710f0b5118efbb1bd3902317
 Size: 14297274
 Filename: pool/main/k/kubeadm/kubeadm-dbgsym_1.34.12-debian12u1_amd64.deb
+
+Package: kubectl
+Version: 1.34.3-debian12u103
+Architecture: amd64
+Section: -
+Installed-Size: 155617
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Command-line utility for interacting with a Kubernetes cluster
+Homepage: https://github.com/kubernetes/kubernetes
+Conflicts: kubernetes, kubernetes-client
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 3759450afd48ba78ea166974cb1817ae667bf9611ffe908a59fa0e0c9b42c425
+Size: 32504554
+Filename: pool/main/k/kubectl/kubectl_1.34.3-debian12u103_amd64.deb
 
 Package: kubeadm
 Version: 1.35.9-debian12u20
@@ -18421,6 +18496,22 @@ SHA256: 04184477c58179a94aca88c6258063e42fcf5d89545931184f47acf87c34c549
 Size: 18542702
 Filename: pool/main/k/kubernetes-cri-tools/kubernetes-cri-tools-dbgsym_1.34.0-debian12u18_amd64.deb
 
+Package: moby-buildx-dbgsym
+Source: moby-buildx
+Version: 0.37.0-debian12u5
+Architecture: amd64
+Section: debug
+Priority: optional
+Installed-Size: 25686
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: debug symbols for moby-buildx
+Depends: moby-buildx (= 0.37.0-debian12u5)
+Build-Ids: 619b1ece6868465a4d0585f4e4f53eb1812f9f94
+Auto-Built-Package: debug-symbols
+SHA256: 19c697dc13579bf632c460e6d81dd7f44c57c316c6cad851bb8386cd6f4f21b2
+Size: 20180050
+Filename: pool/main/m/moby-buildx/moby-buildx-dbgsym_0.37.0-debian12u5_amd64.deb
+
 Package: containernetworking-plugins
 Version: 1.9.1-debian12u77
 Architecture: amd64
@@ -20224,6 +20315,21 @@ SHA256: 902151277c91e998a5e93bb609997e6eddecb428472d25712bbdf197c0f5a116
 Size: 3553602
 Filename: pool/main/m/moby-runc/moby-runc-dbgsym_1.2.8-debian12u34_amd64.deb
 
+Package: moby-buildx
+Version: 0.38.0-debian12u5
+Architecture: amd64
+Section: -
+Installed-Size: 67273
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Buildx is a Docker CLI plugin for extended build capabilities with BuildKit.
+Homepage: https://github.com/docker/buildx
+Conflicts: docker-buildx-plugin, docker-ce, docker-ee
+Depends: libc6 (>= 2.34), libssl3
+Recommends: moby-cli
+SHA256: 18592b3a7c14a0c3d4de4d2143e91315fd4c02baec2f38a138f83d413fff63b5
+Size: 17327638
+Filename: pool/main/m/moby-buildx/moby-buildx_0.38.0-debian12u5_amd64.deb
+
 Package: msft-golang
 Version: 1.25.12-debian12u2
 Architecture: amd64
@@ -20270,6 +20376,22 @@ Auto-Built-Package: debug-symbols
 SHA256: 474c4b10fc3098fbba27e59cc261d66e9885983ed15a21101c2458c8ef59628d
 Size: 10056802
 Filename: pool/main/m/moby-cli/moby-cli-dbgsym_29.4.3-debian12u5_amd64.deb
+
+Package: moby-compose-dbgsym
+Source: moby-compose
+Version: 5.8.1-debian12u2
+Architecture: amd64
+Section: debug
+Priority: optional
+Installed-Size: 3463
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: debug symbols for moby-compose
+Depends: moby-compose (= 5.8.1-debian12u2)
+Build-Ids: bb9f613a4d153325a0d0aa15c5ca156164a2a3c8
+Auto-Built-Package: debug-symbols
+SHA256: b61db15be5fcdff8cc99a07da68f7b77778532e7c1d5d62f13e63b175153b3d5
+Size: 398934
+Filename: pool/main/m/moby-compose/moby-compose-dbgsym_5.8.1-debian12u2_amd64.deb
 
 Package: kubelet
 Version: 1.36.4-debian12u102
@@ -23112,6 +23234,22 @@ SHA256: 5bcb79c673e67a0f991eadc29dfe969aaa845609226d756516ab12575805d24b
 Size: 23144414
 Filename: pool/main/d/dotnet-runtime-8.0/dotnet-runtime-8.0_8.0.0-1_amd64.deb
 
+Package: moby-compose-dbgsym
+Source: moby-compose
+Version: 5.7.0-debian12u3
+Architecture: amd64
+Section: debug
+Priority: optional
+Installed-Size: 3544
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: debug symbols for moby-compose
+Depends: moby-compose (= 5.7.0-debian12u3)
+Build-Ids: 56603103c714361b7f98aa66fddd8596fa194820
+Auto-Built-Package: debug-symbols
+SHA256: 5a181cab76d30b0659466ecfc2071355a277ec21df5cf57a6bdaf1a0bc75a545
+Size: 398474
+Filename: pool/main/m/moby-compose/moby-compose-dbgsym_5.7.0-debian12u3_amd64.deb
+
 Package: moby-cli
 Version: 29.9.3-debian12u2
 Architecture: amd64
@@ -24548,6 +24686,21 @@ SHA256: 3aff86b4cee2bb6e5b6413cc195d7127d3a1dfa664012a002e379a96509f2d61
 Size: 13582698
 Filename: pool/main/k/kubelet/kubelet_1.34.12-debian12u26_amd64.deb
 
+Package: moby-compose
+Version: 5.8.0-debian12u2
+Architecture: amd64
+Section: -
+Installed-Size: 31459
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: A Docker CLI plugin which allows you to run Docker Compose applications from the Docker CLI
+Homepage: https://github.com/docker/compose
+Conflicts: docker-ce, docker-compose-plugin, docker-ee
+Depends: libc6 (>= 2.34)
+Recommends: moby-cli
+SHA256: 0339d8aa68ee00c7424bc6d047c691229041c7ca99b0790046648dae617a7145
+Size: 8446958
+Filename: pool/main/m/moby-compose/moby-compose_5.8.0-debian12u2_amd64.deb
+
 Package: kubeadm
 Version: 1.34.9-debian12u23
 Architecture: amd64
@@ -25966,6 +26119,22 @@ Auto-Built-Package: debug-symbols
 SHA256: d33c92f6db86650b0f1984ed406db6483c474b2e0d50f52c80ac10ee13273878
 Size: 3029966
 Filename: pool/main/m/moby-runc/moby-runc-dbgsym_1.5.0-debian12u26_amd64.deb
+
+Package: moby-compose-dbgsym
+Source: moby-compose
+Version: 5.7.2-debian12u2
+Architecture: amd64
+Section: debug
+Priority: optional
+Installed-Size: 3574
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: debug symbols for moby-compose
+Depends: moby-compose (= 5.7.2-debian12u2)
+Build-Ids: 3067a9466f29116ad08688869458df683d557d36
+Auto-Built-Package: debug-symbols
+SHA256: 7e6348db7e88adbe30f0db6d9d8ce10c3ecaed3a022f1171021ea13391e6677c
+Size: 401602
+Filename: pool/main/m/moby-compose/moby-compose-dbgsym_5.7.2-debian12u2_amd64.deb
 
 Package: sysinternalsebpf
 Version: 1.6.0
@@ -30007,6 +30176,20 @@ SHA256: b83f3063f923bed7969c1769b6ec7e331662dffdb8176556dd9175bac7181dd3
 Size: 86936770
 Filename: pool/main/d/dotnet-sdk-6.0/dotnet-sdk-6.0_6.0.424-1_amd64.deb
 
+Package: kubectl
+Version: 1.38.0-debian12u1
+Architecture: amd64
+Section: -
+Installed-Size: 122992
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Command-line utility for interacting with a Kubernetes cluster
+Homepage: https://github.com/kubernetes/kubernetes
+Conflicts: kubernetes, kubernetes-client
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 06399497b632ad9d0c9858ee0e26d002274bf2f6fb4752d31ee4cfd4648b6112
+Size: 22829634
+Filename: pool/main/k/kubectl/kubectl_1.38.0-debian12u1_amd64.deb
+
 Package: moby-buildx-dbgsym
 Source: moby-buildx
 Version: 0.38.2-debian12u1
@@ -31023,6 +31206,20 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: 0080e10851b1ba2b184987cfc4c9031df387d60b065c2d024b244553921f1482
 Size: 13609322
 Filename: pool/main/k/kubelet/kubelet_1.37.1-debian12u3_amd64.deb
+
+Package: kubelet
+Version: 1.38.0-debian12u2
+Architecture: amd64
+Section: -
+Installed-Size: 57429
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Node agent for Kubernetes clusters
+Homepage: https://github.com/kubernetes/kubernetes
+Conflicts: kubernetes
+Depends: libc6 (>= 2.34), libssl3
+SHA256: cf05648765d4bfafa8996eedd5bdfa3628f558f22ce29d1fd584c089f0bd4652
+Size: 13177250
+Filename: pool/main/k/kubelet/kubelet_1.38.0-debian12u2_amd64.deb
 
 Package: kubeadm-dbgsym
 Source: kubeadm
@@ -32988,6 +33185,22 @@ SHA256: c5a1ecb9ca831e7a58c5d94d166454ac073e90e3f1f6c12539d73509de1aada5
 Size: 13110374
 Filename: pool/main/k/kubelogin/kubelogin-dbgsym_0.2.10-debian12u20_amd64.deb
 
+Package: msft-golang-dbgsym
+Source: msft-golang
+Version: 1.27.5-debian12u1
+Architecture: amd64
+Section: debug
+Priority: optional
+Installed-Size: 9595
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: debug symbols for msft-golang
+Depends: msft-golang (= 1.27.5-debian12u1)
+Build-Ids: 21223285f5bad8f71732d558a44f487d4a20ddf4 297a86de6d10bce9ddb4567a5366911783b94304 7738f7cbb3b8e36cee830d9fd7177bdef8d56916 7f4687694f9200129be9cba156e411e151e60c21 9be5d554749997a2723ea4a57b6da0a76e6e7e37 9d3f60d0c89a3ba88830885856ff17384b27db26 a54e12fa79cb85918039ae8059372f269069989b c29024f130d05d8b00283128d9d29076f3076902 c6b9df0ccd36ad7b40982a265671d481681c2f17 d88f7e7a22a054c71804c36595eeed84e15172e3
+Auto-Built-Package: debug-symbols
+SHA256: e3ea6bd5179fee41698f78801850b9ec79580f42b501fb5debc6b9b441f93cf9
+Size: 826558
+Filename: pool/main/m/msft-golang/msft-golang-dbgsym_1.27.5-debian12u1_amd64.deb
+
 Package: moby-runc-dbgsym
 Source: moby-runc
 Version: 1.5.0-debian12u18
@@ -33614,6 +33827,21 @@ Auto-Built-Package: debug-symbols
 SHA256: 2f8e4f38958078674c096ad069e02b915a70ee56bbed47a0bf8e896a1abf96f1
 Size: 23774678
 Filename: pool/main/k/kubectl/kubectl-dbgsym_1.33.13-debian12u10_amd64.deb
+
+Package: kubeadm
+Version: 1.38.0-debian12u1
+Architecture: amd64
+Section: -
+Installed-Size: 58768
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Command-line utility for administering a Kubernetes cluster
+Homepage: https://github.com/kubernetes/kubernetes
+Depends: libc6 (>= 2.34), libssl3
+Provides: kubernetes-kubeadm (= 1.38.0)
+Replaces: kubernetes-kubeadm (<< 1.38.0)
+SHA256: 4cf207f4e2b17d66a7aea381d577b192f2bfee4c4fe6945d9d5c05821128f486
+Size: 11323522
+Filename: pool/main/k/kubeadm/kubeadm_1.38.0-debian12u1_amd64.deb
 
 Package: kubelet
 Version: 1.37.4-debian12u1
@@ -36037,6 +36265,21 @@ SHA256: 23ed468b74542a12394f30e2bdf1ea160367394b396ba09ef66b4987aa0ca381
 Size: 32397006
 Filename: pool/main/k/kubectl/kubectl_1.33.13-debian12u4_amd64.deb
 
+Package: kubeadm
+Version: 1.36.8-debian12u5
+Architecture: amd64
+Section: -
+Installed-Size: 96256
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Command-line utility for administering a Kubernetes cluster
+Homepage: https://github.com/kubernetes/kubernetes
+Depends: libc6 (>= 2.34), libssl3
+Provides: kubernetes-kubeadm (= 1.36.8)
+Replaces: kubernetes-kubeadm (<< 1.36.8)
+SHA256: a4fec873884d47554cbe2e5c3a120778733de07429e20c1683eaa7b6231336a9
+Size: 18327306
+Filename: pool/main/k/kubeadm/kubeadm_1.36.8-debian12u5_amd64.deb
+
 Package: moby-runc
 Version: 1.4.3-debian12u20
 Architecture: amd64
@@ -36219,6 +36462,20 @@ Auto-Built-Package: debug-symbols
 SHA256: bed79069b8f3f8a8f2ae5ac49b3e42a631bcdef880ef468e331d561a08ec6ad2
 Size: 3653922
 Filename: pool/main/m/moby-runc/moby-runc-dbgsym_1.3.6-debian12u14_amd64.deb
+
+Package: kubectl
+Version: 1.35.12-debian12u5
+Architecture: amd64
+Section: -
+Installed-Size: 150812
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Command-line utility for interacting with a Kubernetes cluster
+Homepage: https://github.com/kubernetes/kubernetes
+Conflicts: kubernetes, kubernetes-client
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 3ce00bfa73a9581efab058ad4a0c101c9acc6759fd3218aafadc0ca4d1abeaa1
+Size: 31589410
+Filename: pool/main/k/kubectl/kubectl_1.35.12-debian12u5_amd64.deb
 
 Package: kubelet
 Version: 1.35.9-debian12u14
@@ -38347,6 +38604,21 @@ Depends: dotnet-targeting-pack-10.0 (>= 10.0.0)
 SHA256: ac1dc587c5cf9d8c48deb2b82cc11eb80e4b604e5e12ced7a72dee878ec04d0e
 Size: 6914430
 Filename: pool/main/a/aspnetcore-targeting-pack-10.0/aspnetcore-targeting-pack-10.0_10.0.0_amd64.deb
+
+Package: moby-buildx
+Version: 0.39.0-debian12u3
+Architecture: amd64
+Section: -
+Installed-Size: 67955
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Buildx is a Docker CLI plugin for extended build capabilities with BuildKit.
+Homepage: https://github.com/docker/buildx
+Conflicts: docker-buildx-plugin, docker-ce, docker-ee
+Depends: libc6 (>= 2.34), libssl3
+Recommends: moby-cli
+SHA256: f6af6fb480ed0b7439e09b9880d479516f1fa1a0414d4d9d7b8d91e113566f1c
+Size: 17508662
+Filename: pool/main/m/moby-buildx/moby-buildx_0.39.0-debian12u3_amd64.deb
 
 Package: dotnet-runtime-deps-9.0
 Version: 9.0.13-1
@@ -43498,6 +43770,22 @@ SHA256: 8e0816c7a09e5a4d20f73e0020ec56d61ea1343bb7aaa15e74dec02a567cd2c4
 Size: 9490754
 Filename: pool/main/m/moby-cli/moby-cli-dbgsym_29.7.1-debian12u2_amd64.deb
 
+Package: msft-golang-dbgsym
+Source: msft-golang
+Version: 1.26.12-debian12u1
+Architecture: amd64
+Section: debug
+Priority: optional
+Installed-Size: 9400
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: debug symbols for msft-golang
+Depends: msft-golang (= 1.26.12-debian12u1)
+Build-Ids: 11f5b003fb87859c27ac5bfc578973dd0769c77e 1ee6ae049b5e634ca16cbff2692975a297040e19 2af5b2efb5a3c39e1d2dad284f67d6f1469055ba 36fbab071b13b3acb5c22710fd89c4ae782096d2 398cfb07e46cf41652aa9b8261afe9180de6415c 42b4c12eb2fb80761c8484184c0bf9e8965dd020 59751d5a69a706674cacccf7f4c486162dd000c3 98b9b6b5fcceede09eecbe02bf89babca209347c ca67505f65511ef41845f6a962d1b58fe5dd0a09 de62307ca742759998697eab0c62323e7261ba83
+Auto-Built-Package: debug-symbols
+SHA256: 658b95508f4a71e66df16537b016c2d26740b398ee8359ce2de6fb993a9215a4
+Size: 815558
+Filename: pool/main/m/msft-golang/msft-golang-dbgsym_1.26.12-debian12u1_amd64.deb
+
 Package: kubernetes-cri-tools-dbgsym
 Source: kubernetes-cri-tools
 Version: 1.34.0-debian12u16
@@ -44125,6 +44413,21 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: 96a8a3753ccba7588994db709bed4d223ef2fa74f485b62455049b0b65fb7f0d
 Size: 13661338
 Filename: pool/main/k/kubelet/kubelet_1.37.4-debian12u2_amd64.deb
+
+Package: moby-buildx
+Version: 0.38.2-debian12u3
+Architecture: amd64
+Section: -
+Installed-Size: 67273
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Buildx is a Docker CLI plugin for extended build capabilities with BuildKit.
+Homepage: https://github.com/docker/buildx
+Conflicts: docker-buildx-plugin, docker-ce, docker-ee
+Depends: libc6 (>= 2.34), libssl3
+Recommends: moby-cli
+SHA256: 7f3b7a175ad75d0b2acaa7aa426434a1e6afa9c0266d8015e6bdbc8814b2c3cb
+Size: 17323594
+Filename: pool/main/m/moby-buildx/moby-buildx_0.38.2-debian12u3_amd64.deb
 
 Package: moby-runc
 Version: 1.3.6-debian12u60
@@ -46477,6 +46780,21 @@ SHA256: 045b0e8b0fd14028e9f0e13ea44053aba963e1beb0d0eb28c781300c76236d59
 Size: 12131002
 Filename: pool/main/k/kubelogin/kubelogin_0.2.20-debian12u2_amd64.deb
 
+Package: moby-buildx
+Version: 0.38.1-debian12u4
+Architecture: amd64
+Section: -
+Installed-Size: 67273
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Buildx is a Docker CLI plugin for extended build capabilities with BuildKit.
+Homepage: https://github.com/docker/buildx
+Conflicts: docker-buildx-plugin, docker-ce, docker-ee
+Depends: libc6 (>= 2.34), libssl3
+Recommends: moby-cli
+SHA256: f4641f13d833ef857b3a7e03f74f139750dd4d50de843a5ae0df63b5f3b8df01
+Size: 17328902
+Filename: pool/main/m/moby-buildx/moby-buildx_0.38.1-debian12u4_amd64.deb
+
 Package: kubelogin
 Version: 0.2.13-debian12u17
 Architecture: amd64
@@ -46724,6 +47042,21 @@ Replaces: runc (<= 1.5.1), runc-io (<= 1.5.1)
 SHA256: 96c49627879d8bbb19ec788124764beb83a560fe130fc4f4b6f1c25a9a3c4155
 Size: 2659978
 Filename: pool/main/m/moby-runc/moby-runc_1.5.1-debian12u30_amd64.deb
+
+Package: moby-compose
+Version: 5.7.0-debian12u3
+Architecture: amd64
+Section: -
+Installed-Size: 30876
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: A Docker CLI plugin which allows you to run Docker Compose applications from the Docker CLI
+Homepage: https://github.com/docker/compose
+Conflicts: docker-ce, docker-compose-plugin, docker-ee
+Depends: libc6 (>= 2.34)
+Recommends: moby-cli
+SHA256: ee9493d12b0e9bc5043dfdbb10dd54e029b09bd6cad500eec66adc8304dc4397
+Size: 8302610
+Filename: pool/main/m/moby-compose/moby-compose_5.7.0-debian12u3_amd64.deb
 
 Package: dotnet-host
 Version: 8.0.8-1
@@ -48079,6 +48412,21 @@ Auto-Built-Package: debug-symbols
 SHA256: 2860ea9a82605901c0984bde76a7eb7a5d0054cea70f09e3c743eaa474dda1d4
 Size: 16693946
 Filename: pool/main/k/kubelet/kubelet-dbgsym_1.34.10-debian12u1_amd64.deb
+
+Package: containernetworking-plugins
+Version: 1.9.0-debian12u81
+Architecture: amd64
+Section: -
+Installed-Size: 81217
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: reference cni plugins (not azure but used by kubenet and containerd)
+Homepage: https://github.com/containernetworking/plugins
+Depends: libc6 (>= 2.34), libssl3
+Provides: cni-plugins (= 1.9.0)
+Replaces: cni-plugins (<< 1.9.0)
+SHA256: fa5249f643564a1062e97c3bfb1d711f5554fdf5afd952b5829c2b0814dace4c
+Size: 14142986
+Filename: pool/main/c/containernetworking-plugins/containernetworking-plugins_1.9.0-debian12u81_amd64.deb
 
 Package: dotnet-runtime-deps-8.0
 Version: 8.0.6-1
@@ -55175,6 +55523,22 @@ SHA256: 9051216a116474a5acfbe3703d13b78a1b5605d348366cfc6ff5142da260633c
 Size: 31958038
 Filename: pool/main/k/kubectl/kubectl_1.36.2-debian12u11_amd64.deb
 
+Package: moby-compose-dbgsym
+Source: moby-compose
+Version: 5.7.1-debian12u3
+Architecture: amd64
+Section: debug
+Priority: optional
+Installed-Size: 3558
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: debug symbols for moby-compose
+Depends: moby-compose (= 5.7.1-debian12u3)
+Build-Ids: 724b75feab3b947a0753d290578010a3a85ea0e9
+Auto-Built-Package: debug-symbols
+SHA256: 8a7e177d029d6d10f24463e9ad30cb92edad6c6c7f23f1af17036ead7bedc7bc
+Size: 401106
+Filename: pool/main/m/moby-compose/moby-compose-dbgsym_5.7.1-debian12u3_amd64.deb
+
 Package: kubeadm
 Version: 1.34.10-debian12u31
 Architecture: amd64
@@ -55462,6 +55826,22 @@ Recommends: moby-cli
 SHA256: 0ee7438317c3e662b5411601f60bd95971cab2ad018fad7313a9a711d5f4df15
 Size: 16639134
 Filename: pool/main/m/moby-buildx/moby-buildx_0.36.0-debian12u3_amd64.deb
+
+Package: moby-buildx-dbgsym
+Source: moby-buildx
+Version: 0.39.0-debian12u3
+Architecture: amd64
+Section: debug
+Priority: optional
+Installed-Size: 26906
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: debug symbols for moby-buildx
+Depends: moby-buildx (= 0.39.0-debian12u3)
+Build-Ids: 0060dfb5719054eb72b34195828c13b867bcedbd
+Auto-Built-Package: debug-symbols
+SHA256: c4b1d85ecae01f20c5484e8d99f4db7b932969bd56cc424bc88c0e5e3540497b
+Size: 21058930
+Filename: pool/main/m/moby-buildx/moby-buildx-dbgsym_0.39.0-debian12u3_amd64.deb
 
 Package: dotnet-targeting-pack-10.0
 Version: 10.0.16-1
@@ -56015,6 +56395,21 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: e6802a1d7654454ca76374dbb51d0c18a11e3b40dfb6e4b81b8552ba1d52ea84
 Size: 13337782
 Filename: pool/main/k/kubelet/kubelet_1.35.8-debian12u6_amd64.deb
+
+Package: moby-buildx
+Version: 0.37.1-debian12u5
+Architecture: amd64
+Section: -
+Installed-Size: 64899
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Buildx is a Docker CLI plugin for extended build capabilities with BuildKit.
+Homepage: https://github.com/docker/buildx
+Conflicts: docker-buildx-plugin, docker-ce, docker-ee
+Depends: libc6 (>= 2.34), libssl3
+Recommends: moby-cli
+SHA256: b7de7d7fa4ad7013bab70dbeb57287f143eef65fbd22dc984ec7763ad383b8d9
+Size: 16868974
+Filename: pool/main/m/moby-buildx/moby-buildx_0.37.1-debian12u5_amd64.deb
 
 Package: moby-compose-dbgsym
 Source: moby-compose
@@ -65752,6 +66147,20 @@ SHA256: e3e69173190ec73a8a32eac31cffcdb336a91925d2832e2e22de64e7909a3efa
 Size: 18542698
 Filename: pool/main/k/kubeadm/kubeadm_1.34.9-debian12u34_amd64.deb
 
+Package: kubelet
+Version: 1.36.8-debian12u5
+Architecture: amd64
+Section: -
+Installed-Size: 60070
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Node agent for Kubernetes clusters
+Homepage: https://github.com/kubernetes/kubernetes
+Conflicts: kubernetes
+Depends: libc6 (>= 2.34), libssl3
+SHA256: f41c398a9c3600dac9d3a58866a78e5f430731488e08d449e66af9033bba42d5
+Size: 13698634
+Filename: pool/main/k/kubelet/kubelet_1.36.8-debian12u5_amd64.deb
+
 Package: jaz
 Version: 1.0.2
 Architecture: amd64
@@ -65885,6 +66294,20 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: 2e0c40ba7efe2fc49261198a1fde19943b19aaa2b6f218b0565e13af6578b2d3
 Size: 13574574
 Filename: pool/main/k/kubelet/kubelet_1.34.10-debian12u31_amd64.deb
+
+Package: kubectl
+Version: 1.37.4-debian12u5
+Architecture: amd64
+Section: -
+Installed-Size: 159435
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Command-line utility for interacting with a Kubernetes cluster
+Homepage: https://github.com/kubernetes/kubernetes
+Conflicts: kubernetes, kubernetes-client
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 652eea686b58aacc9c160e143139475967bf13a7775db2ec4def9feb13e378c9
+Size: 32974650
+Filename: pool/main/k/kubectl/kubectl_1.37.4-debian12u5_amd64.deb
 
 Package: kubeadm-dbgsym
 Source: kubeadm
@@ -66560,6 +66983,22 @@ SHA256: 3b8466c09c48f1e6704a18b205a6899786cb3b273524ad8bf9b99ce3f424dfcd
 Size: 9374378
 Filename: pool/main/m/moby-cli/moby-cli-dbgsym_29.5.3-debian12u2_amd64.deb
 
+Package: moby-buildx-dbgsym
+Source: moby-buildx
+Version: 0.37.2-debian12u5
+Architecture: amd64
+Section: debug
+Priority: optional
+Installed-Size: 25688
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: debug symbols for moby-buildx
+Depends: moby-buildx (= 0.37.2-debian12u5)
+Build-Ids: ea973f692c03f94593ad83d0f93448a2839b868f
+Auto-Built-Package: debug-symbols
+SHA256: eeae0e3527bc1f8e9a8dc602e872f318c939107ffbeda2bdc6902dd53d64fa1d
+Size: 20180758
+Filename: pool/main/m/moby-buildx/moby-buildx-dbgsym_0.37.2-debian12u5_amd64.deb
+
 Package: dotnet-apphost-pack-6.0
 Version: 6.0.25-1
 Architecture: amd64
@@ -66734,6 +67173,21 @@ Replaces: runc (<= 1.4.2), runc-io (<= 1.4.2)
 SHA256: 18dc37d7fe3268399f8df3a6144f30306add3e7d7f0d6f668b0f43a5a1f591b5
 Size: 2961702
 Filename: pool/main/m/moby-runc/moby-runc_1.4.2-debian12u10_amd64.deb
+
+Package: moby-compose
+Version: 5.7.1-debian12u3
+Architecture: amd64
+Section: -
+Installed-Size: 31048
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: A Docker CLI plugin which allows you to run Docker Compose applications from the Docker CLI
+Homepage: https://github.com/docker/compose
+Conflicts: docker-ce, docker-compose-plugin, docker-ee
+Depends: libc6 (>= 2.34)
+Recommends: moby-cli
+SHA256: 7ccadbdab185fa8ca33d8db76b30b48339eb82f767d32f430bf72b89f9b6aa15
+Size: 8355234
+Filename: pool/main/m/moby-compose/moby-compose_5.7.1-debian12u3_amd64.deb
 
 Package: kubelogin-dbgsym
 Source: kubelogin
@@ -71837,6 +72291,21 @@ SHA256: a3cad5b91ebfad9311d3670003da3c15c96a7f09e634843080e660d7a158286b
 Size: 6701280
 Filename: pool/main/d/dotnet-targeting-pack-10.0/dotnet-targeting-pack-10.0_10.0.5_amd64.deb
 
+Package: moby-compose
+Version: 5.7.2-debian12u2
+Architecture: amd64
+Section: -
+Installed-Size: 31140
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: A Docker CLI plugin which allows you to run Docker Compose applications from the Docker CLI
+Homepage: https://github.com/docker/compose
+Conflicts: docker-ce, docker-compose-plugin, docker-ee
+Depends: libc6 (>= 2.34)
+Recommends: moby-cli
+SHA256: 7b88bd8637bbc78f4494e733e64d79e38a5f84f675c3caac3fa346b0b368738f
+Size: 8383642
+Filename: pool/main/m/moby-compose/moby-compose_5.7.2-debian12u2_amd64.deb
+
 Package: kubectl
 Version: 1.34.10-debian12u35
 Architecture: amd64
@@ -72842,6 +73311,22 @@ Replaces: cni-plugins (<< 1.9.1)
 SHA256: c0a5a180a11509c7231a07c17230db1ea6f07a0593334972fffb0ada50daf038
 Size: 11600758
 Filename: pool/main/c/containernetworking-plugins/containernetworking-plugins_1.9.1-debian12u58_amd64.deb
+
+Package: moby-buildx-dbgsym
+Source: moby-buildx
+Version: 0.38.2-debian12u3
+Architecture: amd64
+Section: debug
+Priority: optional
+Installed-Size: 26542
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: debug symbols for moby-buildx
+Depends: moby-buildx (= 0.38.2-debian12u3)
+Build-Ids: 967ab37fde9e93c02b6315354e18dc416bbccfed
+Auto-Built-Package: debug-symbols
+SHA256: db84dd93dd31aa598a371f2de028d74d8033ac8deb60033ea74619eb7d525687
+Size: 20848350
+Filename: pool/main/m/moby-buildx/moby-buildx-dbgsym_0.38.2-debian12u3_amd64.deb
 
 Package: moby-cli
 Version: 28.1.1-debian12u1
@@ -73984,6 +74469,22 @@ SHA256: 4f2865ca8692d6f0782831a9c0c6797746ed037f72cb9c920a6db620affea7d0
 Size: 13090538
 Filename: pool/main/k/kubelogin/kubelogin-dbgsym_0.2.20-debian12u7_amd64.deb
 
+Package: azcopy
+Version: 10.34.4
+Architecture: amd64
+Section: default
+Priority: optional
+Installed-Size: 74198
+Maintainer: Azcopy v-Team <azcopyvteam@microsoft.com>
+Description: A command-line utility that is used to copy data to and from containers and file shares in Azure Storage accounts
+Homepage: https://github.com/Azure/azure-storage-azcopy
+Conflicts: azcopy-fips
+Vendor: none
+License: unknown
+SHA256: f2eed9f5eda2699f07a3d7c07d0c7421de4d2bfedb055c61209d7820008d4e77
+Size: 31828824
+Filename: pool/main/a/azcopy/azcopy_10.34.4_amd64.deb
+
 Package: kubeadm
 Version: 1.34.9-debian12u26
 Architecture: amd64
@@ -74058,6 +74559,21 @@ Depends: dotnet-runtime-8.0 (>= 8.0.0)
 SHA256: c8e1ed5bf23e1e0856372287e2db84a2f8c28a63a2ad4381e2bef2ba4af40a6a
 Size: 7658466
 Filename: pool/main/a/aspnetcore-runtime-8.0/aspnetcore-runtime-8.0_8.0.0-1_amd64.deb
+
+Package: msft-golang
+Version: 1.27.5-debian12u1
+Architecture: amd64
+Section: -
+Installed-Size: 273174
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: The Microsoft build of the Go toolset
+Homepage: https://github.com/microsoft/go
+Conflicts: golang
+Recommends: g++, gcc, libc6-dev, pkg-config
+Provides: golang (= 1.27.5)
+SHA256: e476786f8e6dbe14361668326db835cb9fbce7611938b668b1fb78af5e694a88
+Size: 62780126
+Filename: pool/main/m/msft-golang/msft-golang_1.27.5-debian12u1_amd64.deb
 
 Package: moby-compose
 Version: 2.26.0-debian12u1
@@ -74967,6 +75483,20 @@ Auto-Built-Package: debug-symbols
 SHA256: 71e94006d610e724231814f13fa1068b58ca6bd4698700ec7a90a4c56b41529f
 Size: 24521354
 Filename: pool/main/k/kubectl/kubectl-dbgsym_1.37.1-debian12u1_amd64.deb
+
+Package: kubelet
+Version: 1.34.3-debian12u103
+Architecture: amd64
+Section: -
+Installed-Size: 83453
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Node agent for Kubernetes clusters
+Homepage: https://github.com/kubernetes/kubernetes
+Conflicts: kubernetes
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 210db78ce33a38cd4c362492caabb7819aaf0cac5c3e3b95c57c5f6f8fe85256
+Size: 16713942
+Filename: pool/main/k/kubelet/kubelet_1.34.3-debian12u103_amd64.deb
 
 Package: kubectl-dbgsym
 Source: kubectl
@@ -78583,6 +79113,21 @@ SHA256: 641c714f27ec18a01ba7187e7867b1dd9415dda6a52fcec9d5152f9ee015f9c2
 Size: 3384934
 Filename: pool/main/m/moby-runc/moby-runc-dbgsym_1.4.3-debian12u12_amd64.deb
 
+Package: moby-buildx
+Version: 0.37.2-debian12u5
+Architecture: amd64
+Section: -
+Installed-Size: 64903
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Buildx is a Docker CLI plugin for extended build capabilities with BuildKit.
+Homepage: https://github.com/docker/buildx
+Conflicts: docker-buildx-plugin, docker-ce, docker-ee
+Depends: libc6 (>= 2.34), libssl3
+Recommends: moby-cli
+SHA256: 5cf495061aee4a0ceb079fbd87ae6c385fc3960526c55636851118c1b1ba0588
+Size: 16871702
+Filename: pool/main/m/moby-buildx/moby-buildx_0.37.2-debian12u5_amd64.deb
+
 Package: kubeadm
 Version: 1.36.6-debian12u13
 Architecture: amd64
@@ -79469,6 +80014,22 @@ Auto-Built-Package: debug-symbols
 SHA256: 42b07161156d217fc9e14d9ce34d2975969d727081bf5069a41083655f23e78c
 Size: 3653418
 Filename: pool/main/m/moby-runc/moby-runc-dbgsym_1.3.5-debian12u5_amd64.deb
+
+Package: moby-buildx-dbgsym
+Source: moby-buildx
+Version: 0.37.1-debian12u5
+Architecture: amd64
+Section: debug
+Priority: optional
+Installed-Size: 25685
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: debug symbols for moby-buildx
+Depends: moby-buildx (= 0.37.1-debian12u5)
+Build-Ids: f051cf224990c9ef252d29a8d981ea67576ddb27
+Auto-Built-Package: debug-symbols
+SHA256: 37a7d60c806f2e6b96c0a0a8b5d6a40f76e8e46bb025be62c082fc80eb95a569
+Size: 20179682
+Filename: pool/main/m/moby-buildx/moby-buildx-dbgsym_0.37.1-debian12u5_amd64.deb
 
 Package: kubeadm-dbgsym
 Source: kubeadm
@@ -83740,6 +84301,20 @@ SHA256: c60bcc559e07e4a663f83887253b3f68956e8ea613cae746c17d2107b697f614
 Size: 9444738
 Filename: pool/main/m/moby-cli/moby-cli-dbgsym_29.6.2-debian12u3_amd64.deb
 
+Package: kubelet
+Version: 1.38.0-debian12u1
+Architecture: amd64
+Section: -
+Installed-Size: 57429
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Node agent for Kubernetes clusters
+Homepage: https://github.com/kubernetes/kubernetes
+Conflicts: kubernetes
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 1de28d234c93243967b77f3c09514d44a6c2a8dfcf8bfe4a1fe68b3fecb5979a
+Size: 13177442
+Filename: pool/main/k/kubelet/kubelet_1.38.0-debian12u1_amd64.deb
+
 Package: moby-runc
 Version: 1.4.2-debian12u35
 Architecture: amd64
@@ -84826,6 +85401,21 @@ SHA256: b9743d2f29d73ec8c16f9b78913be4128e5fe479cca726e803a3f6ed200092f5
 Size: 3029986
 Filename: pool/main/m/moby-runc/moby-runc-dbgsym_1.5.0-debian12u9_amd64.deb
 
+Package: kubeadm
+Version: 1.34.3-debian12u103
+Architecture: amd64
+Section: -
+Installed-Size: 112545
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Command-line utility for administering a Kubernetes cluster
+Homepage: https://github.com/kubernetes/kubernetes
+Depends: libc6 (>= 2.34), libssl3
+Provides: kubernetes-kubeadm (= 1.34.3)
+Replaces: kubernetes-kubeadm (<< 1.34.3)
+SHA256: 4347ac46b3bb5517b09d74d80e2e21bd24359458c0e6cf3101825832f720f087
+Size: 18545278
+Filename: pool/main/k/kubeadm/kubeadm_1.34.3-debian12u103_amd64.deb
+
 Package: dotnet-sdk-6.0
 Version: 6.0.135-1
 Architecture: amd64
@@ -85374,6 +85964,22 @@ Homepage: https://github.com/dotnet/core
 SHA256: 66d85051f65b51907c7c4dc09bbdb37d4c9f8690985369d6941a257274aaacf0
 Size: 4935314
 Filename: pool/main/d/dotnet-apphost-pack-11.0/dotnet-apphost-pack-11.0_11.0.1-1_amd64.deb
+
+Package: moby-buildx-dbgsym
+Source: moby-buildx
+Version: 0.38.0-debian12u5
+Architecture: amd64
+Section: debug
+Priority: optional
+Installed-Size: 26542
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: debug symbols for moby-buildx
+Depends: moby-buildx (= 0.38.0-debian12u5)
+Build-Ids: 28f9c2c3adf733cbd6417a068860968ce0e416e5
+Auto-Built-Package: debug-symbols
+SHA256: 4ed19448eff188e18d5bb43874f5b84812c79195665844a70f5193ef6aab2d6c
+Size: 20848990
+Filename: pool/main/m/moby-buildx/moby-buildx-dbgsym_0.38.0-debian12u5_amd64.deb
 
 Package: kubectl
 Version: 1.35.7-debian12u22
@@ -87842,6 +88448,21 @@ SHA256: ebe3f9e3f672c7570b6a9872f597440c6fb3f64fd73926fd5bb44131c509a4db
 Size: 11925646
 Filename: pool/main/k/kubelogin/kubelogin_0.2.10-debian12u9_amd64.deb
 
+Package: containernetworking-plugins
+Version: 1.9.1-debian12u84
+Architecture: amd64
+Section: -
+Installed-Size: 71970
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: reference cni plugins (not azure but used by kubenet and containerd)
+Homepage: https://github.com/containernetworking/plugins
+Depends: libc6 (>= 2.34), libssl3
+Provides: cni-plugins (= 1.9.1)
+Replaces: cni-plugins (<< 1.9.1)
+SHA256: bce42cb729bb38396d413300df0f067eee4120c82ec6ed2cb5b7e45900430a36
+Size: 11607202
+Filename: pool/main/c/containernetworking-plugins/containernetworking-plugins_1.9.1-debian12u84_amd64.deb
+
 Package: kubelet-dbgsym
 Source: kubelet
 Version: 1.34.10-debian12u11
@@ -88644,6 +89265,20 @@ Provides: java-compiler, java-runtime, java-runtime-headless, java-sdk, java-sdk
 SHA256: 6aa4973ce646d53a8463f06db2a72184789ea65a22a4c3363826c5e31838072c
 Size: 193201766
 Filename: pool/main/m/msopenjdk-25/msopenjdk-25_25.0.5.1-2_amd64.deb
+
+Package: kubectl
+Version: 1.38.0-debian12u2
+Architecture: amd64
+Section: -
+Installed-Size: 122996
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Command-line utility for interacting with a Kubernetes cluster
+Homepage: https://github.com/kubernetes/kubernetes
+Conflicts: kubernetes, kubernetes-client
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 8711de298e3c8928d69d6d19a92af883d146e6510b085061f47b2f91f3c19f2e
+Size: 22830842
+Filename: pool/main/k/kubectl/kubectl_1.38.0-debian12u2_amd64.deb
 
 Package: dotnet-sdk-8.0
 Version: 8.0.132-1
@@ -91583,6 +92218,22 @@ SHA256: a6dddd815542018f0f1cfb068cf838401fb61ac54f16fef632565157ab7145bd
 Size: 52711722
 Filename: pool/main/p/powershell-lts/powershell-lts_7.4.22-1.deb_amd64.deb
 
+Package: containernetworking-plugins-dbgsym
+Source: containernetworking-plugins
+Version: 1.9.0-debian12u81
+Architecture: amd64
+Section: debug
+Priority: optional
+Installed-Size: 41266
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: debug symbols for containernetworking-plugins
+Depends: containernetworking-plugins (= 1.9.0-debian12u81)
+Build-Ids: 17de310e04eaacdf7e46e0e9b3aa34b3df623093 18970ca39afed5eddd67c3955ec0c8b2655930b3 1e41d69eea79f426ae75d9474791c070a89a96f2 35903a1dfe37d77e69113aa11b1cc2739ef200f6 4e22e78b8ce12516b598504de97040c960088450 5f4f7546a1c64b8774b60b03d2b6e3faf669fd18 67d61c4091d31a1de6a366c89dcd19ef2afc1478 7262bc829b2e585583ac6392300a1b905ef4cfc0 731f1f6d40f4e4b8a9c98439d61b2e44a953b239 8f901431bae70a25766eec2e2a698309929e20cf 9343e12e3d789148b2b29c87d29d77853c710b32 939b5b2352b5b61aea2febb25c80e65394d2364d abf2598f772a0d0ac35ee90848a725f066a225cf b58c91fcb40ee26aeef599421bc4191f89478032 d3b25173c92fe0b43e28a9c1158cb366c0e0b01b e45c834c5fca60815d568d8228d6ebd2f9cbf60f e4c8ec7002ba97e2dcbca91c393c3fd48bff9f6b fd7cd2a22b132b62495706422f9cef5c1addf48f
+Auto-Built-Package: debug-symbols
+SHA256: d39aba7f85ac410c096ea7c0fb1a41a7254875968343e424ac4408f853046b98
+Size: 34855230
+Filename: pool/main/c/containernetworking-plugins/containernetworking-plugins-dbgsym_1.9.0-debian12u81_amd64.deb
+
 Package: moby-runc
 Version: 1.4.3-debian12u36
 Architecture: amd64
@@ -91660,6 +92311,21 @@ Replaces: kubernetes-kubeadm (<< 1.36.3)
 SHA256: a29e86ae92ea58e11982921220d3cb08c1fcb42e8b2b694704ab68f261e09f48
 Size: 18033634
 Filename: pool/main/k/kubeadm/kubeadm_1.36.3-debian12u1_amd64.deb
+
+Package: moby-compose
+Version: 5.6.0-debian12u5
+Architecture: amd64
+Section: -
+Installed-Size: 29718
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: A Docker CLI plugin which allows you to run Docker Compose applications from the Docker CLI
+Homepage: https://github.com/docker/compose
+Conflicts: docker-ce, docker-compose-plugin, docker-ee
+Depends: libc6 (>= 2.34)
+Recommends: moby-cli
+SHA256: 61412ef79acd4429784ad1dfa4cc2cd15b76a5c9e6ac456412f44989afcf78fe
+Size: 8092030
+Filename: pool/main/m/moby-compose/moby-compose_5.6.0-debian12u5_amd64.deb
 
 Package: kubeadm
 Version: 1.36.7-debian12u8
@@ -91784,6 +92450,22 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: 5edc1956499da2d3c1065b7fbb1fabc75a7c81eee132a5b9912294cb3f0dc5d5
 Size: 13436882
 Filename: pool/main/k/kubelet/kubelet_1.35.7-debian12u8_amd64.deb
+
+Package: moby-compose-dbgsym
+Source: moby-compose
+Version: 5.8.0-debian12u2
+Architecture: amd64
+Section: debug
+Priority: optional
+Installed-Size: 3625
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: debug symbols for moby-compose
+Depends: moby-compose (= 5.8.0-debian12u2)
+Build-Ids: 081fb913de20126b062c1ba648d92b1703a1e1ef
+Auto-Built-Package: debug-symbols
+SHA256: 112628068fd5eae505fa7fafd269eed9c4359aa5868e231090ffa10137845f09
+Size: 406170
+Filename: pool/main/m/moby-compose/moby-compose-dbgsym_5.8.0-debian12u2_amd64.deb
 
 Package: msft-golang-dbgsym
 Source: msft-golang
@@ -93126,6 +93808,20 @@ Auto-Built-Package: debug-symbols
 SHA256: 1a36690ff8e42f9a2e6ffd97cdce39d32b662dd6052314d14934b5cf460ed959
 Size: 23889034
 Filename: pool/main/k/kubectl/kubectl-dbgsym_1.33.13-debian12u26_amd64.deb
+
+Package: kubelet
+Version: 1.37.4-debian12u5
+Architecture: amd64
+Section: -
+Installed-Size: 60829
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Node agent for Kubernetes clusters
+Homepage: https://github.com/kubernetes/kubernetes
+Conflicts: kubernetes
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 55e33af279361d8cd15974c1257d6f1a0982999454bdccd95210399f31cc1b0d
+Size: 13686818
+Filename: pool/main/k/kubelet/kubelet_1.37.4-debian12u5_amd64.deb
 
 Package: moby-containerd
 Version: 2.0.12-debian12u3
@@ -94528,6 +95224,20 @@ Size: 14104878
 Filename: pool/main/k/kubeadm/kubeadm-dbgsym_1.35.7-debian12u23_amd64.deb
 
 Package: kubectl
+Version: 1.36.8-debian12u5
+Architecture: amd64
+Section: -
+Installed-Size: 152661
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Command-line utility for interacting with a Kubernetes cluster
+Homepage: https://github.com/kubernetes/kubernetes
+Conflicts: kubernetes, kubernetes-client
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 92918a5752c769485c1ac94fbddbb42ceea81f24d2db571f266c06fe82590f99
+Size: 31940950
+Filename: pool/main/k/kubectl/kubectl_1.36.8-debian12u5_amd64.deb
+
+Package: kubectl
 Version: 1.33.13-debian12u32
 Architecture: amd64
 Section: -
@@ -94948,6 +95658,21 @@ SHA256: 0910fd2cca73a36bc6b0c0c6b56519c5c31178e146a412ae2fe4c6709ad82a39
 Size: 1048842
 Filename: pool/main/m/moby-engine/moby-engine-dbgsym_29.4.3-debian12u5_amd64.deb
 
+Package: kubeadm
+Version: 1.38.0-debian12u2
+Architecture: amd64
+Section: -
+Installed-Size: 58768
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Command-line utility for administering a Kubernetes cluster
+Homepage: https://github.com/kubernetes/kubernetes
+Depends: libc6 (>= 2.34), libssl3
+Provides: kubernetes-kubeadm (= 1.38.0)
+Replaces: kubernetes-kubeadm (<< 1.38.0)
+SHA256: 9c41dc5120b92c911b447e9eb69aad8e7a8e7f2a186fcfd3cce8f5f37416c48a
+Size: 11324666
+Filename: pool/main/k/kubeadm/kubeadm_1.38.0-debian12u2_amd64.deb
+
 Package: moby-compose-dbgsym
 Source: moby-compose
 Version: 5.0.1-debian12u1
@@ -95186,6 +95911,20 @@ Recommends: moby-cli
 SHA256: 94c730f3149477b5e93776f286ee9cb03641e2ad359c47497be4ee61a80c4819
 Size: 8001710
 Filename: pool/main/m/moby-compose/moby-compose_5.5.1-debian12u3_amd64.deb
+
+Package: kubelet
+Version: 1.35.12-debian12u5
+Architecture: amd64
+Section: -
+Installed-Size: 59050
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Node agent for Kubernetes clusters
+Homepage: https://github.com/kubernetes/kubernetes
+Conflicts: kubernetes
+Depends: libc6 (>= 2.34), libssl3
+SHA256: f716793fdbb786e0f7f051dade550134871b953b4858f2afffe423b48f4c58e4
+Size: 13441190
+Filename: pool/main/k/kubelet/kubelet_1.35.12-debian12u5_amd64.deb
 
 Package: moby-runc-dbgsym
 Source: moby-runc
@@ -96614,6 +97353,22 @@ SHA256: 28cb2fcbcf51d8c968f90039038c0598ca1bed5df62669e5333d0f5bceeb8b08
 Size: 3260082
 Filename: pool/main/m/moby-runc/moby-runc_1.3.5-debian12u43_amd64.deb
 
+Package: containernetworking-plugins-dbgsym
+Source: containernetworking-plugins
+Version: 1.9.1-debian12u84
+Architecture: amd64
+Section: debug
+Priority: optional
+Installed-Size: 34937
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: debug symbols for containernetworking-plugins
+Depends: containernetworking-plugins (= 1.9.1-debian12u84)
+Build-Ids: 06d0eae9edbd3127f161a45a1d85f2e6f30d7c2f 0b24672a8d8d11a84ce873679cd4685b1e5cf270 255b5b05d6be49ff3d2f1db282df5893cbb11dd3 6c06978b1888c2e60a09efdd014bafcdb18cca70 6f5e75b6166d95755edbdae1e85dd10d012cd1f4 8325966fff5bb705799032cdd90135cfd94d2b9b 849b93109836a7ae250cb46e66d29a2ffcfdffa2 8c02e1960015aca93a74820c814601e9b5de9e96 93530a75975450535357998fc35fde4db0a88c96 b340417c7a6d38160e6353de83598e86193fbd99 b5f5887e93e10d254056627074fe92536d7de5ce c88de30f9720af1b5d6f759564adfd6a87d639e1 cc34e1500db842db83c7315b847db8e5e50e1a16 d05b1a2d1169a4189354a7b04f88b186a35359d6 de25b16dd841b0f522eaf1f4e037a8fbd83fcc42 ea5b6494778d43d6859ea9d80ea5444aaa8aa5f4 f22c42075c9c3e8fa746d26d40b92b949b7f10a1 fe61d08847e0e4c555002ca5955b31aa9348e333
+Auto-Built-Package: debug-symbols
+SHA256: bf2fd180f53202de5eef5d0bf8a1c8c7295c0e720446894aadc9f91c7af4817e
+Size: 28752842
+Filename: pool/main/c/containernetworking-plugins/containernetworking-plugins-dbgsym_1.9.1-debian12u84_amd64.deb
+
 Package: kubelet-dbgsym
 Source: kubelet
 Version: 1.35.6-debian12u22
@@ -97922,6 +98677,21 @@ SHA256: 6c051d23e4f9e1af044c410ebe7d1db0af84af5c48513e4c1cfc3b4db2ac955d
 Size: 3653402
 Filename: pool/main/m/moby-runc/moby-runc-dbgsym_1.3.5-debian12u35_amd64.deb
 
+Package: kubeadm
+Version: 1.37.4-debian12u5
+Architecture: amd64
+Section: -
+Installed-Size: 98248
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Command-line utility for administering a Kubernetes cluster
+Homepage: https://github.com/kubernetes/kubernetes
+Depends: libc6 (>= 2.34), libssl3
+Provides: kubernetes-kubeadm (= 1.37.4)
+Replaces: kubernetes-kubeadm (<< 1.37.4)
+SHA256: d4fb4a1f528636a4bd6e763987e215e33578c74d6e3a7d37dc10fc4dfc1e0fe5
+Size: 18445146
+Filename: pool/main/k/kubeadm/kubeadm_1.37.4-debian12u5_amd64.deb
+
 Package: moby-engine
 Version: 29.5.2-debian12u4
 Architecture: amd64
@@ -98192,6 +98962,22 @@ SHA256: f0123de02889825e110446df93f2902249e2a3aebb4ebfa111080ff52a58b224
 Size: 18194270
 Filename: pool/main/k/kubeadm/kubeadm_1.35.8-debian12u24_amd64.deb
 
+Package: kubeadm-dbgsym
+Source: kubeadm
+Version: 1.34.3-debian12u103
+Architecture: amd64
+Section: debug
+Priority: optional
+Installed-Size: 34567
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: debug symbols for kubeadm
+Depends: kubeadm (= 1.34.3-debian12u103)
+Build-Ids: 99465c8787704d0694eedf2b5941d4962f8136b2
+Auto-Built-Package: debug-symbols
+SHA256: 0985cca6f5a1b67e86932940d58d26b449564cd48e66b99cd96c38d4d25d5955
+Size: 14410970
+Filename: pool/main/k/kubeadm/kubeadm-dbgsym_1.34.3-debian12u103_amd64.deb
+
 Package: msft-golang-dbgsym
 Source: msft-golang
 Version: 1.25.10-debian12u1
@@ -98248,6 +99034,21 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: a19d515e98b1613725cb48c9eb69e7f1f90b9a6b1e8d0f58b4a2c78ded0cf2fe
 Size: 16516958
 Filename: pool/main/k/kubelet/kubelet_1.33.13-debian12u29_amd64.deb
+
+Package: moby-compose
+Version: 5.8.1-debian12u2
+Architecture: amd64
+Section: -
+Installed-Size: 30867
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: A Docker CLI plugin which allows you to run Docker Compose applications from the Docker CLI
+Homepage: https://github.com/docker/compose
+Conflicts: docker-ce, docker-compose-plugin, docker-ee
+Depends: libc6 (>= 2.34)
+Recommends: moby-cli
+SHA256: 902281c064512223b5fe6cb31063f8d667a6b2b203b3d2761e55399045df3e0d
+Size: 8366718
+Filename: pool/main/m/moby-compose/moby-compose_5.8.1-debian12u2_amd64.deb
 
 Package: containernetworking-plugins
 Version: 1.9.1-debian12u33
@@ -99683,6 +100484,22 @@ Depends: libc6, libgcc1, libstdc++6, dotnet-host (>= 8.0.1)
 SHA256: e1e819e08a8fce5619c6c7e554b3fe487568e0903e2fc6bc97c3532c8371c30d
 Size: 108046
 Filename: pool/main/d/dotnet-hostfxr-8.0/dotnet-hostfxr-8.0_8.0.1-1_amd64.deb
+
+Package: moby-compose-dbgsym
+Source: moby-compose
+Version: 5.6.0-debian12u5
+Architecture: amd64
+Section: debug
+Priority: optional
+Installed-Size: 3292
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: debug symbols for moby-compose
+Depends: moby-compose (= 5.6.0-debian12u5)
+Build-Ids: de72ead785f250d62c66d9abfec4740f903d38ce
+Auto-Built-Package: debug-symbols
+SHA256: 055334a54a0e86defed30538934f17315cec020658ae9f2223ad0c5eee7ce13d
+Size: 381822
+Filename: pool/main/m/moby-compose/moby-compose-dbgsym_5.6.0-debian12u5_amd64.deb
 
 Package: dotnet-targeting-pack-7.0
 Version: 7.0.11-1

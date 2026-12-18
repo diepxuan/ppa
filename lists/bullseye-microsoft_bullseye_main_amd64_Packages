@@ -20040,6 +20040,22 @@ SHA256: 0916f1b7ad3f56e9dcadae1a7b22b0fa28d4542d3aaae50fe3979de1c13c1fd2
 Size: 71020714
 Filename: pool/main/p/powershell-lts/powershell-lts_7.4.1-1.deb_amd64.deb
 
+Package: azcopy
+Version: 10.34.4
+Architecture: amd64
+Section: default
+Priority: optional
+Installed-Size: 74198
+Maintainer: Azcopy v-Team <azcopyvteam@microsoft.com>
+Description: A command-line utility that is used to copy data to and from containers and file shares in Azure Storage accounts
+Homepage: https://github.com/Azure/azure-storage-azcopy
+Conflicts: azcopy-fips
+Vendor: none
+License: unknown
+SHA256: f2eed9f5eda2699f07a3d7c07d0c7421de4d2bfedb055c61209d7820008d4e77
+Size: 31828824
+Filename: pool/main/a/azcopy/azcopy_10.34.4_amd64.deb
+
 Package: dotnet-apphost-pack-7.0
 Version: 7.0.10-1
 Architecture: amd64
@@ -24946,6 +24962,22 @@ SHA256: 88479611946f8cd8c44c834899a935d356d2b6baca8d6ea9d7a2ee0e00c23f7f
 Size: 42066
 Filename: pool/main/d/dotnet-apphost-pack-3.1/dotnet-apphost-pack-3.1.29-x64.deb
 
+Package: azcopy
+Version: 10.34.3
+Architecture: amd64
+Section: default
+Priority: optional
+Installed-Size: 74196
+Maintainer: Azcopy v-Team <azcopyvteam@microsoft.com>
+Description: A command-line utility that is used to copy data to and from containers and file shares in Azure Storage accounts
+Homepage: https://github.com/Azure/azure-storage-azcopy
+Conflicts: azcopy-fips
+Vendor: none
+License: unknown
+SHA256: 81b0950db0ceac18d6c1809c7eb46f6220f548711541b1c0a768d498be173556
+Size: 31827742
+Filename: pool/main/a/azcopy/azcopy_10.34.3_amd64.deb
+
 Package: msopenjdk-21
 Version: 21.0.2-1
 Architecture: amd64
@@ -24962,22 +24994,6 @@ Provides: java-compiler, java-runtime, java-runtime-headless, java-sdk, java-sdk
 SHA256: a059c25a6deefd498957f47a67a3869f2b529b139e78b59ba9c6ed48c4edadb8
 Size: 176514490
 Filename: pool/main/m/msopenjdk-21/msopenjdk-21_21.0.2-1_amd64.deb
-
-Package: azcopy
-Version: 10.34.3
-Architecture: amd64
-Section: default
-Priority: optional
-Installed-Size: 74196
-Maintainer: Azcopy v-Team <azcopyvteam@microsoft.com>
-Description: A command-line utility that is used to copy data to and from containers and file shares in Azure Storage accounts
-Homepage: https://github.com/Azure/azure-storage-azcopy
-Conflicts: azcopy-fips
-Vendor: none
-License: unknown
-SHA256: 81b0950db0ceac18d6c1809c7eb46f6220f548711541b1c0a768d498be173556
-Size: 31827742
-Filename: pool/main/a/azcopy/azcopy_10.34.3_amd64.deb
 
 Package: msopenjdk-17
 Version: 17.0.21.1-1
