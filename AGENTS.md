@@ -65,7 +65,7 @@ Thứ tự xử lý trong workspace này (thứ tự ưu tiên tự đặt):
 
 | Loại | Key | Quyền hạn |
 |------|-----|-----------|
-| MAIN SESSION | `agent:ppa:main` | Cập nhật `MEMORY.md`, quyết định chiến lược |
+| MAIN SESSION | `agent:ppa:main` | Cập nhật `MEMORY.md`, ghi `memory/YYYY-MM-DD.md`, quyết định chiến lược |
 | Session thường | `agent:ppa:<channel>:<scope>` | Ghi `memory/YYYY-MM-DD.md`, thực thi task |
 
 - MAIN SESSION chạy trong channel trực tiếp với Sếp (webchat/Telegram DM...).

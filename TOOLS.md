@@ -111,7 +111,7 @@ sudo dpkg -i ../<package>_<version>_<arch>.deb
 
 ## 6. Error Handling
 
-Chi tiết xem `AGENTS.md` §7. Tóm tắt:
+Chi tiết xem `AGENTS.md` §11. Tóm tắt:
 
 - Tool lỗi/loop → Dừng → Báo cáo → Đề xuất phương án.
 - Cùng kết quả 2 lần → Dừng → Không gọi lần 3.
