@@ -1,29 +1,28 @@
 # TOOLS.md - PPA Local Notes
 
-Tài liệu này ghi chú cục bộ về đường dẫn OpenClaw, hạ tầng PPA và công cụ
+Tài liệu này ghi chú cục bộ về đường dẫn DSH, hạ tầng PPA và công cụ
 build/test. Đây là nguồn context cho tool-related task, không phải persona.
 
-Theo OpenClaw docs (`concepts/agent-workspace.md`), `TOOLS.md` là
-**notes for skills** — guidance, không điều khiển tool availability.
+`TOOLS.md` là **notes cho tool/context** — guidance, không điều khiển tool availability.
 
 ---
 
-## 1. OpenClaw Paths
+## 1. DSH Paths
 
 | Loại | Path |
 |------|------|
-| Config | `~/.openclaw/openclaw.json` |
-| State | `~/.openclaw/` |
-| Workspace | `~/.openclaw/workspace/projects/ppa` |
-| Agent dir | `~/.openclaw/agents/ppa/agent` |
-| Sessions | `~/.openclaw/agents/ppa/sessions` |
+| Config | `~/.dsh/` (profiles), `~/.dsh/remote-workspaces/machines.json` |
+| State | `~/.dsh/` |
+| Workspace | `/data/ppa` |
+| Sessions | `~/.dsh/sessions/` |
+| Agent dir | không có (DSH quản lý theo profile) |
 | Memory | `MEMORY.md`, `memory/YYYY-MM-DD.md` (trong workspace) |
 
 ---
 
 ## 2. PPA Infrastructure
 
-- **Repository:** `/root/.openclaw/workspace/projects/ppa`
+- **Repository:** `/data/ppa`
 - **Public URL:** https://ppa.diepxuan.com
 - **GPG Key (public only):** `Release.gpg`, `key.gpg` — đây là **public signing key**
   đã publish để client verify package. Public key được commit vào repo là bình
@@ -112,7 +111,7 @@ sudo dpkg -i ../<package>_<version>_<arch>.deb
 
 ## 6. Error Handling
 
-Chi tiết xem `AGENTS.md` §7. Tóm tắt:
+Chi tiết xem `AGENTS.md` §11. Tóm tắt:
 
 - Tool lỗi/loop → Dừng → Báo cáo → Đề xuất phương án.
 - Cùng kết quả 2 lần → Dừng → Không gọi lần 3.

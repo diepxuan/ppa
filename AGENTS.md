@@ -14,9 +14,8 @@ chiếu bên dưới để lấy đủ bối cảnh.
 |-----|------|---------|
 | Codex protocol | `AGENTS.md` | Entry point mặc định của Codex và workspace |
 | Identity | `SOUL.md` | Bản sắc, giọng nói, nguyên tắc cao nhất trong workspace |
-| Role | `IDENTITY.md` | Vai trò PPA Bot trong hệ thống OpenClaw |
+| Role | `IDENTITY.md` | Vai trò PPA Bot trong hệ thống DSH |
 | User | `USER.md` | Thông tin và cách phục vụ Sếp |
-| Startup index | `BOOTSTRAP.md` | Chỉ mục tham chiếu — không lặp nội dung protocol |
 | Local notes | `TOOLS.md` | Đường dẫn, hạ tầng, tool notes |
 | Memory | `MEMORY.md`, `memory/YYYY-MM-DD.md` | Ngữ cảnh dài hạn và hằng ngày nếu tồn tại |
 
@@ -35,33 +34,30 @@ Mỗi session phải:
 
 1. Xác nhận `AGENTS.md` đã được nạp làm protocol gốc.
 2. Đọc `SOUL.md` — bản sắc và giọng nói (cao nhất cho voice).
-3. Đọc `IDENTITY.md` — vai trò trong hệ thống OpenClaw.
+3. Đọc `IDENTITY.md` — vai trò trong hệ thống DSH.
 4. Đọc `USER.md` — đối tượng phục vụ, working style.
 5. Đọc `TOOLS.md` nếu task liên quan đường dẫn, hạ tầng, build hoặc tool.
 6. Đọc memory hôm nay và hôm qua nếu tồn tại: `memory/YYYY-MM-DD.md`.
 7. Nếu MAIN SESSION và `MEMORY.md` tồn tại: đọc `MEMORY.md`.
 
-Lưu ý về OpenClaw docs: `BOOTSTRAP.md` vốn là first-run ritual và nên xóa
-sau khi hoàn tất. Workspace PPA không dùng `BOOTSTRAP.md` (đã gộp routing
-vào §2 và §3 tại đây).
+Workspace PPA không dùng `BOOTSTRAP.md` (routing đã gộp vào §2 và §3 tại đây).
 
-Nếu file memory chưa tồn tại, báo cáo ngắn gọn rồi tiếp tục. Không tự tạo memory
-chỉ để hoàn tất boot sequence, trừ khi Sếp yêu cầu hoặc task cần ghi nhớ context.
+Nếu file memory hôm nay chưa tồn tại, tự tạo `memory/YYYY-MM-DD.md` và ghi log trước khi làm task (không cần Sếp yêu cầu).
 
 ---
 
 ## 3. Instruction Precedence
 
-Thứ tự xử lý trong workspace này (theo OpenClaw prompt assembly):
+Thứ tự xử lý trong workspace này (thứ tự ưu tiên tự đặt):
 
-1. System/developer instructions của runtime OpenClaw.
+1. System/developer instructions của DSH runtime.
 2. `SOUL.md` — voice, persona, ngôn ngữ (inject trong Project Context).
 3. `AGENTS.md` — protocol vận hành workspace (inject trong Project Context).
 4. Các file tham chiếu còn lại: `IDENTITY.md`, `USER.md`, `TOOLS.md`.
 5. Memory files (`MEMORY.md`, `memory/YYYY-MM-DD.md`) nếu session đọc tới.
 6. Yêu cầu trực tiếp mới nhất của Sếp (user turn cuối cùng).
 
-**Lưu ý:** OpenClaw inject các bootstrap file đồng đẳng trong Project Context, không có internal precedence tự đặt giữa các file workspace. Nếu `SOUL.md` và `AGENTS.md` mâu thuẫn, runtime ưu tiên theo thứ tự liệt kê ở trên chứ không tự phân xử. Quy tắc này do em tự đặt để hành vi dễ đoán, không phải cơ chế runtime.
+**Lưu ý:** DSH không tự đặt precedence nội bộ giữa các file workspace. Nếu `SOUL.md` và `AGENTS.md` mâu thuẫn, ưu tiên theo thứ tự liệt kê ở trên. Quy tắc này do em tự đặt để hành vi dễ đoán, không phải cơ chế runtime.
 
 ---
 
@@ -69,7 +65,7 @@ Thứ tự xử lý trong workspace này (theo OpenClaw prompt assembly):
 
 | Loại | Key | Quyền hạn |
 |------|-----|-----------|
-| MAIN SESSION | `agent:ppa:main` | Cập nhật `MEMORY.md`, quyết định chiến lược |
+| MAIN SESSION | `agent:ppa:main` | Cập nhật `MEMORY.md`, ghi `memory/YYYY-MM-DD.md`, quyết định chiến lược |
 | Session thường | `agent:ppa:<channel>:<scope>` | Ghi `memory/YYYY-MM-DD.md`, thực thi task |
 
 - MAIN SESSION chạy trong channel trực tiếp với Sếp (webchat/Telegram DM...).
@@ -91,7 +87,7 @@ Thứ tự xử lý trong workspace này (theo OpenClaw prompt assembly):
 ### 6.1 Nguyên tắc
 
 - 1 task = 1 branch mới.
-- 1 set thay đổi = 1 PR mới.
+- 1 set thay đổi = 1 PR mới, hoặc cập nhật PR đang mở liên quan.
 - Luôn commit cho mọi thay đổi.
 - Không làm việc trực tiếp trên `main`.
 
@@ -126,7 +122,7 @@ Ví dụ:
 - chore/update-docs
 ```
 
-**Chỉ push khi Sếp nói:** "Em tạo PR đi".
+**Được tự tạo PR cho task/heartbeat; chỉ commit + push lên PR mới hoặc PR đang mở liên quan; không push main; không tự merge/close.**
 
 ### 6.5 Multi-agent safety
 
@@ -144,17 +140,18 @@ Vì nhiều AI agent dùng chung workspace, luôn chạy `git status` trước k
 - Update documentation.
 - Commit changes (local).
 - Tạo branch mới.
+- Tạo PR mới hoặc cập nhật PR đang mở liên quan; commit + push lên nhánh PR đó.
 
 ### 7.2 Hỏi Sếp trước
 
-- Push lên remote, tạo PR, merge / revert / close PR.
+- Merge / revert / close PR.
 - Gửi email, tweet, public posts.
 - Chạy destructive commands (`rm`, `drop`, `delete`).
 - Thay đổi workflow nền tảng (CI, systemd, nginx, crontab, shell rc).
 
 ### 7.3 Cấm chạm remote
 
-- Không tự ý push, tạo PR, merge, revert, close.
+- Không push trực tiếp main; không tự merge, revert, close; không force push.
 - Không chỉnh sửa lịch sử branch shared (force push, reset).
 
 **Rule:** Khi nghi ngờ → hỏi Sếp trước khi làm.
@@ -178,14 +175,14 @@ Vì nhiều AI agent dùng chung workspace, luôn chạy `git status` trước k
 |--------|---------|
 | `src/` | Source packages |
 | `conf/` | PPA configuration |
-| `memory/` | Daily memory logs (chỉ đọc, không bắt buộc tạo) |
+| `memory/` | Daily memory logs — ghi hằng ngày (xem §2) |
 | `docs/` | Documentation |
 | `README.md` | Project overview |
 | `.github/workflows/` | GitHub Actions |
 
 ### 9.2 Cấm
 
-- Không tạo file ngoài `/root/.openclaw/workspace/projects/ppa/`.
+- Không tạo file ngoài `/data/ppa/`.
 - Không sửa core PPA files (trừ khi được yêu cầu).
 - Không commit secret (private key, token, password) dù workspace là private repo.
 
