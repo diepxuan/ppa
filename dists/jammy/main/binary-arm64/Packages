@@ -147,7 +147,7 @@ Description: Transitional package for ductn-m2
  This package safely migrates existing m2 installations to ductn-m2.
 
 Package: php-pdo-sqlsrv
-Version: 5.13.1+ubuntu~22.04
+Version: 5.13.3+ubuntu~22.04
 Architecture: all
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 Installed-Size: 12
@@ -157,11 +157,11 @@ Recommends: ghostscript, ttf-dejavu-core
 Homepage: https://pecl.php.net/package/pdo_sqlsrv
 Priority: optional
 Section: php
-Filename: pool/main/p/php-pdo-sqlsrv/php-pdo-sqlsrv_5.13.1+ubuntu~22.04_all.deb
-Size: 4062
-SHA256: 09e26b3e3887bcb0382b35a6df183faa693341b95b495672893d77b10fd1a5e5
-SHA1: 141a6f1e0f2d12057a226e4ea9aaf7e499f51e79
-MD5sum: 4a236335fc14ca5fbaddbd0cc1e92e1b
+Filename: pool/main/p/php-pdo-sqlsrv/php-pdo-sqlsrv_5.13.3+ubuntu~22.04_all.deb
+Size: 3758
+SHA256: 9287e97e5eb2edef1798811c4911170ed75af66b83003330870966d8564338ef
+SHA1: 7a2fba5ea0147211f267357d3dc26300ad2a6103
+MD5sum: 18ece0851d9bf713c330ddfdf46d393b
 Description: pdo_sqlsrv module for PHP
  .
  .
@@ -174,21 +174,21 @@ Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 
 Package: php-pdo-sqlsrv-all-dev
 Source: php-pdo-sqlsrv
-Version: 5.13.1+ubuntu~22.04
+Version: 5.13.3+ubuntu~22.04
 Architecture: all
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 Installed-Size: 12
 Pre-Depends: php-common (>= 2:69~)
-Depends: php8.5-pdo-sqlsrv (>= 5.13.1+ubuntu~22.04~), php8.4-pdo-sqlsrv (>= 5.13.1+ubuntu~22.04~), php8.3-pdo-sqlsrv (>= 5.13.1+ubuntu~22.04~), php-all-dev
+Depends: php8.3-pdo-sqlsrv (>= 5.13.3+ubuntu~22.04~), php8.4-pdo-sqlsrv (>= 5.13.3+ubuntu~22.04~), php8.5-pdo-sqlsrv (>= 5.13.3+ubuntu~22.04~), php-all-dev
 Recommends: ghostscript, ttf-dejavu-core
 Homepage: https://pecl.php.net/package/pdo_sqlsrv
 Priority: optional
 Section: php
-Filename: pool/main/p/php-pdo-sqlsrv/php-pdo-sqlsrv-all-dev_5.13.1+ubuntu~22.04_all.deb
-Size: 4098
-SHA256: 1548981545bf8e94c4afe3c8ef88299c6b11916c823b6fe98a1602f0453237ff
-SHA1: ee77779b40513466cdb10dab2a9b4417fc1da56f
-MD5sum: e1660bf63b6b40a8d83c20b14304e2f6
+Filename: pool/main/p/php-pdo-sqlsrv/php-pdo-sqlsrv-all-dev_5.13.3+ubuntu~22.04_all.deb
+Size: 3794
+SHA256: a52cc4408163f99a074c8998ca38708b5ce72800f1e70951ac24e196234c8665
+SHA1: 1c34c61389c32fea00c695337fc1b13254daf0a8
+MD5sum: 2bcf1341d75820e4416ecfc54d308b6b
 Description: pdo_sqlsrv module for PHP
  .
  .

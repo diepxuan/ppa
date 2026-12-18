@@ -164,21 +164,21 @@ Depends: libc6 (>= 2.19), libstdc++6 (>= 4.8.2), libkrb5-3, openssl, debconf (>=
 Filename: pool/main/m/msodbcsql18/msodbcsql18_18.7.2.1-1_amd64.deb
 
 Package: php-pdo-sqlsrv
-Version: 5.13.1+debian~12
+Version: 5.13.3+debian~12
 Architecture: all
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 Installed-Size: 12
 Pre-Depends: php-common (>= 2:69~)
-Depends: php8.5-pdo-sqlsrv
+Depends: php8.6-pdo-sqlsrv
 Recommends: ghostscript, ttf-dejavu-core
 Homepage: https://pecl.php.net/package/pdo_sqlsrv
 Priority: optional
 Section: php
-Filename: pool/main/p/php-pdo-sqlsrv/php-pdo-sqlsrv_5.13.1+debian~12_all.deb
-Size: 4056
-SHA256: 9c0656357222e017df523cebf74da3a9eeaea595f5d49cb0dfd7057f311122ff
-SHA1: b29e15eb33eab958db63761138b4c91aef8fa040
-MD5sum: 7f5f3332cf3b4ce12bd619cd45f9c066
+Filename: pool/main/p/php-pdo-sqlsrv/php-pdo-sqlsrv_5.13.3+debian~12_all.deb
+Size: 3764
+SHA256: 3be0d9a5c44d0af392cf48078376a76895370f38e3ac39911192270a53a08a24
+SHA1: 3bbf47aae60aeb326b3ff3077b07900501acacf8
+MD5sum: 95a9470c15e9be3f9950c5b0dabb2829
 Description: pdo_sqlsrv module for PHP
  .
  .
@@ -191,21 +191,21 @@ Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 
 Package: php-pdo-sqlsrv-all-dev
 Source: php-pdo-sqlsrv
-Version: 5.13.1+debian~12
+Version: 5.13.3+debian~12
 Architecture: all
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 Installed-Size: 12
 Pre-Depends: php-common (>= 2:69~)
-Depends: php8.5-pdo-sqlsrv (>= 5.13.1+debian~12~), php8.4-pdo-sqlsrv (>= 5.13.1+debian~12~), php8.3-pdo-sqlsrv (>= 5.13.1+debian~12~), php-all-dev
+Depends: php8.3-pdo-sqlsrv (>= 5.13.3+debian~12~), php8.4-pdo-sqlsrv (>= 5.13.3+debian~12~), php8.5-pdo-sqlsrv (>= 5.13.3+debian~12~), php-all-dev
 Recommends: ghostscript, ttf-dejavu-core
 Homepage: https://pecl.php.net/package/pdo_sqlsrv
 Priority: optional
 Section: php
-Filename: pool/main/p/php-pdo-sqlsrv/php-pdo-sqlsrv-all-dev_5.13.1+debian~12_all.deb
-Size: 4094
-SHA256: 24abb047d1f1fb2ec7b53cfbee7d5d18d7ef98ce3921c14ea1ca3c9859926e75
-SHA1: c09197486942d835ed8d9abc9b28a6ef5b86ecde
-MD5sum: 677c5b5359a8512923cb20f33aea7017
+Filename: pool/main/p/php-pdo-sqlsrv/php-pdo-sqlsrv-all-dev_5.13.3+debian~12_all.deb
+Size: 3800
+SHA256: 41d997f21fcf098cbfb3e886f49751bb90a5bdd394dec94f5fa08835f4f5194c
+SHA1: 5e156ba700cb8532172ce1741531f729d8ab2389
+MD5sum: 18d093cac89b3844315a7a24784faedf
 Description: pdo_sqlsrv module for PHP
  .
  .
@@ -794,24 +794,24 @@ Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 
 Package: php8.3-pdo-sqlsrv
 Source: php-pdo-sqlsrv
-Version: 5.13.1+debian~12
+Version: 5.13.3+debian~12
 Architecture: amd64
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
-Installed-Size: 365
+Installed-Size: 321
 Pre-Depends: php-common (>= 2:69~)
-Depends: php8.3-common, phpapi-20230831, libc6 (>= 2.25), libgcc-s1 (>= 3.0), libodbc2 (>= 2.3.1), libodbcinst2 (>= 2.3.1), libstdc++6 (>= 11)
+Depends: php8.3-common, phpapi-20230831, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libodbc2 (>= 2.3.1), libodbcinst2 (>= 2.3.1), libstdc++6 (>= 11)
 Recommends: ghostscript, ttf-dejavu-core
-Breaks: php-pdo-sqlsrv (<< 5.13.1+debian~12~)
-Replaces: php-pdo-sqlsrv (<< 5.13.1+debian~12~)
+Breaks: php-pdo-sqlsrv (<< 5.13.3+debian~12~)
+Replaces: php-pdo-sqlsrv (<< 5.13.3+debian~12~)
 Provides: php-pdo-sqlsrv
 Homepage: https://pecl.php.net/package/pdo_sqlsrv
 Priority: optional
 Section: php
-Filename: pool/main/p/php-pdo-sqlsrv/php8.3-pdo-sqlsrv_5.13.1+debian~12_amd64.deb
-Size: 141218
-SHA256: dad80dd85dd6017902eadfabba8756e8de9cb32467ab9da1c8ffc54d7c4c5af3
-SHA1: 0cc1c473cec28d63a9957d546e31ec4eb4034384
-MD5sum: 9681816d608cffa23be1f9a5bac3291e
+Filename: pool/main/p/php-pdo-sqlsrv/php8.3-pdo-sqlsrv_5.13.3+debian~12_amd64.deb
+Size: 128936
+SHA256: a46e74817bb6fd7e5266301badb01ad4d856221ca0397fc5157cecc2d3d9cb19
+SHA1: 030769304f0ab06301847961a17f1d6338ba3424
+MD5sum: 69d4580d8c1d94e537fffd0aa8b98668
 Description: pdo_sqlsrv module for PHP
  .
  .
@@ -822,21 +822,21 @@ Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 
 Package: php8.3-pdo-sqlsrv-dbgsym
 Source: php-pdo-sqlsrv
-Version: 5.13.1+debian~12
+Version: 5.13.3+debian~12
 Auto-Built-Package: debug-symbols
 Architecture: amd64
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
-Installed-Size: 868
-Depends: php8.3-pdo-sqlsrv (= 5.13.1+debian~12)
+Installed-Size: 877
+Depends: php8.3-pdo-sqlsrv (= 5.13.3+debian~12)
 Priority: optional
 Section: debug
-Filename: pool/main/p/php-pdo-sqlsrv/php8.3-pdo-sqlsrv-dbgsym_5.13.1+debian~12_amd64.deb
-Size: 820532
-SHA256: b9541841c2a67ea104d966a1c1cc4c86e1eec4104464e46fc448c24f6c015252
-SHA1: 83c5bb1c75aea0749b8fdc9a369fd2754dcbd860
-MD5sum: 95ecadea612273dd33ab686c2c6c55ce
+Filename: pool/main/p/php-pdo-sqlsrv/php8.3-pdo-sqlsrv-dbgsym_5.13.3+debian~12_amd64.deb
+Size: 829574
+SHA256: 1cec4ac129d11e75fee253ff785a16ded0defb61776767d191a80c2c945aee5a
+SHA1: 8a9abb6e17cf3e2ea4e4e102b4181f101e122518
+MD5sum: e32d2efac04da791acd01cb3d49e2fcb
 Description: debug symbols for php8.3-pdo-sqlsrv
-Build-Ids: 4c90c981f0cdfb04f49a25af76a576d8dda804ac
+Build-Ids: 587d929d0d7db2471dcd359757927960aa35ec48
 Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 
 Package: php8.3-runkit7
@@ -935,24 +935,24 @@ Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 
 Package: php8.4-pdo-sqlsrv
 Source: php-pdo-sqlsrv
-Version: 5.13.1+debian~12
+Version: 5.13.3+debian~12
 Architecture: amd64
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
-Installed-Size: 365
+Installed-Size: 321
 Pre-Depends: php-common (>= 2:69~)
-Depends: php8.4-common, phpapi-20240924, libc6 (>= 2.25), libgcc-s1 (>= 3.0), libodbc2 (>= 2.3.1), libodbcinst2 (>= 2.3.1), libstdc++6 (>= 11)
+Depends: php8.4-common, phpapi-20240924, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libodbc2 (>= 2.3.1), libodbcinst2 (>= 2.3.1), libstdc++6 (>= 11)
 Recommends: ghostscript, ttf-dejavu-core
-Breaks: php-pdo-sqlsrv (<< 5.13.1+debian~12~)
-Replaces: php-pdo-sqlsrv (<< 5.13.1+debian~12~)
+Breaks: php-pdo-sqlsrv (<< 5.13.3+debian~12~)
+Replaces: php-pdo-sqlsrv (<< 5.13.3+debian~12~)
 Provides: php-pdo-sqlsrv
 Homepage: https://pecl.php.net/package/pdo_sqlsrv
 Priority: optional
 Section: php
-Filename: pool/main/p/php-pdo-sqlsrv/php8.4-pdo-sqlsrv_5.13.1+debian~12_amd64.deb
-Size: 141210
-SHA256: 9aa3d5b62687eefa9ce3c3b55517436298e675c12401a92b5338919d3139518f
-SHA1: 44fea3ead5572ad73acd322ce5b3cbe454c763dd
-MD5sum: 879a60e7e8241336328c441a18bdd59a
+Filename: pool/main/p/php-pdo-sqlsrv/php8.4-pdo-sqlsrv_5.13.3+debian~12_amd64.deb
+Size: 128874
+SHA256: 2aaf0b6d8d1a4e0956ab978c3333db6480b5a90703a065b129d8a68af4b8dac2
+SHA1: f6a4c453a1a2202dc99d7fac20513ca1c744a921
+MD5sum: 7711eae7831a1356d2bbbccaf0c75f1b
 Description: pdo_sqlsrv module for PHP
  .
  .
@@ -963,21 +963,21 @@ Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 
 Package: php8.4-pdo-sqlsrv-dbgsym
 Source: php-pdo-sqlsrv
-Version: 5.13.1+debian~12
+Version: 5.13.3+debian~12
 Auto-Built-Package: debug-symbols
 Architecture: amd64
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
-Installed-Size: 888
-Depends: php8.4-pdo-sqlsrv (= 5.13.1+debian~12)
+Installed-Size: 897
+Depends: php8.4-pdo-sqlsrv (= 5.13.3+debian~12)
 Priority: optional
 Section: debug
-Filename: pool/main/p/php-pdo-sqlsrv/php8.4-pdo-sqlsrv-dbgsym_5.13.1+debian~12_amd64.deb
-Size: 840808
-SHA256: 21668d2cbc1e962167a837f9851c9d8c13f48c55b8abf65d388b50e17e6a2f15
-SHA1: 6d32c4c9b119b86ea114fbad34ec74bf9505688b
-MD5sum: 1e97876f31d24f2d8ec3f834bc5b4b2e
+Filename: pool/main/p/php-pdo-sqlsrv/php8.4-pdo-sqlsrv-dbgsym_5.13.3+debian~12_amd64.deb
+Size: 850678
+SHA256: b2ba4b526d6c78e65b61712fcb616f684746bf14180ba3ab40e33c07a1f6244b
+SHA1: 316a68bf5d3c4e52f8a7f922b3867a5677473ffb
+MD5sum: bb7ead5351cb93a631d235683e806c6b
 Description: debug symbols for php8.4-pdo-sqlsrv
-Build-Ids: 7946df72824c23850b4d2569d93c6b4a7a556978
+Build-Ids: 9f217b3119458e5b4feb326c03d21002e7803614
 Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 
 Package: php8.4-runkit7
@@ -1076,24 +1076,24 @@ Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 
 Package: php8.5-pdo-sqlsrv
 Source: php-pdo-sqlsrv
-Version: 5.13.1+debian~12
+Version: 5.13.3+debian~12
 Architecture: amd64
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
-Installed-Size: 365
+Installed-Size: 321
 Pre-Depends: php-common (>= 2:69~)
-Depends: php8.5-common, phpapi-20250925, libc6 (>= 2.25), libgcc-s1 (>= 3.0), libodbc2 (>= 2.3.1), libodbcinst2 (>= 2.3.1), libstdc++6 (>= 11)
+Depends: php8.5-common, phpapi-20250925, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libodbc2 (>= 2.3.1), libodbcinst2 (>= 2.3.1), libstdc++6 (>= 11)
 Recommends: ghostscript, ttf-dejavu-core
-Breaks: php-pdo-sqlsrv (<< 5.13.1+debian~12~)
-Replaces: php-pdo-sqlsrv (<< 5.13.1+debian~12~)
+Breaks: php-pdo-sqlsrv (<< 5.13.3+debian~12~)
+Replaces: php-pdo-sqlsrv (<< 5.13.3+debian~12~)
 Provides: php-pdo-sqlsrv
 Homepage: https://pecl.php.net/package/pdo_sqlsrv
 Priority: optional
 Section: php
-Filename: pool/main/p/php-pdo-sqlsrv/php8.5-pdo-sqlsrv_5.13.1+debian~12_amd64.deb
-Size: 141312
-SHA256: 5111b5bda405efbcb674a2e2cc880f7285a515367383c00cb326b3917111b18a
-SHA1: c453718337d91c387b1ed3ee537586b6d3fa4f57
-MD5sum: 216ede50a0d6bbc702e9a26451fccfca
+Filename: pool/main/p/php-pdo-sqlsrv/php8.5-pdo-sqlsrv_5.13.3+debian~12_amd64.deb
+Size: 128958
+SHA256: 90515294c0c32d4c682de71690fc480374ccd255dc8381b9491b52f9283fa276
+SHA1: 4f40966a90d2ba80381ae5e3daf4dc9a3b1c0120
+MD5sum: 557c41e7335b0a785a23ad415ba22eaf
 Description: pdo_sqlsrv module for PHP
  .
  .
@@ -1104,21 +1104,21 @@ Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 
 Package: php8.5-pdo-sqlsrv-dbgsym
 Source: php-pdo-sqlsrv
-Version: 5.13.1+debian~12
+Version: 5.13.3+debian~12
 Auto-Built-Package: debug-symbols
 Architecture: amd64
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
-Installed-Size: 886
-Depends: php8.5-pdo-sqlsrv (= 5.13.1+debian~12)
+Installed-Size: 896
+Depends: php8.5-pdo-sqlsrv (= 5.13.3+debian~12)
 Priority: optional
 Section: debug
-Filename: pool/main/p/php-pdo-sqlsrv/php8.5-pdo-sqlsrv-dbgsym_5.13.1+debian~12_amd64.deb
-Size: 838958
-SHA256: 9751a3638abcc036a8d2ddd876fe571b4f146235034c81d5179a4808888ef387
-SHA1: 16b8a06ebf91e4463621a9ff88d9396d4f89465a
-MD5sum: f0038d12c2956101153b787a56cb9f7f
+Filename: pool/main/p/php-pdo-sqlsrv/php8.5-pdo-sqlsrv-dbgsym_5.13.3+debian~12_amd64.deb
+Size: 849142
+SHA256: 6cd69917ffd877dd8554f2c3fdd7fd515dee20c7ab3e7696518bfce6a1f86838
+SHA1: db999f332d78edacb523b7506c62ac39a59d1484
+MD5sum: f96bfc0cee6f92d3bab70bb258e8509c
 Description: debug symbols for php8.5-pdo-sqlsrv
-Build-Ids: f4ecb6fca637b6cd583f31205047af6272fd4dfb
+Build-Ids: 8619e0fe4b98731c5437ef184e5058475b98f616
 Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 
 Package: php8.5-runkit7

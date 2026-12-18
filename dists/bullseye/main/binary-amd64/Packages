@@ -206,29 +206,27 @@ Replaces: odbcinst1, odbcinst1debian1 (<< 2.3.7), unixodbc (<< 2.3.7)
 Filename: pool/main/u/unixodbc/odbcinst_2.3.11-3_amd64.deb
 
 Package: php-pdo-sqlsrv
-Version: 5.13.1+debian~11
+Version: 5.13.3+debian~11
 Architecture: all
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
-Installed-Size: 12
+Installed-Size: 26
 Pre-Depends: php-common (>= 2:69~)
-Depends: php8.5-pdo-sqlsrv
+Depends: phpapi-20190902
 Recommends: ghostscript, ttf-dejavu-core
 Homepage: https://pecl.php.net/package/pdo_sqlsrv
 Priority: optional
 Section: php
-Filename: pool/main/p/php-pdo-sqlsrv/php-pdo-sqlsrv_5.13.1+debian~11_all.deb
-Size: 4050
-SHA256: b4bb79732f4298a158b4688a0cd3a8983d54d34d34085777a4029c461dc1eca0
-SHA1: 979066435ed3b9a66e639ccf669a0e1a06af34fc
-MD5sum: e1c198e686bff38b3269fb4c532cca17
+Filename: pool/main/p/php-pdo-sqlsrv/php-pdo-sqlsrv_5.13.3+debian~11_all.deb
+Size: 4884
+SHA256: 0c8222a4f534fa35a5ba8b72147ff84a0ec8ace1c4e14820742947886158c75b
+SHA1: 95ec9189c6d784cb2bedb49ceb9bf579f879a0b4
+MD5sum: fb1b2aa17561ec9ee403d2ed013ae93c
 Description: pdo_sqlsrv module for PHP
  .
  .
  PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
  open source general-purpose scripting language that is especially suited
  for web development and can be embedded into HTML.
- .
- This is empty package that depends on default PHP version.
 Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 
 Package: php-pdo-sqlsrv-all-dev
