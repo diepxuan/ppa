@@ -235,21 +235,21 @@ Description: runkit7 module for PHP
 Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 
 Package: php-sqlsrv
-Version: 5.13.1+debian~13
+Version: 5.13.3+debian~13
 Architecture: all
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
-Installed-Size: 12
+Installed-Size: 11
 Pre-Depends: php-common (>= 2:69~)
-Depends: php8.5-sqlsrv
+Depends: php8.6-sqlsrv
 Recommends: ghostscript, ttf-dejavu-core
 Homepage: https://pecl.php.net/package/sqlsrv
 Priority: optional
 Section: php
-Filename: pool/main/p/php-sqlsrv/php-sqlsrv_5.13.1+debian~13_all.deb
-Size: 4040
-SHA256: 606b393918ce47920ecd62d5a2cb718449214edcf0dbb03edbe8058ed0d1a90f
-SHA1: 1a673d04a9d2c47fee6cb9c8228a67a1d69f4b3c
-MD5sum: 54d372a0daf490e7adbc646425882666
+Filename: pool/main/p/php-sqlsrv/php-sqlsrv_5.13.3+debian~13_all.deb
+Size: 3742
+SHA256: b07868665fd5a5bdede3dbd32b52cae8f632ffd1cb586650bf3f5a624ec7abea
+SHA1: d80677739376351b3c7484d0c1780c88b316eea7
+MD5sum: 60051de7ea1c62c3d77bbbf3f81c2994
 Description: sqlsrv module for PHP
  .
  .
@@ -262,21 +262,21 @@ Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 
 Package: php-sqlsrv-all-dev
 Source: php-sqlsrv
-Version: 5.13.1+debian~13
+Version: 5.13.3+debian~13
 Architecture: all
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
-Installed-Size: 12
+Installed-Size: 11
 Pre-Depends: php-common (>= 2:69~)
-Depends: php8.5-sqlsrv (>= 5.13.1+debian~13~), php8.4-sqlsrv (>= 5.13.1+debian~13~), php8.3-sqlsrv (>= 5.13.1+debian~13~), php-all-dev
+Depends: php8.3-sqlsrv (>= 5.13.3+debian~13~), php8.4-sqlsrv (>= 5.13.3+debian~13~), php8.5-sqlsrv (>= 5.13.3+debian~13~), php-all-dev
 Recommends: ghostscript, ttf-dejavu-core
 Homepage: https://pecl.php.net/package/sqlsrv
 Priority: optional
 Section: php
-Filename: pool/main/p/php-sqlsrv/php-sqlsrv-all-dev_5.13.1+debian~13_all.deb
-Size: 4082
-SHA256: f97830a9ec52b3f860ef7a1127d72f22d66f45027c636c8335f31b8e5575712c
-SHA1: 9f9c542f0f6e24073effa1d27da54f4b417c1690
-MD5sum: 3f4b1388fb9a48ee863671764ea9312f
+Filename: pool/main/p/php-sqlsrv/php-sqlsrv-all-dev_5.13.3+debian~13_all.deb
+Size: 3780
+SHA256: 2a6eb4a2b5b83cad760b513dcd932c5923f24cd8d6dae63e9c3acf5a1aa2d532
+SHA1: b28a24069ba67770fec6a79cfda199969fdf8345
+MD5sum: e35d95e93c47b30892200d57dbb5b895
 Description: sqlsrv module for PHP
  .
  .

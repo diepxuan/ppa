@@ -270,21 +270,21 @@ Description: runkit7 module for PHP
 Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 
 Package: php-sqlsrv
-Version: 5.13.1+debian~12
+Version: 5.13.3+debian~12
 Architecture: all
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 Installed-Size: 12
 Pre-Depends: php-common (>= 2:69~)
-Depends: php8.5-sqlsrv
+Depends: php8.6-sqlsrv
 Recommends: ghostscript, ttf-dejavu-core
 Homepage: https://pecl.php.net/package/sqlsrv
 Priority: optional
 Section: php
-Filename: pool/main/p/php-sqlsrv/php-sqlsrv_5.13.1+debian~12_all.deb
-Size: 4040
-SHA256: 8f8b138c93b814a6d16347c282b3a88531f613a9fac1b34d23704f0a15883ac8
-SHA1: a86d8141a6d1ff75f2fa1e4169b1e51c30fa3ce8
-MD5sum: c0dd1a077a00730c44fde8b4d19bc096
+Filename: pool/main/p/php-sqlsrv/php-sqlsrv_5.13.3+debian~12_all.deb
+Size: 3734
+SHA256: 41565183a1983108df52b2fba739e2dca5dfee86d8a2c17f6bc09a3eefced2de
+SHA1: 0532daf1846c213acc268fff51f3af0591c88359
+MD5sum: 2f87aeba0c4a3d6d299d08d3e9551ba8
 Description: sqlsrv module for PHP
  .
  .
@@ -297,21 +297,21 @@ Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 
 Package: php-sqlsrv-all-dev
 Source: php-sqlsrv
-Version: 5.13.1+debian~12
+Version: 5.13.3+debian~12
 Architecture: all
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 Installed-Size: 12
 Pre-Depends: php-common (>= 2:69~)
-Depends: php8.5-sqlsrv (>= 5.13.1+debian~12~), php8.4-sqlsrv (>= 5.13.1+debian~12~), php8.3-sqlsrv (>= 5.13.1+debian~12~), php-all-dev
+Depends: php8.3-sqlsrv (>= 5.13.3+debian~12~), php8.4-sqlsrv (>= 5.13.3+debian~12~), php8.5-sqlsrv (>= 5.13.3+debian~12~), php-all-dev
 Recommends: ghostscript, ttf-dejavu-core
 Homepage: https://pecl.php.net/package/sqlsrv
 Priority: optional
 Section: php
-Filename: pool/main/p/php-sqlsrv/php-sqlsrv-all-dev_5.13.1+debian~12_all.deb
-Size: 4078
-SHA256: 5a54da9ebd524321d0d62bbdfd27ea8783cff46aba71f1699dadebdf08959f7d
-SHA1: 9f7cdaf88806a3a91234d6a6846bc62175752358
-MD5sum: 6e2a06682d8ce9368c54ada424c786b0
+Filename: pool/main/p/php-sqlsrv/php-sqlsrv-all-dev_5.13.3+debian~12_all.deb
+Size: 3772
+SHA256: e8c52a820235f1de2213e461e6fcaf7f59a92bfb7f74f26e0b3d2bf25ca615ff
+SHA1: 10acd2422e223c77a2f11d772e202b62e18f6845
+MD5sum: 87ab1ff4545e03bd679c34df4dd91365
 Description: sqlsrv module for PHP
  .
  .
@@ -888,24 +888,24 @@ Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 
 Package: php8.3-sqlsrv
 Source: php-sqlsrv
-Version: 5.13.1+debian~12
+Version: 5.13.3+debian~12
 Architecture: amd64
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
-Installed-Size: 370
+Installed-Size: 326
 Pre-Depends: php-common (>= 2:69~)
-Depends: php8.3-common, phpapi-20230831, libc6 (>= 2.25), libgcc-s1 (>= 3.0), libodbc2 (>= 2.3.1), libodbcinst2 (>= 2.3.1), libstdc++6 (>= 11)
+Depends: php8.3-common, phpapi-20230831, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libodbc2 (>= 2.3.1), libodbcinst2 (>= 2.3.1), libstdc++6 (>= 11)
 Recommends: ghostscript, ttf-dejavu-core
-Breaks: php-sqlsrv (<< 5.13.1+debian~12~)
-Replaces: php-sqlsrv (<< 5.13.1+debian~12~)
+Breaks: php-sqlsrv (<< 5.13.3+debian~12~)
+Replaces: php-sqlsrv (<< 5.13.3+debian~12~)
 Provides: php-sqlsrv
 Homepage: https://pecl.php.net/package/sqlsrv
 Priority: optional
 Section: php
-Filename: pool/main/p/php-sqlsrv/php8.3-sqlsrv_5.13.1+debian~12_amd64.deb
-Size: 142996
-SHA256: 714fa92d056cf795d4ba30fd0aff88400e85375bb23197ed19a56d8746f03568
-SHA1: 497efaf95d4d9eb7f6cd1961b03a2fa1206577ae
-MD5sum: 6051efc4de41f3e4e0b1a67cfd36e247
+Filename: pool/main/p/php-sqlsrv/php8.3-sqlsrv_5.13.3+debian~12_amd64.deb
+Size: 131004
+SHA256: 0cf93d474d3ffd39566f3fd96a50fd5fe429ce1d9c30aec672917e67668e2e1d
+SHA1: 55a9e457e9db8014cda0ad62c5d6340a5d3b52b5
+MD5sum: 73498d4a17ade0e0cbaeb0c1e92b1aa9
 Description: sqlsrv module for PHP
  .
  .
@@ -916,21 +916,21 @@ Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 
 Package: php8.3-sqlsrv-dbgsym
 Source: php-sqlsrv
-Version: 5.13.1+debian~12
+Version: 5.13.3+debian~12
 Auto-Built-Package: debug-symbols
 Architecture: amd64
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
-Installed-Size: 850
-Depends: php8.3-sqlsrv (= 5.13.1+debian~12)
+Installed-Size: 860
+Depends: php8.3-sqlsrv (= 5.13.3+debian~12)
 Priority: optional
 Section: debug
-Filename: pool/main/p/php-sqlsrv/php8.3-sqlsrv-dbgsym_5.13.1+debian~12_amd64.deb
-Size: 803470
-SHA256: be6aa4bb988cb5ed624e5c8cf15dc5de90189e54475a41e873e40f030aa87095
-SHA1: b2a38f4705ac9b2e1c1bd96fcc3d875206ffc081
-MD5sum: 0a5f321c9982c150932a5cad49bd56c1
+Filename: pool/main/p/php-sqlsrv/php8.3-sqlsrv-dbgsym_5.13.3+debian~12_amd64.deb
+Size: 813386
+SHA256: ce9d06688de8ac89549acd9845c5de97a83f4fec6fdaf417a503b90d2bdf40f1
+SHA1: a5afdf76d01c1462aac1198b62c3e4cd3198bcee
+MD5sum: fa0cc9fdfe5f920541b4fdab769920fa
 Description: debug symbols for php8.3-sqlsrv
-Build-Ids: 8c0440bcbedf748905f713c05b76a0c0b5ada1fc
+Build-Ids: d93e54e9b9778e7f08a2a39fd1919fd017619987
 Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 
 Package: php8.4-pdo-sqlsrv
@@ -1029,24 +1029,24 @@ Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 
 Package: php8.4-sqlsrv
 Source: php-sqlsrv
-Version: 5.13.1+debian~12
+Version: 5.13.3+debian~12
 Architecture: amd64
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
-Installed-Size: 370
+Installed-Size: 326
 Pre-Depends: php-common (>= 2:69~)
-Depends: php8.4-common, phpapi-20240924, libc6 (>= 2.25), libgcc-s1 (>= 3.0), libodbc2 (>= 2.3.1), libodbcinst2 (>= 2.3.1), libstdc++6 (>= 11)
+Depends: php8.4-common, phpapi-20240924, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libodbc2 (>= 2.3.1), libodbcinst2 (>= 2.3.1), libstdc++6 (>= 11)
 Recommends: ghostscript, ttf-dejavu-core
-Breaks: php-sqlsrv (<< 5.13.1+debian~12~)
-Replaces: php-sqlsrv (<< 5.13.1+debian~12~)
+Breaks: php-sqlsrv (<< 5.13.3+debian~12~)
+Replaces: php-sqlsrv (<< 5.13.3+debian~12~)
 Provides: php-sqlsrv
 Homepage: https://pecl.php.net/package/sqlsrv
 Priority: optional
 Section: php
-Filename: pool/main/p/php-sqlsrv/php8.4-sqlsrv_5.13.1+debian~12_amd64.deb
-Size: 143096
-SHA256: 564657f2fbdc17562111d62fe448b611eaaf024dfd6f366173309e9a824f2ced
-SHA1: 93ed2e3362cbbb0c77d23961f1aa2436faad00e7
-MD5sum: e41a1b26de05874ecf02d4e2a3651878
+Filename: pool/main/p/php-sqlsrv/php8.4-sqlsrv_5.13.3+debian~12_amd64.deb
+Size: 131166
+SHA256: 6753e200bb7130c3e5135c990d61a72187cee985285bc0111e73e75da617bdcf
+SHA1: 5fe0343b963baf18388b99ea960a3b432d06c354
+MD5sum: d6bfdf993d972e6a0c21ff829d9c17c8
 Description: sqlsrv module for PHP
  .
  .
@@ -1057,21 +1057,21 @@ Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 
 Package: php8.4-sqlsrv-dbgsym
 Source: php-sqlsrv
-Version: 5.13.1+debian~12
+Version: 5.13.3+debian~12
 Auto-Built-Package: debug-symbols
 Architecture: amd64
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
-Installed-Size: 866
-Depends: php8.4-sqlsrv (= 5.13.1+debian~12)
+Installed-Size: 876
+Depends: php8.4-sqlsrv (= 5.13.3+debian~12)
 Priority: optional
 Section: debug
-Filename: pool/main/p/php-sqlsrv/php8.4-sqlsrv-dbgsym_5.13.1+debian~12_amd64.deb
-Size: 819884
-SHA256: 2176f16fba6abd9b294517deebcef545f9f7a606eea5f7edfc02bbf6c8e2df73
-SHA1: 8e7b62e1543aefd90f743967e2e727464bc5836c
-MD5sum: 1c7455a43dc64c046767df8ef8a67481
+Filename: pool/main/p/php-sqlsrv/php8.4-sqlsrv-dbgsym_5.13.3+debian~12_amd64.deb
+Size: 829560
+SHA256: 5358d62503a19153d66dbcb83b4dc072ac586917c86dfa04dbf85fda9aca8146
+SHA1: 9274b896f1b76e2c36fc06ac00d4b5ac01147ade
+MD5sum: f00f2e65ceb654d9081c4100cbc14045
 Description: debug symbols for php8.4-sqlsrv
-Build-Ids: cfda6bfd9cc42be57c95ce992a16e5827aaac1a2
+Build-Ids: 9a5f1f50d83e6263be63857626cbfcabd7df9689
 Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 
 Package: php8.5-pdo-sqlsrv
@@ -1170,24 +1170,24 @@ Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 
 Package: php8.5-sqlsrv
 Source: php-sqlsrv
-Version: 5.13.1+debian~12
+Version: 5.13.3+debian~12
 Architecture: amd64
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
-Installed-Size: 370
+Installed-Size: 326
 Pre-Depends: php-common (>= 2:69~)
-Depends: php8.5-common, phpapi-20250925, libc6 (>= 2.25), libgcc-s1 (>= 3.0), libodbc2 (>= 2.3.1), libodbcinst2 (>= 2.3.1), libstdc++6 (>= 11)
+Depends: php8.5-common, phpapi-20250925, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libodbc2 (>= 2.3.1), libodbcinst2 (>= 2.3.1), libstdc++6 (>= 11)
 Recommends: ghostscript, ttf-dejavu-core
-Breaks: php-sqlsrv (<< 5.13.1+debian~12~)
-Replaces: php-sqlsrv (<< 5.13.1+debian~12~)
+Breaks: php-sqlsrv (<< 5.13.3+debian~12~)
+Replaces: php-sqlsrv (<< 5.13.3+debian~12~)
 Provides: php-sqlsrv
 Homepage: https://pecl.php.net/package/sqlsrv
 Priority: optional
 Section: php
-Filename: pool/main/p/php-sqlsrv/php8.5-sqlsrv_5.13.1+debian~12_amd64.deb
-Size: 143098
-SHA256: 25695713b9f7586dc8bbe651959bfe9830bc8e7635d8e7494a70a10549900317
-SHA1: bf90785fab72f0b388403ffc7941614ed6d86a07
-MD5sum: 8c26ae844b31dd4e551c740fb01e023c
+Filename: pool/main/p/php-sqlsrv/php8.5-sqlsrv_5.13.3+debian~12_amd64.deb
+Size: 131170
+SHA256: 07b8b746949da742747b5854743594d6a361452fff504a13880d86f33d607858
+SHA1: bc9846b0d1418e331385042d9da54a99f475fc4c
+MD5sum: 49419307e3488209e4c9fc827ee50383
 Description: sqlsrv module for PHP
  .
  .
@@ -1198,20 +1198,20 @@ Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 
 Package: php8.5-sqlsrv-dbgsym
 Source: php-sqlsrv
-Version: 5.13.1+debian~12
+Version: 5.13.3+debian~12
 Auto-Built-Package: debug-symbols
 Architecture: amd64
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
-Installed-Size: 860
-Depends: php8.5-sqlsrv (= 5.13.1+debian~12)
+Installed-Size: 871
+Depends: php8.5-sqlsrv (= 5.13.3+debian~12)
 Priority: optional
 Section: debug
-Filename: pool/main/p/php-sqlsrv/php8.5-sqlsrv-dbgsym_5.13.1+debian~12_amd64.deb
-Size: 812792
-SHA256: 41629dabaedeac0e0ba84560ab4cc882cf98eea6cd4cacd7d589ff0100b8a2b8
-SHA1: fb4d6531c5934585e32f81565800beeeb3766327
-MD5sum: 3254e50619cb4544ae04f78da9663786
+Filename: pool/main/p/php-sqlsrv/php8.5-sqlsrv-dbgsym_5.13.3+debian~12_amd64.deb
+Size: 823744
+SHA256: 0cb89e9b98584fc10519b69ab1be81548cbf9e168a043b4e307c47912a17dc83
+SHA1: 8e5250ac9cc9a1758893ec752c1a3bc40530b371
+MD5sum: a55f518d2fe70373a57a362335b06fa5
 Description: debug symbols for php8.5-sqlsrv
-Build-Ids: ae3d7db1c1607df3e51f1ae1ab2b129272475673
+Build-Ids: 826ea2698ada585f9c1da5be8cbb29b23573bbad
 Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 
