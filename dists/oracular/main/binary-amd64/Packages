@@ -149,3 +149,84 @@ Conflicts: libodbc1-utf16, odbcinst-utf16, odbcinst1debian2-utf16, unixodbc-utf1
 Depends: libc6 (>= 2.19), libstdc++6 (>= 4.8.2), libkrb5-3, openssl, debconf (>= 0.5), unixodbc (>= 2.3.1), odbcinst
 Filename: pool/main/m/msodbcsql18/msodbcsql18_18.5.1.1-1_amd64.deb
 
+Package: php-runkit7
+Version: 4.0.0a7+ubuntu~24.10
+Architecture: all
+Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
+Installed-Size: 11
+Pre-Depends: php-common (>= 2:69~)
+Depends: php8.3-runkit7
+Recommends: ghostscript, ttf-dejavu-core
+Homepage: https://pecl.php.net/package/runkit7
+Priority: optional
+Section: php
+Filename: pool/main/p/php-runkit7/php-runkit7_4.0.0a7+ubuntu~24.10_all.deb
+Size: 3372
+SHA256: 0306f351a4395f703faabf5269e983c4401859055f9e8e6126fd4fb2fa3aefc0
+SHA1: 85f95298a4c66a13f5874f4be7e25bd44ad4eca0
+MD5sum: 1c08dba35ff43c49d2086d3b3607e8f1
+Description: runkit7 module for PHP
+ .
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+ .
+ This is empty package that depends on default PHP version.
+Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
+
+Package: php-runkit7-all-dev
+Source: php-runkit7
+Version: 4.0.0a7+ubuntu~24.10
+Architecture: all
+Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
+Installed-Size: 11
+Pre-Depends: php-common (>= 2:69~)
+Depends: php8.3-runkit7 (>= 4.0.0a7+ubuntu~24.10~), php-all-dev
+Recommends: ghostscript, ttf-dejavu-core
+Homepage: https://pecl.php.net/package/runkit7
+Priority: optional
+Section: php
+Filename: pool/main/p/php-runkit7/php-runkit7-all-dev_4.0.0a7+ubuntu~24.10_all.deb
+Size: 3398
+SHA256: d8b95d0ee9c65496bbaeda93d7ef1e5b001d95605104af30abc3f72de318bb6c
+SHA1: 7b1c4819c9145673563c5390bda5f7c8d1723e7e
+MD5sum: 751e77507b9cba5fd80d451a643a58b3
+Description: runkit7 module for PHP
+ .
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+ .
+ This is empty package that depends on all PHP versions.
+Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
+
+Package: php8.3-runkit7
+Source: php-runkit7
+Version: 4.0.0a7+ubuntu~24.10
+Architecture: amd64
+Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
+Installed-Size: 108
+Pre-Depends: php-common (>= 2:69~)
+Depends: php8.3-common, phpapi-20230831, libc6 (>= 2.14)
+Recommends: ghostscript, ttf-dejavu-core
+Breaks: php-runkit7 (<< 4.0.0a7+ubuntu~24.10~)
+Replaces: php-runkit7 (<< 4.0.0a7+ubuntu~24.10~)
+Provides: php-runkit7
+Homepage: https://pecl.php.net/package/runkit7
+Priority: optional
+Section: php
+Filename: pool/main/p/php-runkit7/php8.3-runkit7_4.0.0a7+ubuntu~24.10_amd64.deb
+Size: 39234
+SHA256: 173fbbbb2f41376caee06335c7541d8db5d3ccc95bd8bffbf7ba3d417f6a3ec0
+SHA1: ba570151d298baa345809eb889386f950e1806ea
+MD5sum: 3929ad2237ebc54daa28f73a8c1482ff
+Description: runkit7 module for PHP
+ .
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
+

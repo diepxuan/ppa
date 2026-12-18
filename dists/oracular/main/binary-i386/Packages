@@ -93,3 +93,56 @@ MD5sum: 2b8b1bdae3b5360d0aaea18ef587db53
 Description: Transitional package for ductn-m2
  This package safely migrates existing m2 installations to ductn-m2.
 
+Package: php-runkit7
+Version: 4.0.0a7+ubuntu~24.10
+Architecture: all
+Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
+Installed-Size: 11
+Pre-Depends: php-common (>= 2:69~)
+Depends: php8.3-runkit7
+Recommends: ghostscript, ttf-dejavu-core
+Homepage: https://pecl.php.net/package/runkit7
+Priority: optional
+Section: php
+Filename: pool/main/p/php-runkit7/php-runkit7_4.0.0a7+ubuntu~24.10_all.deb
+Size: 3372
+SHA256: 0306f351a4395f703faabf5269e983c4401859055f9e8e6126fd4fb2fa3aefc0
+SHA1: 85f95298a4c66a13f5874f4be7e25bd44ad4eca0
+MD5sum: 1c08dba35ff43c49d2086d3b3607e8f1
+Description: runkit7 module for PHP
+ .
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+ .
+ This is empty package that depends on default PHP version.
+Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
+
+Package: php-runkit7-all-dev
+Source: php-runkit7
+Version: 4.0.0a7+ubuntu~24.10
+Architecture: all
+Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
+Installed-Size: 11
+Pre-Depends: php-common (>= 2:69~)
+Depends: php8.3-runkit7 (>= 4.0.0a7+ubuntu~24.10~), php-all-dev
+Recommends: ghostscript, ttf-dejavu-core
+Homepage: https://pecl.php.net/package/runkit7
+Priority: optional
+Section: php
+Filename: pool/main/p/php-runkit7/php-runkit7-all-dev_4.0.0a7+ubuntu~24.10_all.deb
+Size: 3398
+SHA256: d8b95d0ee9c65496bbaeda93d7ef1e5b001d95605104af30abc3f72de318bb6c
+SHA1: 7b1c4819c9145673563c5390bda5f7c8d1723e7e
+MD5sum: 751e77507b9cba5fd80d451a643a58b3
+Description: runkit7 module for PHP
+ .
+ .
+ PHP (recursive acronym for PHP: Hypertext Preprocessor) is a widely-used
+ open source general-purpose scripting language that is especially suited
+ for web development and can be embedded into HTML.
+ .
+ This is empty package that depends on all PHP versions.
+Original-Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
+
