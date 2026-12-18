@@ -86,18 +86,17 @@ jobs:
           EOF
 
           gpg --list-secret-keys --keyid-format=long
-          gpg --export "$GPG_KEY_ID" > key.gpg
-          gpg --export "$GPG_KEY_ID" > keyrings/diepxuan.gpg
+
+          # KHÔNG export/commit key.gpg và keyrings/diepxuan.gpg ở đây.
+          # Key công khai là artifact cố định (binding 2025-03-31, đã verify
+          # bằng sqv cho cả InRelease cũ lẫn mới). Secret key trong CI đã bị
+          # ký lại binding tại 2026-12-18 và không thể backdate về mốc cũ
+          # (`gpg: Time conflict`), nên export từ secret sẽ ghi đè bản ổn định
+          # bằng bản binding mới và tái hiện lại lỗi sqv "not bound".
+          # Chỉ in binding hiện tại để kiểm tra.
+          echo "Binding timestamp của secret key:"
+          gpg --with-colons --list-secret-keys "$GPG_KEY_ID" 2>/dev/null |
+            awk -F: '/^uid/ { print "  uid binding = " $6 }'
         env:
           GPG_KEY: ${{ secrets.GPG_KEY }}
           GPG_KEY_ID: ${{ secrets.GPG_KEY_ID }}
-      - name: Push changes to GitHub
-        run: |
-          git add key.gpg
-          git commit -m "${GIT_COMMITTER_MESSAGE:-'Auto-commit extend GPG expire'}" || true
-          if ! git push; then
-            git stash
-            git pull --rebase
-            git stash pop
-            git push || true
-          fi
