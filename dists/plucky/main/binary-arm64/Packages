@@ -74,6 +74,22 @@ MD5sum: 07aad470ae9cb6645ad269171910a7bc
 Description: DiepXuan Laravel CLI wrapper
  Provides the lar command and forwards arguments to ductn php:lar.
 
+Package: ductn-ll
+Version: 1:1.0.0+ppa~1+ubuntu~25.04
+Architecture: all
+Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
+Installed-Size: 10
+Homepage: https://ppa.diepxuan.com
+Priority: optional
+Section: utils
+Filename: pool/main/d/ductn-ll/ductn-ll_1.0.0+ppa~1+ubuntu~25.04_all.deb
+Size: 1374
+SHA256: 6a9fa70abe62784da57873ce53749f5ec01bd3c77d305ac1fddc920b4c613579
+SHA1: 79723f6798d14d7cd050ac1ff1f2061b8f2f7fbe
+MD5sum: b8dad0dbfea2a0a82710b4cf042cd104
+Description: DiepXuan ll command wrapper
+ Provides the ll command as a convenient ls -lah wrapper.
+
 Package: ductn-m2
 Version: 1.0.0+ubuntu~25.04
 Architecture: all

@@ -57,24 +57,20 @@ Description: DiepXuan Laravel CLI wrapper
  Provides the lar command and forwards arguments to ductn php:lar.
 
 Package: ductn-ll
-Source: diepxuan
-Version: 5.7.0+ubuntu~24.04
-Architecture: amd64
+Version: 1:1.0.0+ppa~1+ubuntu~24.04
+Architecture: all
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
-Installed-Size: 16
+Installed-Size: 10
 Homepage: https://ppa.diepxuan.com
 Priority: optional
-Section: devel
-Filename: pool/main/d/diepxuan/ductn-ll_5.7.0+ubuntu~24.04_amd64.deb
-Size: 8046
-SHA256: 264be92d4d9697f379869e2b65477ef8313cea991e51474b76eb80355784f112
-SHA1: 6ed179bc820cf730a0ac281d94552243b4253862
-MD5sum: 94517b1e0413a8d05021ceeb7d8727e5
-Description: A package to provide the 'll' command (like ls -l).
-  This package provides the 'll' command, which behaves like 'ls -l'.
-  If the user already has an alias for 'll', it will use that instead.
-  Private package for DiepXuan Co.,Ltd
-  Building by Tran Ngoc Duc
+Section: utils
+Filename: pool/main/d/ductn-ll/ductn-ll_1.0.0+ppa~1+ubuntu~24.04_all.deb
+Size: 1370
+SHA256: 94070b333c783e50dca2c8b957e642570682df205bf2f63a3733661c3d6c5a11
+SHA1: 113d0d536634cccda9103f276d73ac186d00b6f3
+MD5sum: 69684168ca92322ce81e2eaff05fa0d1
+Description: DiepXuan ll command wrapper
+ Provides the ll command as a convenient ls -lah wrapper.
 
 Package: ductn-m2
 Version: 1.0.0+ubuntu~24.04
