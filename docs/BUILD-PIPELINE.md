@@ -386,6 +386,22 @@ python3 scripts/gen-package-versions.py --check
 Script đọc `dists/*/main/binary-amd64/Packages` và so với bảng trong
 `docs/Packages.md`. Lệch thì fail, kèm hướng dẫn chạy `--write`.
 
+### 6.2a `php-ext` — một nguồn cho 3 repo PHP
+
+`diepxuan/php-ext` là nguồn chung của nhóm php. Workflow của nó (job
+`package-sync`) chép hai chiều:
+
+- push vào `php-ext` `main` → push sang `php-runkit7`, `php-sqlsrv`, `php-pdo_sqlsrv`
+- push ở repo con → merge `php-ext/main` về rồi push lại `php-ext`
+
+Kiểm chứng: sau khi merge vào `php-ext` (run `50278349887`), cả 3 repo con có
+đúng commit đó; `src/php-ext` và 3 submodule php trong repo này được bump bằng
+một commit `chore: sync php-ext submodule: ...`.
+
+Điều kiện chạy phải là `push` trên `main`. Trước đây không có điều kiện nên
+PR cũng chạy `package-sync` và force-push sang 3 repo con (run `25239075578`,
+event=pull_request).
+
 ### 6.2 `reprepro-remove.yml`
 
 Dùng khi cần xoá một bản khỏi index (ví dụ bản cũ có version cao hơn bản mới).
@@ -419,6 +435,15 @@ Bảng dưới là những lỗi đã làm hỏng CI thật, ghi lại để kh�
 | 8 | 7/10 distro fail cùng lúc | probe EOL dùng `curl` mà container không có → đổi nhầm distro còn sống | probe bằng output của chính `apt-get update` |
 | 9 | `is not signed` | archive.debian.org ký bằng key đã nghỉ | thêm `Acquire::AllowInsecureRepositories=true` |
 | 10 | `Package 'qemu-user-static' has no installation candidate` | gói bị bỏ từ Ubuntu 24.04 | dùng `docker/setup-qemu-action`, chỉ khi arch khác amd64 |
+| 11 | `dh: error: debhelper compat level specified both in debian/compat and via build-dependency on debhelper-compat` | php-* vừa có `debian/compat` vừa khai `debhelper-compat` | chỉ khai một chỗ; đã xoá file `debian/compat` |
+| 12 | `E: The repository '... bullseye Release' does not have a Release file` không xuất hiện, nhưng `E: Failed to fetch ... 404` ở bước install | bullseye vẫn 200 cho `dists/.../Release`, chỉ `.deb` 404 | chuyển archive theo **codename** (`buster\|bullseye`), không chờ `apt-get update` báo lỗi |
+| 13 | `build-essential : Depends: libc6-dev but it is not going to be installed` trên buster sau khi đã chuyển archive | suite security của buster tên `buster/updates`, không phải `buster-security`; xoá nhầm là mất `libc6-dev` bản mới | tên suite theo codename: buster→`buster/updates`, bullseye→`bullseye-security` |
+| 14 | `sed: -e expression #N, char 2: unterminated 's' command` | `run_as_sudo` dùng `$@` không quote → biểu thức sed có dấu cách bị tách arg | quote `"$@"` |
+| 15 | `gzip: stdin: not in gzip format` khi tải nguồn php | GitHub API hết hạn mức (60/giờ/IP dùng chung) → `stability` rỗng → tải trang 404 | kiểm `gzip -t`, fallback `git clone` đúng thư mục `<name>-<release>` |
+| 16 | `ERROR: Could not find a version that satisfies websockets>=12` | `websockets>=12` cần Python ≥3.8; buster có 3.7, bionic 3.6 | thêm `python_version >= "3.8"` marker vào requirements |
+| 17 | php 10/10 distro fail từ một commit | `debian/compat` thêm ngày 2026-05-02, không ai thấy vì index vẫn phục vụ bản cũ | kiểm tra job count; đừng chỉ xem index |
+| 18 | `package-sync` force-push sang repo con khi PR | job không có điều kiện event | `if: github.event_name == 'push' && github.ref == 'refs/heads/main'` |
+| 19 | Sync php bump submodule package khác | `git submodule update --remote` toàn bộ + `git add src/` | chỉ update 4 submodule php |
 
 Hai bẫy đáng nhớ nhất:
 

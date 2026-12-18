@@ -134,7 +134,7 @@ build.sh + dpkg-buildpackage  submodule trong ppa      .deb vào pool/ + dists/
 
 | Giai đoạn | Workflow | Chạy ở đâu |
 |---|---|---|
-| 1. Build & Test | `src/diepxuan/<package>/.github/workflows/main.yml`, gọi `src/diepxuan/build.sh` | repo nguồn |
+| 1. Build & Test | `src/diepxuan/<package>/.github/workflows/main.yml`, gọi `src/build.sh` **bên trong repo nguồn** | repo nguồn |
 | 2. Publish | `src/github/.github/workflows/debian-package-publish.yml` | repo nguồn |
 | 3. Repository Update | `src/github/.github/workflows/debian-package-ppa.yml`, orchestrate bởi `.github/workflows/main.yml` | repo này |
 
@@ -142,19 +142,41 @@ build.sh + dpkg-buildpackage  submodule trong ppa      .deb vào pool/ + dists/
 
 1. `detect-changes` — đọc `git submodule status`, lọc `src/diepxuan/*`, so
    `git diff origin/main...HEAD`. `workflow_dispatch` thì build tất cả.
-2. `package-build` — matrix `max-parallel: 1`, gọi workflow dùng chung
-   `diepxuan/.github/.github/workflows/debian-package-ppa.yml@main` với
+2. `package-build` — matrix **không giới hạn song song**, gọi workflow dùng
+   chung `diepxuan/.github/.github/workflows/debian-package-ppa.yml@main` với
    `module: ${{ matrix.package }}`.
 3. Secrets cần: `GPG_KEY`, `GPG_KEY_ID`, `GIT_COMMITTER_EMAIL`, `SSH_ID_RSA`.
 
-`src/diepxuan/build.sh` (5137 byte) là script build thật: cấu hình APT
-noninteractive, timezone `Asia/Ho_Chi_Minh`, cài dependency build, import GPG
-từ `GPG_KEY`, tính `version` từ `debian/changelog` rồi ghép
-`$version+$DISTRIB$RELEASE`, chạy `dpkg-buildpackage --force-sign`, cuối cùng
-`dput` lên Launchpad `caothu91ppa`.
+### Script build nằm ở đâu
 
-Ghi chú: nhánh Launchpad trong `build.sh` là đường publish cũ, song song với
-đường reprepro hiện tại. Không xoá khi chưa xác nhận với Sếp.
+Có **9** `build.sh` trong workspace, chia 5 nhóm khác nhau:
+
+| Nhóm | File | Dòng | Sync |
+|---|---|---:|---|
+| legacy | `src/diepxuan/build.sh` (không workflow nào gọi) | 143 | — |
+| wrapper | `ductn-lar`, `ductn-m2` (2 bản chỉ khác tên) | 394 | tay |
+| tổng hợp | `management` | 659 | — |
+| php | `php-ext` + `php-sqlsrv`, `php-pdo_sqlsrv`, `php-runkit7` | 564 | 1 nguồn: `php-ext` |
+| keyring | `diepxuan-archive-keyring` | 413 | — |
+
+Số dòng đo tại các pin submodule hiện tại (`df639ff` cho nhóm php, `7a5ad78`
+cho management, ...).
+
+Nhóm php có **một nguồn**: `diepxuan/php-ext`. Phát hiện dữ kiện, không đoán:
+`.github/workflows/main.yml` của `php-ext` có job `package-sync`, trên push vào
+`main` thì push sang 3 repo con, còn push ở repo con thì merge về. Đã kiểm chứng
+bằng run `50278349887`: sau khi merge vào `php-ext`, 3 repo con nhận đúng commit
+đó và `src/php-ext` + 3 submodule php trong repo này được bump trong một commit
+sync. Workflow này trước đây chạy **cả trên `pull_request`** (run
+`25239075578`, event=pull_request, package-sync success) nên đã bị chặn lại.
+
+`src/diepxuan/build.sh` là bản cũ (dput lên Launchpad) và **không được gọi ở
+đâu** — workflow nguồn gọi `src/build.sh` trong chính repo đó. File này giữ
+lại làm tham chiếu lịch sử, xoá được nếu Sếp đồng ý.
+
+`dput` lên Launchpad `caothu91ppa` đã bị tắt ở mọi nơi (`DPUT_ENABLED=false` ở
+`management`, `php-ext`, `diepxuan-archive-keyring`; `ductn-lar`/`ductn-m2` bỏ
+hẳn). Kênh publish duy nhất là reprepro trong repo này.
 
 ---
 
