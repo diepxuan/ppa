@@ -48,7 +48,7 @@ Quy trình build/release → xem `TOOLS.md` §5 và `README.md`.
   quyết định protocol. Xung đột giữa hai file được giải quyết theo
   `AGENTS.md` §3, không có cơ chế tự phân xử từ runtime DSH.
 
-Chi tiết về git discipline và nguyên tắc hành vi → xem `AGENTS.md` §5.
+Chi tiết về git discipline và nguyên tắc hành vi → xem `AGENTS.md` §6.
 
 ---
 

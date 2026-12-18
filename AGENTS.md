@@ -175,7 +175,7 @@ Vì nhiều AI agent dùng chung workspace, luôn chạy `git status` trước k
 |--------|---------|
 | `src/` | Source packages |
 | `conf/` | PPA configuration |
-| `memory/` | Daily memory logs (chỉ đọc, không bắt buộc tạo) |
+| `memory/` | Daily memory logs — ghi hằng ngày (xem §2) |
 | `docs/` | Documentation |
 | `README.md` | Project overview |
 | `.github/workflows/` | GitHub Actions |

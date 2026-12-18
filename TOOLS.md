@@ -11,7 +11,7 @@ build/test. Đây là nguồn context cho tool-related task, không phải perso
 
 | Loại | Path |
 |------|------|
-| Config | `~/.dsh/` (profiles, machines.json) |
+| Config | `~/.dsh/` (profiles), `~/.dsh/remote-workspaces/machines.json` |
 | State | `~/.dsh/` |
 | Workspace | `/data/ppa` |
 | Sessions | `~/.dsh/sessions/` |
