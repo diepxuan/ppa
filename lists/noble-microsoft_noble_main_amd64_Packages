@@ -801,6 +801,19 @@ SHA256: 5d8f96b1f5b0a43167097cd5ff6520e98cb15f5e41d09f381a7c16d91626919f
 Size: 14694872
 Filename: pool/main/k/kubelet/kubelet_1.35.9-ubuntu24.04u13_amd64.deb
 
+Package: kubernetes-cri-tools
+Version: 1.37.0-ubuntu24.04u9
+Architecture: amd64
+Section: -
+Installed-Size: 59398
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Command-line tools for interacting with Kubernetes Container Runtime Interface (CRI), including crictl and critest.
+Homepage: https://github.com/kubernetes-sigs/cri-tools
+Depends: libc6 (>= 2.34), libssl3
+SHA256: cb1c3e75d1e64d6ca19c1198178c9c707b189c543e34c636576abc9dbe4d1a2e
+Size: 17397244
+Filename: pool/main/k/kubernetes-cri-tools/kubernetes-cri-tools_1.37.0-ubuntu24.04u9_amd64.deb
+
 Package: kubectl
 Version: 1.35.8-ubuntu24.04u20
 Architecture: amd64
@@ -1566,6 +1579,19 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: ef674a084a231d5d35b9a1689c080cab70f006aec8de63836ec732ecd328f7bc
 Size: 34122738
 Filename: pool/main/k/kubectl/kubectl_1.32.6-ubuntu24.04u4_amd64.deb
+
+Package: node-problem-detector-kubernetes
+Version: 0.8.24-ubuntu24.04u19
+Architecture: amd64
+Section: -
+Installed-Size: 74123
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Node problem detector.
+Homepage: https://github.com/kubernetes/node-problem-detector
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 9561247313c2084fc9454a3355d20a65211e80acc700c7eadb0c776ec26dbbc3
+Size: 19007340
+Filename: pool/main/n/node-problem-detector-kubernetes/node-problem-detector-kubernetes_0.8.24-ubuntu24.04u19_amd64.deb
 
 Package: kubelet
 Version: 1.31.12-ubuntu24.04u2
@@ -2657,6 +2683,22 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: 968ee621ac0c4ad2d2fb5faa04191746ea6d442dadff0c3e7f47ebe4acc42f24
 Size: 9281410
 Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.32.10-ubuntu24.04u9_amd64.deb
+
+Package: moby-cli
+Version: 29.9.3-ubuntu24.04u3
+Architecture: amd64
+Section: -
+Installed-Size: 33517
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: The docker client binary used for connecting to Docker
+Homepage: https://github.com/docker/cli
+Conflicts: docker, docker-ce, docker-ce-cli, docker-ee, docker-ee-cli, docker-engine, docker-engine-cs, docker.io, lxc-docker, lxc-docker-virtual-package
+Depends: libc6 (>= 2.34)
+Recommends: moby-engine
+Replaces: docker, docker-ce, docker-ce-cli, docker-ee, docker-ee-cli, docker-engine, docker-engine-cs, docker.io, lxc-docker, lxc-docker-virtual-package
+SHA256: 8690b156ab2d769ae3aa22b171ed11cb546212a551ff5d6fe9af5cf881d57645
+Size: 9161804
+Filename: pool/main/m/moby-cli/moby-cli_29.9.3-ubuntu24.04u3_amd64.deb
 
 Package: kubeadm
 Version: 1.34.12-ubuntu24.04u20
@@ -3819,6 +3861,20 @@ SHA256: d2f7b65082196e4c6778a0756383f8e5170c756f07bc05cc094bcea6a2f8ace2
 Size: 18413306
 Filename: pool/main/k/kubelet/kubelet_1.34.3-ubuntu24.04u46_amd64.deb
 
+Package: kubectl
+Version: 1.32.100-ubuntu24.04u11
+Architecture: amd64
+Section: -
+Installed-Size: 175359
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Command-line utility for interacting with a Kubernetes cluster
+Homepage: https://github.com/aks-lts/kubernetes
+Conflicts: kubernetes, kubernetes-client
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 22d2d62c69556223a5ef8fbf78454c983589d9fabbe7655e38e829229784e751
+Size: 34482820
+Filename: pool/main/k/kubectl/kubectl_1.32.100-ubuntu24.04u11_amd64.deb
+
 Package: kubelet
 Version: 1.34.3-ubuntu24.04u18
 Architecture: amd64
@@ -3969,6 +4025,19 @@ SHA256: fbc0638d08f539115a4f11988a28ab50429ff06770f658a4f377643af8ef913c
 Size: 19806400
 Filename: pool/main/k/kubelet/kubelet_1.30.100-ubuntu24.04u34_amd64.deb
 
+Package: ig
+Version: 0.58.1-ubuntu24.04u4
+Architecture: amd64
+Section: -
+Installed-Size: 199878
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Inspektor Gadget is a set of tools and framework for data collection and system inspection on Kubernetes clusters and Linux hosts using eBPF.
+Homepage: https://www.inspektor-gadget.io
+Depends: libc6 (>= 2.34), libssl3t64
+SHA256: 94560938a8d96f12ff0994f5258f0916fc575d601d7de41102ae8b78cea3c176
+Size: 48544682
+Filename: pool/main/i/ig/ig_0.58.1-ubuntu24.04u4_amd64.deb
+
 Package: azure-acr-credential-provider
 Version: 1.32.20-ubuntu24.04u1
 Architecture: amd64
@@ -4076,6 +4145,19 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: 22108422855a696708e7b683c548d000504b9194da3fee67964291f32c1a8b75
 Size: 34810976
 Filename: pool/main/k/kubectl/kubectl_1.35.7-ubuntu24.04u102_amd64.deb
+
+Package: node-exporter-kubernetes
+Version: 1.13.0-ubuntu24.04u5
+Architecture: amd64
+Section: -
+Installed-Size: 18143
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Node exporter.
+Homepage: https://github.com/prometheus/node_exporter
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 537f3a9ef241d0ee97302233ce0974082cdef1187f9ae03fe5db9eaac7a29ca0
+Size: 5791982
+Filename: pool/main/n/node-exporter-kubernetes/node-exporter-kubernetes_1.13.0-ubuntu24.04u5_amd64.deb
 
 Package: nvidia-device-plugin
 Version: 0.19.2-ubuntu24.04u21
@@ -4750,6 +4832,19 @@ SHA256: b5638270c21928b6f5e38c81c813aa86f35cddd24599a09a4d668d16a2232ee8
 Size: 19947398
 Filename: pool/main/k/kubeadm/kubeadm_1.35.3-ubuntu24.04u3_amd64.deb
 
+Package: kubectl-gadget
+Version: 0.52.0-ubuntu24.04u112
+Architecture: amd64
+Section: -
+Installed-Size: 85845
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Inspektor Gadget is a set of tools and framework for data collection and system inspection on Kubernetes clusters and Linux hosts using eBPF.
+Homepage: https://www.inspektor-gadget.io
+Depends: libc6 (>= 2.34), libssl3
+SHA256: d6fa6ab48d3fb7ec07fea699d4e5160754c17e70234eaaf3b3f9dab5d154d5e9
+Size: 21328046
+Filename: pool/main/k/kubectl-gadget/kubectl-gadget_0.52.0-ubuntu24.04u112_amd64.deb
+
 Package: ig
 Version: 0.52.0-ubuntu24.04u27
 Architecture: amd64
@@ -5137,6 +5232,19 @@ Depends: libc6 (>= 2.34), ca-certificates, curl, gpg, iproute2, kmod, libssl3
 SHA256: 7f428fb89435b112731937a5bf0fb1b7c02e5881d6643fc458bbecf0b2d51044
 Size: 13548310
 Filename: pool/main/a/azurelustre-csi/azurelustre-csi_0.5.0-ubuntu24.04u22_amd64.deb
+
+Package: azure-acr-credential-provider
+Version: 1.35.12-ubuntu24.04u4
+Architecture: amd64
+Section: -
+Installed-Size: 27867
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: The acr credential provider is responsible for providing ACR credentials for kubelet
+Homepage: https://github.com/kubernetes-sigs/cloud-provider-azure
+Depends: libc6 (>= 2.34), libssl3
+SHA256: f5f82f3f2a4bbddba6b8ef9931c9eb9ffcfa607a580bf15993213c0445794661
+Size: 6763432
+Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.35.12-ubuntu24.04u4_amd64.deb
 
 Package: kubectl-gadget
 Version: 0.48.1-ubuntu24.04u44
@@ -5749,6 +5857,19 @@ SHA256: 894cbb63105260acb372752b2ef42c63e44407e0631cbeb6c3c6c794accf322f
 Size: 165594792
 Filename: pool/main/m/mdatp/mdatp_101.25032.0008_amd64.deb
 
+Package: trivy
+Version: 0.76.2-ubuntu24.04u6
+Architecture: amd64
+Section: -
+Installed-Size: 256512
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Trivy is a comprehensive and versatile security scanner.
+Homepage: https://github.com/aquasecurity/trivy
+Depends: libc6 (>= 2.34), libssl3t64
+SHA256: da65f52407de5b59df79ae1fc8aefbb60c53c792dbc44a3459dd59be5c2a2f60
+Size: 57775736
+Filename: pool/main/t/trivy/trivy_0.76.2-ubuntu24.04u6_amd64.deb
+
 Package: kubernetes-cri-tools
 Version: 1.34.0-ubuntu24.04u32
 Architecture: amd64
@@ -5821,6 +5942,19 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: eb485167a504a7e1c8ab8cddbc142b239c1cb61a92357112f9a9a6c247b67df8
 Size: 4797068
 Filename: pool/main/a/aks-node-controller/aks-node-controller_202612.08.1-ubuntu24.04u1_amd64.deb
+
+Package: node-exporter-kubernetes
+Version: 1.13.1-ubuntu24.04u5
+Architecture: amd64
+Section: -
+Installed-Size: 18143
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Node exporter.
+Homepage: https://github.com/prometheus/node_exporter
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 86b96806b7f3171c29136ba00877eaa7e039ab9d5bfc6e2f0db436f7e36da51e
+Size: 5792730
+Filename: pool/main/n/node-exporter-kubernetes/node-exporter-kubernetes_1.13.1-ubuntu24.04u5_amd64.deb
 
 Package: azure-acr-credential-provider
 Version: 1.32.3-ubuntu24.04u10
@@ -5978,6 +6112,19 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: a5598cc460fc4e6a1ed8ab7e8d3fe4c307de0747395b175da665cbffe3ca3379
 Size: 34351640
 Filename: pool/main/k/kubectl/kubectl_1.31.100-ubuntu24.04u35_amd64.deb
+
+Package: azure-acr-credential-provider
+Version: 1.37.3-ubuntu24.04u4
+Architecture: amd64
+Section: -
+Installed-Size: 28956
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: The acr credential provider is responsible for providing ACR credentials for kubelet
+Homepage: https://github.com/kubernetes-sigs/cloud-provider-azure
+Depends: libc6 (>= 2.34), libssl3
+SHA256: f77de4a74d18e891be59bfb18a43b00d24c68a9b4875fb85e1999f56aa51bdf7
+Size: 6958926
+Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.37.3-ubuntu24.04u4_amd64.deb
 
 Package: kubectl
 Version: 1.35.5-ubuntu24.04u11
@@ -6993,6 +7140,19 @@ SHA256: 0d204670d157365c86b2c41559d8ffb5fc2b4c3f82a0e32c0e08a6feda3f57a2
 Size: 19806430
 Filename: pool/main/k/kubelet/kubelet_1.30.100-ubuntu24.04u12_amd64.deb
 
+Package: kubelogin
+Version: 0.2.16-ubuntu24.04u19
+Architecture: amd64
+Section: -
+Installed-Size: 49952
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: This is a client-go credential (exec) plugin implementing azure authentication. This plugin provides features that are not available in kubectl. It is supported on kubectl v1.11+
+Homepage: https://github.com/Azure/kubelogin
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 889979bf2aa240a42f718d94ac789e98ccbe962c53b73af5fe6ac85023e6311a
+Size: 13387274
+Filename: pool/main/k/kubelogin/kubelogin_0.2.16-ubuntu24.04u19_amd64.deb
+
 Package: kubectl
 Version: 1.33.8-ubuntu24.04u1
 Architecture: amd64
@@ -7048,6 +7208,19 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: 4b44dc89418e8302ca6fb682a8e52621730a5d88797b63de20a6d379334a26bb
 Size: 19807798
 Filename: pool/main/k/kubelet/kubelet_1.30.100-ubuntu24.04u8_amd64.deb
+
+Package: azure-acr-credential-provider
+Version: 1.36.8-ubuntu24.04u6
+Architecture: amd64
+Section: -
+Installed-Size: 27947
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: The acr credential provider is responsible for providing ACR credentials for kubelet
+Homepage: https://github.com/kubernetes-sigs/cloud-provider-azure
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 629792da04be083adf603f1d140082a4977cb6d0e3203792f2d2cd54dae2b3d6
+Size: 6798308
+Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.36.8-ubuntu24.04u6_amd64.deb
 
 Package: kubectl
 Version: 1.32.11-ubuntu24.04u1
@@ -7684,6 +7857,22 @@ SHA256: 2f058493aee0102ad3eb439182049f141ae3e002c7b9022edf6e36ba3a7eba75
 Size: 20087396
 Filename: pool/main/k/kubeadm/kubeadm_1.37.1-ubuntu24.04u22_amd64.deb
 
+Package: moby-containerd
+Version: 2.2.10-ubuntu24.04u7
+Architecture: amd64
+Section: -
+Installed-Size: 83256
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: containerd is an industry-standard container runtime with an emphasis on simplicity, robustness, and portability.
+Homepage: https://github.com/containerd/containerd
+Conflicts: docker, docker-ce, docker-ee, docker-engine, docker-engine-cs, docker.io
+Depends: libc6 (>= 2.34), moby-runc (>= 1.1.0)
+Recommends: ca-certificates, pigz, xz-utils
+Replaces: docker, docker-ce, docker-ee, docker-engine, docker-engine-cs, docker.io
+SHA256: 783d25088aeac26acc754b9969c9459b6b921c57a6e37ca60a03245963113340
+Size: 23238516
+Filename: pool/main/m/moby-containerd/moby-containerd_2.2.10-ubuntu24.04u7_amd64.deb
+
 Package: kubelogin
 Version: 0.2.20-ubuntu24.04u4
 Architecture: amd64
@@ -8166,6 +8355,19 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: 7b8d63cf5ec9bb8423ff8400f5e40292ae835c26e16e86ef551d0110e14718be
 Size: 34347688
 Filename: pool/main/k/kubectl/kubectl_1.31.101-ubuntu24.04u7_amd64.deb
+
+Package: azure-acr-credential-provider
+Version: 1.37.1-ubuntu24.04u5
+Architecture: amd64
+Section: -
+Installed-Size: 28939
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: The acr credential provider is responsible for providing ACR credentials for kubelet
+Homepage: https://github.com/kubernetes-sigs/cloud-provider-azure
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 0162238618664e96d076272e8cae4d54d817cf89f6276b878146e3c01637ca66
+Size: 7139802
+Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.37.1-ubuntu24.04u5_amd64.deb
 
 Package: azure-functions-core-tools-4
 Version: 4.4.0-1
@@ -11174,6 +11376,21 @@ SHA256: 386a60991c3b32802bc546520b65e9afe76e53b704456086caf3a4378e38dec7
 Size: 16585984
 Filename: pool/main/k/kubernetes-cri-tools/kubernetes-cri-tools_1.34.0-ubuntu24.04u19_amd64.deb
 
+Package: moby-compose
+Version: 5.7.1-ubuntu24.04u4
+Architecture: amd64
+Section: -
+Installed-Size: 31073
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: A Docker CLI plugin which allows you to run Docker Compose applications from the Docker CLI
+Homepage: https://github.com/docker/compose
+Conflicts: docker-ce, docker-compose-plugin, docker-ee
+Depends: libc6 (>= 2.34)
+Recommends: moby-cli
+SHA256: 99d09cf126704becec4f7d1be270126ec88ad30cff815e2a72cc114f673812dc
+Size: 9124202
+Filename: pool/main/m/moby-compose/moby-compose_5.7.1-ubuntu24.04u4_amd64.deb
+
 Package: kubectl-gadget
 Version: 0.49.0-ubuntu24.04u3
 Architecture: amd64
@@ -12502,6 +12719,19 @@ Pre-Depends: grep, sed
 SHA256: 0811aa28efec335da266389a7aaf953868c38dba25a25b535359ab6f52c71a38
 Size: 330584
 Filename: pool/main/a/aadsshlogin/aadsshlogin_1.0.031620001_amd64.deb
+
+Package: kubectl-gadget
+Version: 0.53.2-ubuntu24.04u29
+Architecture: amd64
+Section: -
+Installed-Size: 85873
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Inspektor Gadget is a set of tools and framework for data collection and system inspection on Kubernetes clusters and Linux hosts using eBPF.
+Homepage: https://www.inspektor-gadget.io
+Depends: libc6 (>= 2.34), libssl3
+SHA256: d69a02ffa3d50887f8679f9ce24b47e26c686d0160c8084825c2d19e99cc348c
+Size: 21326472
+Filename: pool/main/k/kubectl-gadget/kubectl-gadget_0.53.2-ubuntu24.04u29_amd64.deb
 
 Package: azure-acr-credential-provider
 Version: 1.31.14-ubuntu24.04u8
@@ -14080,6 +14310,19 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: c463ed3b209cc7db7ef4d780c582f284c366fd3613b3db509d2e246c43440c06
 Size: 14870282
 Filename: pool/main/k/kubelet/kubelet_1.34.10-ubuntu24.04u26_amd64.deb
+
+Package: k3s
+Version: 1.37.4-ubuntu24.04u1
+Architecture: amd64
+Section: -
+Installed-Size: 93236
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Lightweight Kubernetes
+Homepage: https://k3s.io
+Depends: libc6 (>= 2.34), iptables, libseccomp2, libssl3
+SHA256: 09c08722e23a641928592414aeb8a41e9a030b9c5dbf5c508f1a6e879ce9619d
+Size: 88629920
+Filename: pool/main/k/k3s/k3s_1.37.4-ubuntu24.04u1_amd64.deb
 
 Package: libmsquic
 Version: 2.4.7
@@ -17788,6 +18031,19 @@ SHA256: 205396a6f0c04d9ac1a11d179e9c302195c379b35cfb66af24d2d73cd823cd22
 Size: 18216066
 Filename: pool/main/k/kubelet/kubelet_1.34.3-ubuntu24.04u22_amd64.deb
 
+Package: azure-acr-credential-provider
+Version: 1.34.18-ubuntu24.04u4
+Architecture: amd64
+Section: -
+Installed-Size: 27940
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: The acr credential provider is responsible for providing ACR credentials for kubelet
+Homepage: https://github.com/kubernetes-sigs/cloud-provider-azure
+Depends: libc6 (>= 2.34), libssl3
+SHA256: cc4a67cabc88f6d6aef5073a623692f2d4d894239c34485ec808dcb0387c69a2
+Size: 6787060
+Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.34.18-ubuntu24.04u4_amd64.deb
+
 Package: kubectl
 Version: 1.35.5-ubuntu24.04u28
 Architecture: amd64
@@ -18448,6 +18704,19 @@ SHA256: 12510e05445a1f3e7e80c99797f59e494206cef517ac5388507ede7e632cc26d
 Size: 34707196
 Filename: pool/main/k/kubectl/kubectl_1.35.0-ubuntu24.04u35_amd64.deb
 
+Package: azure-acr-credential-provider
+Version: 1.34.17-ubuntu24.04u4
+Architecture: amd64
+Section: -
+Installed-Size: 27928
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: The acr credential provider is responsible for providing ACR credentials for kubelet
+Homepage: https://github.com/kubernetes-sigs/cloud-provider-azure
+Depends: libc6 (>= 2.34), libssl3
+SHA256: cadb5d71c1b2c4c95d2f2e041b69a03e8fd860b37e19f6a87f3cce645f3b2244
+Size: 6784022
+Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.34.17-ubuntu24.04u4_amd64.deb
+
 Package: kubectl-gadget
 Version: 0.53.2-ubuntu24.04u20
 Architecture: amd64
@@ -18796,6 +19065,19 @@ SHA256: 4bacb09bb2550c792262d2be9daf1597da035e8c63683b72d245014b2c7de36d
 Size: 9396994
 Filename: pool/main/a/aznfs/aznfs_0.3.25_amd64.deb
 
+Package: kubectx
+Version: 0.11.0-ubuntu24.04u39
+Architecture: amd64
+Section: -
+Installed-Size: 17717
+Maintainer: Azure Container Upstream
+Description: Faster way to switch between clusters (contexts) in kubectl
+Homepage: https://github.com/ahmetb/kubectx
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 7c1cf28f7b1832535d44eacfba5af149ecb8dfc42b3b123f761b57873144411a
+Size: 5432936
+Filename: pool/main/k/kubectx/kubectx_0.11.0-ubuntu24.04u39_amd64.deb
+
 Package: kubeadm
 Version: 1.35.12-ubuntu24.04u2
 Architecture: amd64
@@ -19112,6 +19394,19 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: df819062ebf8e93ed7ebe3ad37277be0d58a5090e2e788ecbc82dff0c6d18e86
 Size: 22131896
 Filename: pool/main/k/kubelet/kubelet_1.29.100-ubuntu24.04u23_amd64.deb
+
+Package: kubens
+Version: 0.10.2-ubuntu24.04u12
+Architecture: amd64
+Section: -
+Installed-Size: 36339
+Maintainer: Azure Container Upstream
+Description: Faster way to switch between namespaces in kubectl
+Homepage: https://github.com/ahmetb/kubectx
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 969bb794f4125a6e3138a2cd507a93d87c7b5e3c2ac21c2f32d3adc1c4e3120f
+Size: 8575568
+Filename: pool/main/k/kubens/kubens_0.10.2-ubuntu24.04u12_amd64.deb
 
 Package: kubelogin
 Version: 0.2.19-ubuntu24.04u1
@@ -20731,6 +21026,19 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: 1d4d50abe07c469040af262470082b2bc47e5fe01c55ecca939f22a9e8666e05
 Size: 31204462
 Filename: pool/main/k/kubectl/kubectl_1.27.103-ubuntu24.04u10_amd64.deb
+
+Package: azure-acr-credential-provider
+Version: 1.32.24-ubuntu24.04u4
+Architecture: amd64
+Section: -
+Installed-Size: 42652
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: The acr credential provider is responsible for providing ACR credentials for kubelet
+Homepage: https://github.com/kubernetes-sigs/cloud-provider-azure
+Depends: libc6 (>= 2.34), libssl3
+SHA256: acb33184ff05c4ef21b580c3f62996d2dbc6ce6f790197d173b9c9e021bfbb64
+Size: 9566080
+Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.32.24-ubuntu24.04u4_amd64.deb
 
 Package: azure-acr-credential-provider
 Version: 1.34.2-ubuntu24.04u5
@@ -25049,6 +25357,19 @@ SHA256: 2fd838b2d5447ded4668242ecf041c6d4d397819b1a07f73aa0bb6881492b107
 Size: 14659220
 Filename: pool/main/k/kubelet/kubelet_1.35.7-ubuntu24.04u12_amd64.deb
 
+Package: ig
+Version: 0.58.0-ubuntu24.04u8
+Architecture: amd64
+Section: -
+Installed-Size: 199862
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Inspektor Gadget is a set of tools and framework for data collection and system inspection on Kubernetes clusters and Linux hosts using eBPF.
+Homepage: https://www.inspektor-gadget.io
+Depends: libc6 (>= 2.34), libssl3t64
+SHA256: 18e103ee821ac7feaf9f226cd158494b39066abeb2e550baa475788dc846f4ef
+Size: 48525930
+Filename: pool/main/i/ig/ig_0.58.0-ubuntu24.04u8_amd64.deb
+
 Package: kubectl
 Version: 1.32.9-ubuntu24.04u7
 Architecture: amd64
@@ -25250,6 +25571,19 @@ SHA256: f91f6cb6287fe2a2a930e2f398941932b8089d286fbac9c533fed6fd9bbe036f
 Size: 21453236
 Filename: pool/main/k/kubectl-gadget/kubectl-gadget_0.48.1-ubuntu24.04u18_amd64.deb
 
+Package: kubectl-gadget
+Version: 0.51.1-ubuntu24.04u108
+Architecture: amd64
+Section: -
+Installed-Size: 85761
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Inspektor Gadget is a set of tools and framework for data collection and system inspection on Kubernetes clusters and Linux hosts using eBPF.
+Homepage: https://www.inspektor-gadget.io
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 835a9b4904e2d1dafd0deae81e2f863e3058ca256b735af7758918f3cbe6535e
+Size: 21304940
+Filename: pool/main/k/kubectl-gadget/kubectl-gadget_0.51.1-ubuntu24.04u108_amd64.deb
+
 Package: jaz
 Version: 0.0.0~preview+20260512.1
 Architecture: amd64
@@ -25444,6 +25778,21 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: f7d59587a76649b9c59356176752cdee6eb0aa0df51accbeb6c755e7c7a11991
 Size: 17711308
 Filename: pool/main/k/kubernetes-coredns/kubernetes-coredns_1.14.3-ubuntu24.04u10_amd64.deb
+
+Package: moby-compose
+Version: 5.6.0-ubuntu24.04u6
+Architecture: amd64
+Section: -
+Installed-Size: 29743
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: A Docker CLI plugin which allows you to run Docker Compose applications from the Docker CLI
+Homepage: https://github.com/docker/compose
+Conflicts: docker-ce, docker-compose-plugin, docker-ee
+Depends: libc6 (>= 2.34)
+Recommends: moby-cli
+SHA256: 40943712e099298a1301bb05edd5bc5df528c324672b174624eb639710cfc4b5
+Size: 8840100
+Filename: pool/main/m/moby-compose/moby-compose_5.6.0-ubuntu24.04u6_amd64.deb
 
 Package: kubelet
 Version: 1.34.2-ubuntu24.04u49
@@ -25958,6 +26307,19 @@ Depends: libc6 (>= 2.38), libssl3
 SHA256: 6af5bb312344f30da552c9b56b7f5364ac196db87fdb0e912415c5eef2e0870c
 Size: 21806018
 Filename: pool/main/k/kubectl-gadget/kubectl-gadget_0.45.0-ubuntu24.04u28_amd64.deb
+
+Package: kubectl-gadget
+Version: 0.55.1-ubuntu24.04u17
+Architecture: amd64
+Section: -
+Installed-Size: 86195
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Inspektor Gadget is a set of tools and framework for data collection and system inspection on Kubernetes clusters and Linux hosts using eBPF.
+Homepage: https://www.inspektor-gadget.io
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 68cb8f1db0c73306a7a08fdb583126c4de1ae8184907b783804fcdb067dbd0d3
+Size: 21380224
+Filename: pool/main/k/kubectl-gadget/kubectl-gadget_0.55.1-ubuntu24.04u17_amd64.deb
 
 Package: node-exporter-kubernetes
 Version: 1.10.2-ubuntu24.04u12
@@ -27619,6 +27981,19 @@ Size: 31039418
 Filename: pool/main/n/nvidia-device-plugin/nvidia-device-plugin_0.18.1-ubuntu24.04u15_amd64.deb
 
 Package: azure-acr-credential-provider
+Version: 1.37.5-ubuntu24.04u2
+Architecture: amd64
+Section: -
+Installed-Size: 28968
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: The acr credential provider is responsible for providing ACR credentials for kubelet
+Homepage: https://github.com/kubernetes-sigs/cloud-provider-azure
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 7c27267ef460d8546adc9f9807791c58e6ceae65670664bedd6a4dee1ddeebfd
+Size: 6964688
+Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.37.5-ubuntu24.04u2_amd64.deb
+
+Package: azure-acr-credential-provider
 Version: 1.32.4-ubuntu24.04u9
 Architecture: amd64
 Section: -
@@ -27825,6 +28200,19 @@ Depends: libatomic1, symcrypt, libjansson4, libtss2-esys-3.0.2-0, libtss2-rc0, l
 SHA256: 58244abfae841bc681ee7e3df7af5bbbbce3e39f314078bc06cc68ea3327ff53
 Size: 779352
 Filename: pool/main/libk/libkmpp-beta/libkmpp-beta_5.0.0-257-1_amd64.deb
+
+Package: azure-acr-credential-provider
+Version: 1.34.15-ubuntu24.04u7
+Architecture: amd64
+Section: -
+Installed-Size: 27786
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: The acr credential provider is responsible for providing ACR credentials for kubelet
+Homepage: https://github.com/kubernetes-sigs/cloud-provider-azure
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 92c75223447cc035fe8db5eb0f4a3f4ccaf620902e531e093a32de7f56ab58e1
+Size: 6761756
+Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.34.15-ubuntu24.04u7_amd64.deb
 
 Package: nvidia-device-plugin
 Version: 0.19.2-ubuntu24.04u25
@@ -29820,6 +30208,22 @@ SHA256: 4c3286a170d4ea7b3338b8b487c05d71ee22552332de0af3883e8376b6a062fb
 Size: 35182976
 Filename: pool/main/k/kubectl/kubectl_1.36.6-ubuntu24.04u11_amd64.deb
 
+Package: moby-engine
+Version: 29.5.3-ubuntu24.04u8
+Architecture: amd64
+Section: -
+Installed-Size: 92723
+Maintainer: Azure Container Upstream
+Description: Docker container platform (engine package)
+Homepage: https://github.com/moby/moby
+Conflicts: docker, docker-ce, docker-ee, docker-engine, docker-engine-cs, docker.io, lxc-docker, lxc-docker-virtual-package
+Depends: libc6 (>= 2.34), libnftables1 (>= 1.0.2), libsystemd0, iptables, moby-containerd (>= 1.7.0), moby-runc (>= 1.2.0), moby-tini (>= 0.19.0), nftables
+Recommends: apparmor, ca-certificates, kmod, moby-cli, pigz, xz-utils
+Replaces: docker, docker-ce, docker-ee, docker-engine, docker-engine-cs, docker.io, lxc-docker, lxc-docker-virtual-package
+SHA256: ea9aa2469516bf62685fc3d37aa0fc54b15fc4a9e31664e2e3636e73fcb0dc81
+Size: 24073304
+Filename: pool/main/m/moby-engine/moby-engine_29.5.3-ubuntu24.04u8_amd64.deb
+
 Package: kubectl-gadget
 Version: 0.53.0-ubuntu24.04u37
 Architecture: amd64
@@ -30612,6 +31016,19 @@ SHA256: e7baf6a8f210e4cb0fa9e7f300eb11b4c5831d3d8fff2b0156c9272e485a7e17
 Size: 46405296
 Filename: pool/main/i/ig/ig_0.53.0-ubuntu24.04u60_amd64.deb
 
+Package: azure-acr-credential-provider
+Version: 1.31.18-ubuntu24.04u4
+Architecture: amd64
+Section: -
+Installed-Size: 40449
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: The acr credential provider is responsible for providing ACR credentials for kubelet
+Homepage: https://github.com/kubernetes-sigs/cloud-provider-azure
+Depends: libc6 (>= 2.34), libssl3
+SHA256: b342ded260e231f405db3a2179c101853aa2976b7dfcbc2e8f04bda7498e7c96
+Size: 9208062
+Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.31.18-ubuntu24.04u4_amd64.deb
+
 Package: kubelet
 Version: 1.34.3-ubuntu24.04u5
 Architecture: amd64
@@ -30856,6 +31273,22 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: c5c27cdc988b0a88334be4df219b77ffbc703b9af759c4454a2f5ad2cd7aeed6
 Size: 32658040
 Filename: pool/main/k/kubectl/kubectl_1.30.100-ubuntu24.04u75_amd64.deb
+
+Package: moby-engine
+Version: 29.6.2-ubuntu24.04u7
+Architecture: amd64
+Section: -
+Installed-Size: 94103
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Docker container platform (engine package)
+Homepage: https://github.com/moby/moby
+Conflicts: docker, docker-ce, docker-ee, docker-engine, docker-engine-cs, docker.io, lxc-docker, lxc-docker-virtual-package
+Depends: libc6 (>= 2.34), libsystemd0, iptables, moby-containerd (>= 1.7.0), moby-runc (>= 1.2.0), moby-tini (>= 0.19.0), nftables
+Recommends: apparmor, ca-certificates, kmod, moby-cli, pigz, xz-utils
+Replaces: docker, docker-ce, docker-ee, docker-engine, docker-engine-cs, docker.io, lxc-docker, lxc-docker-virtual-package
+SHA256: 5f49a0a934a67907a5b6b698c785e1c69109e56978a5fa6cbb99378eecc539ff
+Size: 24380676
+Filename: pool/main/m/moby-engine/moby-engine_29.6.2-ubuntu24.04u7_amd64.deb
 
 Package: kubeadm
 Version: 1.34.0-ubuntu24.04u51
@@ -34239,6 +34672,19 @@ SHA256: 2c31a63281389e2634015d5621222be537ace2158d795032f6e251772a615e34
 Size: 19999162
 Filename: pool/main/k/kubeadm/kubeadm_1.36.2-ubuntu24.04u22_amd64.deb
 
+Package: node-problem-detector-kubernetes
+Version: 0.8.22-ubuntu24.04u25
+Architecture: amd64
+Section: -
+Installed-Size: 74123
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Node problem detector.
+Homepage: https://github.com/kubernetes/node-problem-detector
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 84e9ee2e32a0ce89c3672ae4a683d851b841049afe5fe084bf15a2f0c6546976
+Size: 19007574
+Filename: pool/main/n/node-problem-detector-kubernetes/node-problem-detector-kubernetes_0.8.22-ubuntu24.04u25_amd64.deb
+
 Package: ig
 Version: 0.54.1-ubuntu24.04u20
 Architecture: amd64
@@ -34512,6 +34958,22 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: 66ba22c869a3005426f28d04ec372150d084caacfd6f80d6fdf825ebf9f7ae1f
 Size: 9311550
 Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.35.4-ubuntu24.04u3_amd64.deb
+
+Package: moby-cli
+Version: 29.10.2-ubuntu24.04u2
+Architecture: amd64
+Section: -
+Installed-Size: 33666
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: The docker client binary used for connecting to Docker
+Homepage: https://github.com/docker/cli
+Conflicts: docker, docker-ce, docker-ce-cli, docker-ee, docker-ee-cli, docker-engine, docker-engine-cs, docker.io, lxc-docker, lxc-docker-virtual-package
+Depends: libc6 (>= 2.34)
+Recommends: moby-engine
+Replaces: docker, docker-ce, docker-ce-cli, docker-ee, docker-ee-cli, docker-engine, docker-engine-cs, docker.io, lxc-docker, lxc-docker-virtual-package
+SHA256: 25ff3c89bcb7d24d99d7db624365e3e7e8cf9e0918ac5cddb066775c7f85b43c
+Size: 9199502
+Filename: pool/main/m/moby-cli/moby-cli_29.10.2-ubuntu24.04u2_amd64.deb
 
 Package: kubeadm
 Version: 1.35.2-ubuntu24.04u3
@@ -36481,6 +36943,19 @@ SHA256: 6684c7ed9ca9434e7e563c2afe6afbf370441542950a65a6b0a7a31c307e1b1f
 Size: 229349312
 Filename: pool/main/m/mdatp/mdatp_101.26012.0007_amd64.deb
 
+Package: azure-acr-credential-provider
+Version: 1.35.10-ubuntu24.04u7
+Architecture: amd64
+Section: -
+Installed-Size: 27742
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: The acr credential provider is responsible for providing ACR credentials for kubelet
+Homepage: https://github.com/kubernetes-sigs/cloud-provider-azure
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 691811252ef1d1ceb5272c01ab0b2d42394f6d40148f73690ff21111b3bfc75b
+Size: 6749730
+Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.35.10-ubuntu24.04u7_amd64.deb
+
 Package: kubectl
 Version: 1.33.8-ubuntu24.04u7
 Architecture: amd64
@@ -37743,6 +38218,19 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: df0dfd6e224f88e35bc233d4044134568c0a00096bb8ba13c6ffcbaf42f7d7fc
 Size: 9554158
 Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.34.11-ubuntu24.04u7_amd64.deb
+
+Package: kubernetes-cri-tools
+Version: 1.35.0-ubuntu24.04u15
+Architecture: amd64
+Section: -
+Installed-Size: 59642
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Command-line tools for interacting with Kubernetes Container Runtime Interface (CRI), including crictl and critest.
+Homepage: https://github.com/kubernetes-sigs/cri-tools
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 2f7303e07c2648d91e3cb8df5efeeacfe8eb285d67f0ca8b4856de90256d9106
+Size: 17800300
+Filename: pool/main/k/kubernetes-cri-tools/kubernetes-cri-tools_1.35.0-ubuntu24.04u15_amd64.deb
 
 Package: moby-buildx
 Version: 0.37.2-ubuntu24.04u1
@@ -39983,6 +40471,21 @@ SHA256: cf8d58a3bc2c7cdc0eedb828536aa82ba97be08cfb3aec4464b0fca8444503cd
 Size: 5365952
 Filename: pool/main/n/node-exporter-kubernetes/node-exporter-kubernetes_1.10.1-ubuntu24.04u14_amd64.deb
 
+Package: moby-buildx
+Version: 0.39.1-ubuntu24.04u2
+Architecture: amd64
+Section: -
+Installed-Size: 67980
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Buildx is a Docker CLI plugin for extended build capabilities with BuildKit.
+Homepage: https://github.com/docker/buildx
+Conflicts: docker-buildx-plugin, docker-ce, docker-ee
+Depends: libc6 (>= 2.34), libssl3
+Recommends: moby-cli
+SHA256: 79fea16d3f447b9c082244168fde38bdaf79ae7379371b725bbabeb16ecdbdd1
+Size: 18963716
+Filename: pool/main/m/moby-buildx/moby-buildx_0.39.1-ubuntu24.04u2_amd64.deb
+
 Package: kubens
 Version: 0.11.0-ubuntu24.04u12
 Architecture: amd64
@@ -40119,6 +40622,19 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: 547f56419de3bb2bc1365a9ffb2da6be154e814cd1d182144c6c800ac129fc13
 Size: 34515830
 Filename: pool/main/k/kubectl/kubectl_1.35.0-ubuntu24.04u6_amd64.deb
+
+Package: kubelogin
+Version: 0.2.21-ubuntu24.04u8
+Architecture: amd64
+Section: -
+Installed-Size: 49866
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: This is a client-go credential (exec) plugin implementing azure authentication. This plugin provides features that are not available in kubectl. It is supported on kubectl v1.11+
+Homepage: https://github.com/Azure/kubelogin
+Depends: libc6 (>= 2.34), libssl3
+SHA256: e4d403b3ca84533b9f638b38bad98d23926ae251033dfb6359dce82805dd2afa
+Size: 13348526
+Filename: pool/main/k/kubelogin/kubelogin_0.2.21-ubuntu24.04u8_amd64.deb
 
 Package: azure-acr-credential-provider
 Version: 1.35.3-ubuntu24.04u8
@@ -40447,6 +40963,22 @@ SHA256: 05be49b53398ac6aa5369f4cd427b937659725db301d12d06c59fca7d5ce4850
 Size: 19957272
 Filename: pool/main/k/kubeadm/kubeadm_1.36.4-ubuntu24.04u2_amd64.deb
 
+Package: moby-containerd
+Version: 1.7.36-ubuntu24.04u8
+Architecture: amd64
+Section: -
+Installed-Size: 121895
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: containerd is an industry-standard container runtime with an emphasis on simplicity, robustness, and portability.
+Homepage: https://github.com/containerd/containerd
+Conflicts: docker, docker-ce, docker-ee, docker-engine, docker-engine-cs, docker.io
+Depends: libc6 (>= 2.34), moby-runc (>= 1.1.0)
+Recommends: ca-certificates, pigz, xz-utils
+Replaces: docker, docker-ce, docker-ee, docker-engine, docker-engine-cs, docker.io
+SHA256: 491bf2ea4deceae7fc4fe7508e451f38a678b7ce94a6f4c9d0dd2fc2ee2f9a9b
+Size: 35162418
+Filename: pool/main/m/moby-containerd/moby-containerd_1.7.36-ubuntu24.04u8_amd64.deb
+
 Package: kubectl
 Version: 1.32.7-ubuntu24.04u5
 Architecture: amd64
@@ -40488,6 +41020,19 @@ Replaces: cni-plugins (<< 1.8.0)
 SHA256: 3c691f24451970dfdb057c53aa86a4a804f5cd4b6e428cbba764f88c882fa91f
 Size: 10857014
 Filename: pool/main/c/containernetworking-plugins/containernetworking-plugins_1.8.0-ubuntu24.04u8_amd64.deb
+
+Package: k8s-device-plugin
+Version: 0.17.3-ubuntu24.04u44
+Architecture: amd64
+Section: -
+Installed-Size: 127371
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: NVIDIA device plugin for Kubernetes
+Homepage: https://github.com/NVIDIA/k8s-device-plugin
+Depends: libc6 (>= 2.34), openssl
+SHA256: 82d93b8e20af553d8cc22c942f9913bbce6d570457faef601749e150a86d2822
+Size: 31649914
+Filename: pool/main/k/k8s-device-plugin/k8s-device-plugin_0.17.3-ubuntu24.04u44_amd64.deb
 
 Package: kubelet
 Version: 1.35.5-ubuntu24.04u30
@@ -40860,6 +41405,22 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: 4be11665f83cbfeadfc0dc5f169c1290d54bd5ad9f3d1aedd23b8771a3b77bbd
 Size: 19007262
 Filename: pool/main/n/node-problem-detector-kubernetes/node-problem-detector-kubernetes_0.8.23-ubuntu24.04u16_amd64.deb
+
+Package: dra-driver-nvidia-gpu
+Version: 0.4.1-ubuntu24.04u27
+Architecture: amd64
+Section: -
+Installed-Size: 57817
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: NVIDIA DRA plugin for Kubernetes
+Homepage: https://github.com/kubernetes-sigs/dra-driver-nvidia-gpu
+Conflicts: dra-driver-nvidia-gpu
+Depends: libc6 (>= 2.34), openssl
+Provides: dra-driver-nvidia-gpu (= 0.4.1)
+Replaces: dra-driver-nvidia-gpu (<< 0.4.0)
+SHA256: 4d7374b571cd875b0d98e3716aed39d8d68de22161d8b5b38252bb98631e33d4
+Size: 12344208
+Filename: pool/main/d/dra-driver-nvidia-gpu/dra-driver-nvidia-gpu_0.4.1-ubuntu24.04u27_amd64.deb
 
 Package: kubectl
 Version: 1.35.4-ubuntu24.04u19
@@ -41666,6 +42227,19 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: 35cfb6efb8a5e8a1f82e6214c77c12f78b9cecd1ce4c2e0a67d299aec4af5f95
 Size: 19993596
 Filename: pool/main/k/kubelet/kubelet_1.30.100-ubuntu24.04u2_amd64.deb
+
+Package: kubectl-gadget
+Version: 0.56.0-ubuntu24.04u19
+Architecture: amd64
+Section: -
+Installed-Size: 86235
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Inspektor Gadget is a set of tools and framework for data collection and system inspection on Kubernetes clusters and Linux hosts using eBPF.
+Homepage: https://www.inspektor-gadget.io
+Depends: libc6 (>= 2.34), libssl3
+SHA256: fec14339ba05e2719698eb4baffbbfee08e26c143f44a3ea85e8f258c076bad8
+Size: 21437160
+Filename: pool/main/k/kubectl-gadget/kubectl-gadget_0.56.0-ubuntu24.04u19_amd64.deb
 
 Package: msopenjdk-21
 Version: 21.0.9-1
@@ -43282,6 +43856,22 @@ SHA256: 4080bd2ebf0ef9758ce991c45f83ed77897be0399ef505d0ca445c13a8d1fa16
 Size: 18541466
 Filename: pool/main/m/moby-compose/moby-compose_2.28.1-ubuntu24.04u1_amd64.deb
 
+Package: moby-engine
+Version: 29.10.2-ubuntu24.04u2
+Architecture: amd64
+Section: -
+Installed-Size: 101236
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Docker container platform (engine package)
+Homepage: https://github.com/moby/moby
+Conflicts: docker, docker-ce, docker-ee, docker-engine, docker-engine-cs, docker.io, lxc-docker, lxc-docker-virtual-package
+Depends: libc6 (>= 2.34), libsystemd0, iptables, moby-containerd (>= 1.7.0), moby-runc (>= 1.2.0), moby-tini (>= 0.19.0), nftables
+Recommends: apparmor, ca-certificates, kmod, moby-cli, pigz, xz-utils
+Replaces: docker, docker-ce, docker-ee, docker-engine, docker-engine-cs, docker.io, lxc-docker, lxc-docker-virtual-package
+SHA256: bc416736aa86ae8474ea663a5cb28e2d410d61f3599a4e5efcb4a9289344fcfc
+Size: 26078918
+Filename: pool/main/m/moby-engine/moby-engine_29.10.2-ubuntu24.04u2_amd64.deb
+
 Package: kubelogin
 Version: 0.2.17-ubuntu24.04u9
 Architecture: amd64
@@ -44031,6 +44621,22 @@ SHA256: b7e90802be08269707dab1e6004dd623ea5eefea0a5fd16f765e0b509ff13875
 Size: 8606246
 Filename: pool/main/m/moby-compose/moby-compose_5.2.0-ubuntu24.04u2_amd64.deb
 
+Package: moby-containerd
+Version: 2.1.9-ubuntu24.04u11
+Architecture: amd64
+Section: -
+Installed-Size: 81310
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: containerd is an industry-standard container runtime with an emphasis on simplicity, robustness, and portability.
+Homepage: https://github.com/containerd/containerd
+Conflicts: docker, docker-ce, docker-ee, docker-engine, docker-engine-cs, docker.io
+Depends: libc6 (>= 2.34), moby-runc (>= 1.1.0)
+Recommends: ca-certificates, pigz, xz-utils
+Replaces: docker, docker-ce, docker-ee, docker-engine, docker-engine-cs, docker.io
+SHA256: 2b5f9742b46efe00d15d515e76b3bff6f1eda101b985e45d3f6cc7503b7f3a9d
+Size: 22643562
+Filename: pool/main/m/moby-containerd/moby-containerd_2.1.9-ubuntu24.04u11_amd64.deb
+
 Package: moby-runc
 Version: 1.3.5-ubuntu24.04u4
 Architecture: amd64
@@ -44250,6 +44856,22 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: c605f63c890dc5dfcac7fd24a91f3b73ac92ff4c0f05658c3e199d0728f1f0eb
 Size: 35545034
 Filename: pool/main/k/kubectl/kubectl_1.34.7-ubuntu24.04u20_amd64.deb
+
+Package: moby-runc
+Version: 1.5.3-ubuntu24.04u3
+Architecture: amd64
+Section: -
+Installed-Size: 8211
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: CLI tool for spawning and running containers according to the OCI specification
+Homepage: https://github.com/opencontainers/runc
+Conflicts: runc, runc-io
+Depends: libc6 (>= 2.38), libseccomp2 (>= 2.5.0)
+Provides: runc (= 1.5.3)
+Replaces: runc (<= 1.5.3), runc-io (<= 1.5.3)
+SHA256: 0f6a055c9f06a108f87c32418553be2d193681fcd8e87c8a21a3a204529e934d
+Size: 2757354
+Filename: pool/main/m/moby-runc/moby-runc_1.5.3-ubuntu24.04u3_amd64.deb
 
 Package: kubelet
 Version: 1.34.3-ubuntu24.04u23
@@ -45854,6 +46476,19 @@ SHA256: 51cc0ab3dd7b97cbd1a4dbb3006c695ba4957d9f4a534c50b07f6fec1a4625f5
 Size: 20080482
 Filename: pool/main/k/kubeadm/kubeadm_1.36.6-ubuntu24.04u10_amd64.deb
 
+Package: unbounded-agent
+Version: 0.20.0-ubuntu24.04u4
+Architecture: amd64
+Section: -
+Installed-Size: 56852
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Unbounded Linux worker agent
+Homepage: https://github.com/Azure/unbounded
+Depends: libc6 (>= 2.34), libssl3
+SHA256: ff9c84027de6b58ae15a80d487f6d87709a5a0cc2ec0e871f37f3be3f22051f6
+Size: 12347804
+Filename: pool/main/u/unbounded-agent/unbounded-agent_0.20.0-ubuntu24.04u4_amd64.deb
+
 Package: moby-compose
 Version: 2.39.2-ubuntu24.04u1
 Architecture: amd64
@@ -47405,6 +48040,19 @@ SHA256: 9948157a5a18774a2a0cdac60870438bd59e624190385c8172dab03c3a7f2fbc
 Size: 5662818
 Filename: pool/main/n/node-exporter-kubernetes/node-exporter-kubernetes_1.11.0-ubuntu24.04u18_amd64.deb
 
+Package: ig
+Version: 0.59.0-ubuntu24.04u3
+Architecture: amd64
+Section: -
+Installed-Size: 210726
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Inspektor Gadget is a set of tools and framework for data collection and system inspection on Kubernetes clusters and Linux hosts using eBPF.
+Homepage: https://www.inspektor-gadget.io
+Depends: libc6 (>= 2.34), libssl3t64
+SHA256: f349ac8ee3f6025b5436f52c66ef76440a7203760bdb65430ffc79f0e5c5c20a
+Size: 51552830
+Filename: pool/main/i/ig/ig_0.59.0-ubuntu24.04u3_amd64.deb
+
 Package: kubeadm
 Version: 1.34.9-ubuntu24.04u2
 Architecture: amd64
@@ -47758,6 +48406,22 @@ SHA256: 90355957292520b16815b909ba15cc47011a57d75d20ac7eea227771f90fceb1
 Size: 13548470
 Filename: pool/main/a/azurelustre-csi/azurelustre-csi_0.5.0-ubuntu24.04u9_amd64.deb
 
+Package: moby-cli
+Version: 29.8.2-ubuntu24.04u5
+Architecture: amd64
+Section: -
+Installed-Size: 33482
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: The docker client binary used for connecting to Docker
+Homepage: https://github.com/docker/cli
+Conflicts: docker, docker-ce, docker-ce-cli, docker-ee, docker-ee-cli, docker-engine, docker-engine-cs, docker.io, lxc-docker, lxc-docker-virtual-package
+Depends: libc6 (>= 2.34)
+Recommends: moby-engine
+Replaces: docker, docker-ce, docker-ce-cli, docker-ee, docker-ee-cli, docker-engine, docker-engine-cs, docker.io, lxc-docker, lxc-docker-virtual-package
+SHA256: c74d0bea31432cdad999cf06c3e37b7d3f63e6ac0374acab1aa558b07538f9ee
+Size: 9161946
+Filename: pool/main/m/moby-cli/moby-cli_29.8.2-ubuntu24.04u5_amd64.deb
+
 Package: trivy
 Version: 0.69.3-ubuntu24.04u8
 Architecture: amd64
@@ -47940,6 +48604,19 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: 4bd33e396a5a345935b77b14d0a1da3b3b39a4da6c32239b210b2dbbe4a920c1
 Size: 34583250
 Filename: pool/main/k/kubectl/kubectl_1.35.8-ubuntu24.04u4_amd64.deb
+
+Package: azure-acr-credential-provider
+Version: 1.31.17-ubuntu24.04u6
+Architecture: amd64
+Section: -
+Installed-Size: 40449
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: The acr credential provider is responsible for providing ACR credentials for kubelet
+Homepage: https://github.com/kubernetes-sigs/cloud-provider-azure
+Depends: libc6 (>= 2.34), libssl3
+SHA256: da744c1d0e32790378798459b474489a97d00e5fa529a4b4f9f4fb11f5159989
+Size: 9208278
+Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.31.17-ubuntu24.04u6_amd64.deb
 
 Package: kubelet
 Version: 1.37.3-ubuntu24.04u1
@@ -48180,6 +48857,19 @@ SHA256: 352699beee9cfa6dfcc40133da62ace21a916bd08dbbf5db3d05fa203dec60d3
 Size: 8306366
 Filename: pool/main/k/kubens/kubens_0.11.0-ubuntu24.04u3_amd64.deb
 
+Package: kubens
+Version: 0.10.0-ubuntu24.04u12
+Architecture: amd64
+Section: -
+Installed-Size: 36327
+Maintainer: Azure Container Upstream
+Description: Faster way to switch between namespaces in kubectl
+Homepage: https://github.com/ahmetb/kubectx
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 47566c2a3eafe75d90eca3bf35be724352261d4e93c74c48446e0b478742469e
+Size: 8568474
+Filename: pool/main/k/kubens/kubens_0.10.0-ubuntu24.04u12_amd64.deb
+
 Package: kubeadm
 Version: 1.36.0-ubuntu24.04u37
 Architecture: amd64
@@ -48300,6 +48990,22 @@ Replaces: runc (<= 1.4.3), runc-io (<= 1.4.3)
 SHA256: 1d99316c71b3c122ff8411616818714a487a1530137020e71efcaa2b9fc6bdde
 Size: 3235916
 Filename: pool/main/m/moby-runc/moby-runc_1.4.3-ubuntu24.04u28_amd64.deb
+
+Package: moby-runc
+Version: 1.4.4-ubuntu24.04u4
+Architecture: amd64
+Section: -
+Installed-Size: 9325
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: CLI tool for spawning and running containers according to the OCI specification
+Homepage: https://github.com/opencontainers/runc
+Conflicts: runc, runc-io
+Depends: libc6 (>= 2.38), libseccomp2 (>= 2.5.0)
+Provides: runc (= 1.4.4)
+Replaces: runc (<= 1.4.4), runc-io (<= 1.4.4)
+SHA256: 93f147084ce007028f7f70289c4fa90f7a58d4e463ead956a2c9dd9def91946c
+Size: 3079918
+Filename: pool/main/m/moby-runc/moby-runc_1.4.4-ubuntu24.04u4_amd64.deb
 
 Package: kubeadm
 Version: 1.34.13-ubuntu24.04u10
@@ -49583,6 +50289,19 @@ SHA256: 98e478d0785fba1da2090b126c4ee2e1da4ebc5488ffb0e6aaa73c4f1022c72c
 Size: 14955092
 Filename: pool/main/k/kubelet/kubelet_1.36.3-ubuntu24.04u22_amd64.deb
 
+Package: azure-acr-credential-provider
+Version: 1.36.9-ubuntu24.04u4
+Architecture: amd64
+Section: -
+Installed-Size: 27951
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: The acr credential provider is responsible for providing ACR credentials for kubelet
+Homepage: https://github.com/kubernetes-sigs/cloud-provider-azure
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 7afcec049502a42df73a4b7f20a9dc1f51589be8e180cc842f7ecd5fc3514218
+Size: 6800138
+Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.36.9-ubuntu24.04u4_amd64.deb
+
 Package: ig
 Version: 0.56.2-ubuntu24.04u11
 Architecture: amd64
@@ -50064,6 +50783,22 @@ SHA256: d65aac5d094ebae5357a25b9d49ca37bbfef8a52f1723a388eb28d98820e5341
 Size: 18175726
 Filename: pool/main/k/kubelet/kubelet_1.33.12-ubuntu24.04u42_amd64.deb
 
+Package: moby-runc
+Version: 1.6.0-ubuntu24.04u2
+Architecture: amd64
+Section: -
+Installed-Size: 7580
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: CLI tool for spawning and running containers according to the OCI specification
+Homepage: https://github.com/opencontainers/runc
+Conflicts: runc, runc-io
+Depends: libc6 (>= 2.38), libseccomp2 (>= 2.5.0)
+Provides: runc (= 1.6.0)
+Replaces: runc (<= 1.6.0), runc-io (<= 1.6.0)
+SHA256: 89ac4a5b35c444e6d449ea8e318896393032e195f8a9ae306f33f7a20fd234d8
+Size: 2559196
+Filename: pool/main/m/moby-runc/moby-runc_1.6.0-ubuntu24.04u2_amd64.deb
+
 Package: kubectl
 Version: 1.34.4-ubuntu24.04u17
 Architecture: amd64
@@ -50203,6 +50938,19 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: b960df11face74cfd0c3d3740e9dd061ab50ec3208f7994668b8712947b13c8d
 Size: 46399836
 Filename: pool/main/i/ig/ig_0.53.0-ubuntu24.04u30_amd64.deb
+
+Package: containerd-accelerated-container-image
+Version: 1.4.5-ubuntu24.04u15
+Architecture: amd64
+Section: -
+Installed-Size: 62465
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Containerd snapshotter for overlaybd image format
+Homepage: https://github.com/containerd/accelerated-container-image
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 41d996cea81500401d9483dd7eab6b20d1606bb7c3162071aa8e5c232686c8dd
+Size: 19650698
+Filename: pool/main/c/containerd-accelerated-container-image/containerd-accelerated-container-image_1.4.5-ubuntu24.04u15_amd64.deb
 
 Package: azure-acr-credential-provider
 Version: 1.34.2-ubuntu24.04u3
@@ -50409,6 +51157,19 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: fb61b8a333baff413cf8d28532126a4d630fc6745c952ddd922f56edc3f3874a
 Size: 18153068
 Filename: pool/main/k/kubelet/kubelet_1.34.8-ubuntu24.04u6_amd64.deb
+
+Package: unbounded-agent
+Version: 0.19.0-ubuntu24.04u4
+Architecture: amd64
+Section: -
+Installed-Size: 56852
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Unbounded Linux worker agent
+Homepage: https://github.com/Azure/unbounded
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 0b8b927ab8cd1426b4522f02933ddbb12ca66223cbfc5c5411ae5a8580659368
+Size: 12347506
+Filename: pool/main/u/unbounded-agent/unbounded-agent_0.19.0-ubuntu24.04u4_amd64.deb
 
 Package: ig
 Version: 0.51.1-ubuntu24.04u10
@@ -51057,6 +51818,19 @@ SHA256: 2c5415f4d25bebcafc5723895991b374f5c621d00dbb17e69029c021dabe0191
 Size: 45125390
 Filename: pool/main/i/ig/ig_0.51.0-ubuntu24.04u14_amd64.deb
 
+Package: kubelogin
+Version: 0.2.17-ubuntu24.04u16
+Architecture: amd64
+Section: -
+Installed-Size: 49956
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: This is a client-go credential (exec) plugin implementing azure authentication. This plugin provides features that are not available in kubectl. It is supported on kubectl v1.11+
+Homepage: https://github.com/Azure/kubelogin
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 90e98b2ed8eb7cc726f009f2b2fe0f7523a72f24dd29e7b5a888e8cae688b1bc
+Size: 13390580
+Filename: pool/main/k/kubelogin/kubelogin_0.2.17-ubuntu24.04u16_amd64.deb
+
 Package: node-problem-detector-kubernetes
 Version: 0.8.25-ubuntu24.04u4
 Architecture: amd64
@@ -51124,6 +51898,19 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: bf472366d903c466e505c3a27618e3a4e51dd15216079926d10f734c2840f2ac
 Size: 21174040
 Filename: pool/main/k/kubectl-gadget/kubectl-gadget_0.53.0-ubuntu24.04u38_amd64.deb
+
+Package: azure-acr-credential-provider
+Version: 1.37.4-ubuntu24.04u4
+Architecture: amd64
+Section: -
+Installed-Size: 28956
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: The acr credential provider is responsible for providing ACR credentials for kubelet
+Homepage: https://github.com/kubernetes-sigs/cloud-provider-azure
+Depends: libc6 (>= 2.34), libssl3
+SHA256: e0b4c69842d652b01b526cc96bf7766106fa375cf6f0631f04a633d7a67e7458
+Size: 6958028
+Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.37.4-ubuntu24.04u4_amd64.deb
 
 Package: azure-functions-core-tools
 Version: 4.12.0-1
@@ -51310,6 +52097,19 @@ Replaces: docker, docker-ce, docker-ee, docker-engine, docker-engine-cs, docker.
 SHA256: 639d35e6a3f76ff5e242a113dcb3a19ade30071474757073e83fec7a0bd3fa94
 Size: 23396124
 Filename: pool/main/m/moby-engine/moby-engine_29.2.0-ubuntu24.04u1_amd64.deb
+
+Package: kubernetes-coredns
+Version: 1.14.3-ubuntu24.04u35
+Architecture: amd64
+Section: -
+Installed-Size: 75858
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: CoreDNS is a DNS server/forwarder, that chains plugins. Each plugin performs a (DNS) function.
+Homepage: https://github.com/coredns/coredns
+Depends: libc6 (>= 2.34), libssl3
+SHA256: f157ca451b343e79ed2ac3f882a424bf180efab9a7be661c3764ad0f78129922
+Size: 17856500
+Filename: pool/main/k/kubernetes-coredns/kubernetes-coredns_1.14.3-ubuntu24.04u35_amd64.deb
 
 Package: azure-acr-credential-provider
 Version: 1.35.8-ubuntu24.04u2
@@ -53352,6 +54152,19 @@ SHA256: 3ef5bccfa0e8fcef1bf55793162daf01b1a8fc2051d9d68ff9c65376a4c6ab67
 Size: 153106074
 Filename: pool/main/m/mdatp/mdatp_101.24032.0007_amd64.deb
 
+Package: node-problem-detector-kubernetes
+Version: 0.8.25-ubuntu24.04u35
+Architecture: amd64
+Section: -
+Installed-Size: 74439
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Node problem detector.
+Homepage: https://github.com/kubernetes/node-problem-detector
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 6c76f3e9b5aec4b137637a9ad845215ebb893d9a61e7bff3eb7979d692fa8c24
+Size: 19078750
+Filename: pool/main/n/node-problem-detector-kubernetes/node-problem-detector-kubernetes_0.8.25-ubuntu24.04u35_amd64.deb
+
 Package: kubectl
 Version: 1.34.0-ubuntu24.04u18
 Architecture: amd64
@@ -54047,6 +54860,21 @@ SHA256: f53e5953b23d98dbc74b20ae17f7c89903bbe516a23bc12d45d0e2115c31940c
 Size: 31224148
 Filename: pool/main/k/kubectl/kubectl_1.27.103-ubuntu24.04u11_amd64.deb
 
+Package: kubeadm
+Version: 1.32.100-ubuntu24.04u11
+Architecture: amd64
+Section: -
+Installed-Size: 110253
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Command-line utility for administering a Kubernetes cluster
+Homepage: https://github.com/aks-lts/kubernetes
+Depends: libc6 (>= 2.34), libssl3
+Provides: kubernetes-kubeadm (= 1.32.100)
+Replaces: kubernetes-kubeadm (<< 1.32.100)
+SHA256: 73ab8fb8d117706a03aa00f734941435626c175d6ba33bb39971233dfeb71c77
+Size: 20234934
+Filename: pool/main/k/kubeadm/kubeadm_1.32.100-ubuntu24.04u11_amd64.deb
+
 Package: kubelet
 Version: 1.34.8-ubuntu24.04u37
 Architecture: amd64
@@ -54722,6 +55550,19 @@ SHA256: aafa1edb24ef0bcf0652c0a390fdb17a66363ee15fd488beab17e0eea572f60b
 Size: 5438238
 Filename: pool/main/n/node-exporter-kubernetes/node-exporter-kubernetes_1.12.1-ubuntu24.04u6_amd64.deb
 
+Package: azure-acr-credential-provider
+Version: 1.33.19-ubuntu24.04u7
+Architecture: amd64
+Section: -
+Installed-Size: 27184
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: The acr credential provider is responsible for providing ACR credentials for kubelet
+Homepage: https://github.com/kubernetes-sigs/cloud-provider-azure
+Depends: libc6 (>= 2.34), libssl3
+SHA256: c8a09d95c6e367ac4b4336c1b4eabde3961b2f29fe6a1cf9438a98dca474776d
+Size: 6601300
+Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.33.19-ubuntu24.04u7_amd64.deb
+
 Package: azure-functions-core-tools-4
 Version: 4.0.7512-1
 Architecture: amd64
@@ -54999,6 +55840,22 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: f5179fdde4ea17dae037e1290109847b636e4bff14b6428821b5cfe1ccf85e64
 Size: 18417210
 Filename: pool/main/k/kubelet/kubelet_1.34.4-ubuntu24.04u46_amd64.deb
+
+Package: moby-cli
+Version: 29.7.2-ubuntu24.04u7
+Architecture: amd64
+Section: -
+Installed-Size: 32375
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: The docker client binary used for connecting to Docker
+Homepage: https://github.com/docker/cli
+Conflicts: docker, docker-ce, docker-ce-cli, docker-ee, docker-ee-cli, docker-engine, docker-engine-cs, docker.io, lxc-docker, lxc-docker-virtual-package
+Depends: libc6 (>= 2.34)
+Recommends: moby-engine
+Replaces: docker, docker-ce, docker-ce-cli, docker-ee, docker-ee-cli, docker-engine, docker-engine-cs, docker.io, lxc-docker, lxc-docker-virtual-package
+SHA256: 5aa5cc6fddbc0bc41c24e0d5306e2755bc786adf5d59477926b7bdb7d22bc521
+Size: 8876190
+Filename: pool/main/m/moby-cli/moby-cli_29.7.2-ubuntu24.04u7_amd64.deb
 
 Package: kubernetes-cri-tools
 Version: 1.34.0-ubuntu24.04u23
@@ -55722,6 +56579,19 @@ Replaces: runc (<= 1.3.5), runc-io (<= 1.3.5)
 SHA256: 3b942a91cfa6d41236f92cffdb5c08933aef381ba453498157efdba34106cfbf
 Size: 3554808
 Filename: pool/main/m/moby-runc/moby-runc_1.3.5-ubuntu24.04u33_amd64.deb
+
+Package: azure-acr-credential-provider
+Version: 1.31.19-ubuntu24.04u4
+Architecture: amd64
+Section: -
+Installed-Size: 40449
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: The acr credential provider is responsible for providing ACR credentials for kubelet
+Homepage: https://github.com/kubernetes-sigs/cloud-provider-azure
+Depends: libc6 (>= 2.34), libssl3
+SHA256: b4654e4ea513ec5c6c258ba47e98aef7a758de13c3208265aa13b5877a7eaa5a
+Size: 9214106
+Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.31.19-ubuntu24.04u4_amd64.deb
 
 Package: kubectl
 Version: 1.34.7-ubuntu24.04u102
@@ -56500,6 +57370,20 @@ Size: 330800
 Filename: pool/main/a/aadsshlogin/aadsshlogin_1.0.028680001_amd64.deb
 
 Package: kubelet
+Version: 1.32.100-ubuntu24.04u10
+Architecture: amd64
+Section: -
+Installed-Size: 96922
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Node agent for Kubernetes clusters
+Homepage: https://github.com/aks-lts/kubernetes
+Conflicts: kubernetes
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 01c62df42350ebe05078eb7731b51b4b232c766661366c87c7d255e016febc45
+Size: 17841800
+Filename: pool/main/k/kubelet/kubelet_1.32.100-ubuntu24.04u10_amd64.deb
+
+Package: kubelet
 Version: 1.34.0-ubuntu24.04u8
 Architecture: amd64
 Section: -
@@ -56939,6 +57823,22 @@ SHA256: a15e56249ec13b876b5a1500695cfbd2ae21e69dbac248592d28926f3cb8287c
 Size: 18297590
 Filename: pool/main/k/kubelet/kubelet_1.35.5-ubuntu24.04u35_amd64.deb
 
+Package: moby-engine
+Version: 29.4.3-ubuntu24.04u8
+Architecture: amd64
+Section: -
+Installed-Size: 92374
+Maintainer: Azure Container Upstream
+Description: Docker container platform (engine package)
+Homepage: https://github.com/moby/moby
+Conflicts: docker, docker-ce, docker-ee, docker-engine, docker-engine-cs, docker.io, lxc-docker, lxc-docker-virtual-package
+Depends: libc6 (>= 2.34), libnftables1 (>= 1.0.2), libsystemd0, iptables, moby-containerd (>= 1.7.0), moby-runc (>= 1.1.0), moby-tini (>= 0.19.0), nftables
+Recommends: apparmor, ca-certificates, kmod, moby-cli, pigz, xz-utils
+Replaces: docker, docker-ce, docker-ee, docker-engine, docker-engine-cs, docker.io, lxc-docker, lxc-docker-virtual-package
+SHA256: 783da868a61c9160fb26fb6f5f0d22e6a2176a02c13c2e7965149ecf6f4b0938
+Size: 23974066
+Filename: pool/main/m/moby-engine/moby-engine_29.4.3-ubuntu24.04u8_amd64.deb
+
 Package: azure-functions-core-tools
 Version: 4.2.1-1
 Architecture: amd64
@@ -57200,6 +58100,19 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: 9f3d4f84eaf4cf5087ddcd6eb7c76a3f18dfd49e6229858d475fa126bf3a6359
 Size: 17023236
 Filename: pool/main/k/kubelet/kubelet_1.32.4-ubuntu24.04u2_amd64.deb
+
+Package: kubectx
+Version: 0.9.5-ubuntu24.04u12
+Architecture: amd64
+Section: -
+Installed-Size: 2736
+Maintainer: Azure Container Upstream
+Description: Faster way to switch between clusters (contexts) in kubectl
+Homepage: https://github.com/ahmetb/kubectx
+Depends: libssl3
+SHA256: c6208fde6eb3b2ab067762bcea1710c6abd1f3a37398bec11fbaa6425574696e
+Size: 1077190
+Filename: pool/main/k/kubectx/kubectx_0.9.5-ubuntu24.04u12_amd64.deb
 
 Package: unbounded-agent
 Version: 0.27.0-ubuntu24.04u1
@@ -58083,6 +58996,19 @@ SHA256: 6e9ba6c23b10ba68a3fc0b9dc1976cc81f9e8e62774a50cfa020864e79d9474e
 Size: 30820292
 Filename: pool/main/k/k8s-device-plugin/k8s-device-plugin_0.17.3-ubuntu24.04u24_amd64.deb
 
+Package: ig
+Version: 0.57.0-ubuntu24.04u12
+Architecture: amd64
+Section: -
+Installed-Size: 195275
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Inspektor Gadget is a set of tools and framework for data collection and system inspection on Kubernetes clusters and Linux hosts using eBPF.
+Homepage: https://www.inspektor-gadget.io
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 82f55fb23d2c70f74ccea1a4aa508e5fa73fe5e0c535901537260131b515097a
+Size: 48076826
+Filename: pool/main/i/ig/ig_0.57.0-ubuntu24.04u12_amd64.deb
+
 Package: kubernetes-cri-tools
 Version: 1.34.0-ubuntu24.04u3
 Architecture: amd64
@@ -58452,6 +59378,19 @@ Replaces: docker, docker-ce, docker-ee, docker-engine, docker-engine-cs, docker.
 SHA256: 12babdad56ab27f06cbe01390901c436b189f974e20f8ace4c7b9a1cef22686f
 Size: 23982430
 Filename: pool/main/m/moby-engine/moby-engine_29.5.3-ubuntu24.04u2_amd64.deb
+
+Package: k3s
+Version: 1.37.3-ubuntu24.04u2
+Architecture: amd64
+Section: -
+Installed-Size: 93391
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Lightweight Kubernetes
+Homepage: https://k3s.io
+Depends: libc6 (>= 2.34), iptables, libseccomp2, libssl3
+SHA256: d9cdc203eeb1cca3cc83c204446ffefed6578e90dd60196b9124cc0dab747446
+Size: 88785358
+Filename: pool/main/k/k3s/k3s_1.37.3-ubuntu24.04u2_amd64.deb
 
 Package: kubectl-gadget
 Version: 0.54.1-ubuntu24.04u4
@@ -60668,6 +61607,19 @@ SHA256: 34415c358974e3d2d558190a8d530169d7e793b9870a1574f3380fc2fd89cc2a
 Size: 18519042
 Filename: pool/main/k/kubeadm/kubeadm_1.31.100-ubuntu24.04u1_amd64.deb
 
+Package: azure-acr-credential-provider
+Version: 1.35.11-ubuntu24.04u6
+Architecture: amd64
+Section: -
+Installed-Size: 27863
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: The acr credential provider is responsible for providing ACR credentials for kubelet
+Homepage: https://github.com/kubernetes-sigs/cloud-provider-azure
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 745bddf826b236dbe223f3b398802cae876e2ffe1dfe205defb25a9c1480c18f
+Size: 6764046
+Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.35.11-ubuntu24.04u6_amd64.deb
+
 Package: nvidia-device-plugin
 Version: 0.18.2-ubuntu24.04u24
 Architecture: amd64
@@ -61415,6 +62367,19 @@ SHA256: c62c17f9ec6dec3843bb9e0dbd82fd751facbe612852bf87670c0dc4478366a1
 Size: 35373304
 Filename: pool/main/k/kubectl/kubectl_1.33.8-ubuntu24.04u10_amd64.deb
 
+Package: kubernetes-coredns
+Version: 1.13.2-ubuntu24.04u40
+Architecture: amd64
+Section: -
+Installed-Size: 77261
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: CoreDNS is a DNS server/forwarder, that chains plugins. Each plugin performs a (DNS) function.
+Homepage: https://github.com/coredns/coredns
+Depends: libc6 (>= 2.34), libssl3
+SHA256: b2383d541072a2711e1d2d0af6eceaded0a5d54e708fec12af33c11f1eea6ef8
+Size: 17994942
+Filename: pool/main/k/kubernetes-coredns/kubernetes-coredns_1.13.2-ubuntu24.04u40_amd64.deb
+
 Package: azure-acr-credential-provider
 Version: 1.35.4-ubuntu24.04u1
 Architecture: amd64
@@ -61567,6 +62532,20 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: 4712ac8fc9800e5526a6dd1028afb4e66a8c45405b0dcae5ef1146dfe3a9728a
 Size: 21083644
 Filename: pool/main/k/kubectl-gadget/kubectl-gadget_0.53.0-ubuntu24.04u3_amd64.deb
+
+Package: kubectl
+Version: 1.35.0-ubuntu24.04u104
+Architecture: amd64
+Section: -
+Installed-Size: 150837
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Command-line utility for interacting with a Kubernetes cluster
+Homepage: https://github.com/kubernetes/kubernetes
+Conflicts: kubernetes, kubernetes-client
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 6f1defb4d75a5d753358c92bdbfd31a2cfb08481d5f2f98d8489182273187250
+Size: 34823260
+Filename: pool/main/k/kubectl/kubectl_1.35.0-ubuntu24.04u104_amd64.deb
 
 Package: aziot-edge
 Version: 1.5.13-1
@@ -65910,6 +66889,22 @@ SHA256: cadf00a63cf9895fa9f2bd6e2f1841ca7f901b5b402e1f1b1f2ea3e77849ccec
 Size: 46806106
 Filename: pool/main/i/ig/ig_0.56.0-ubuntu24.04u10_amd64.deb
 
+Package: moby-runc
+Version: 1.3.7-ubuntu24.04u3
+Architecture: amd64
+Section: -
+Installed-Size: 10755
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: CLI tool for spawning and running containers according to the OCI specification
+Homepage: https://github.com/opencontainers/runc
+Conflicts: runc, runc-io
+Depends: libc6 (>= 2.38), libseccomp2 (>= 2.5.0)
+Provides: runc (= 1.3.7)
+Replaces: runc (<= 1.3.7), runc-io (<= 1.3.7)
+SHA256: d54a3f2ba10e15c4716d2d11eaac6b8c77284f077bacbc65c0cf0a194727df07
+Size: 3606420
+Filename: pool/main/m/moby-runc/moby-runc_1.3.7-ubuntu24.04u3_amd64.deb
+
 Package: k8s-device-plugin
 Version: 0.17.3-ubuntu24.04u34
 Architecture: amd64
@@ -67428,6 +68423,19 @@ SHA256: e2228d1eb6fc61e07468b3fc38286c813f43e386f8374c3b1f91ee95b805c1f4
 Size: 6949638
 Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.37.3-ubuntu24.04u2_amd64.deb
 
+Package: azure-acr-credential-provider
+Version: 1.36.7-ubuntu24.04u7
+Architecture: amd64
+Section: -
+Installed-Size: 27826
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: The acr credential provider is responsible for providing ACR credentials for kubelet
+Homepage: https://github.com/kubernetes-sigs/cloud-provider-azure
+Depends: libc6 (>= 2.34), libssl3
+SHA256: fd791f22dcea6dc9644878eb43799716c71d436ac9629d9200db52053d94b715
+Size: 6786176
+Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.36.7-ubuntu24.04u7_amd64.deb
+
 Package: libmsquic
 Version: 2.4.1
 Architecture: amd64
@@ -68077,6 +69085,19 @@ SHA256: ce4762183b39d5d13c9014a4a8abe44114a1d5ab371ab303ba8625a89fd298b1
 Size: 51842
 Filename: pool/main/a/azihsm-sdk/libengine-azihsm-openssl_3.2.209.0+noble_amd64.deb
 
+Package: kubernetes-cri-tools
+Version: 1.34.0-ubuntu24.04u52
+Architecture: amd64
+Section: -
+Installed-Size: 59261
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Command-line tools for interacting with Kubernetes Container Runtime Interface (CRI), including crictl and critest.
+Homepage: https://github.com/kubernetes-sigs/cri-tools
+Depends: libc6 (>= 2.34), libssl3
+SHA256: c933e3485572ea4dd646210b0456ea09e7f34ca69f911cbc9655e90b59accdb8
+Size: 17278404
+Filename: pool/main/k/kubernetes-cri-tools/kubernetes-cri-tools_1.34.0-ubuntu24.04u52_amd64.deb
+
 Package: moby-runc
 Version: 1.5.0-ubuntu24.04u8
 Architecture: amd64
@@ -68458,6 +69479,19 @@ Replaces: kubernetes-kubeadm (<< 1.31.101)
 SHA256: df6b1ab514559632968b9d846d95e9208271db174f4074d04ea5424b38107d53
 Size: 18775516
 Filename: pool/main/k/kubeadm/kubeadm_1.31.101-ubuntu24.04u3_amd64.deb
+
+Package: trivy
+Version: 0.74.0-ubuntu24.04u16
+Architecture: amd64
+Section: -
+Installed-Size: 247426
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Trivy is a comprehensive and versatile security scanner.
+Homepage: https://github.com/aquasecurity/trivy
+Depends: libc6 (>= 2.34), libssl3t64
+SHA256: 8db02db36b03b9afef9d1f966fa5b30e0d007f2de51fc2504336c6941af9b1fe
+Size: 55424112
+Filename: pool/main/t/trivy/trivy_0.74.0-ubuntu24.04u16_amd64.deb
 
 Package: kubelet
 Version: 1.34.4-ubuntu24.04u17
@@ -70418,6 +71452,19 @@ SHA256: c00ca3b84df735708e1dcc7a08c31e9dfbd7c860606bc12fc2504b143af1cd07
 Size: 18098844
 Filename: pool/main/k/kubelet/kubelet_1.33.12-ubuntu24.04u8_amd64.deb
 
+Package: azure-acr-credential-provider
+Version: 1.34.16-ubuntu24.04u6
+Architecture: amd64
+Section: -
+Installed-Size: 27908
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: The acr credential provider is responsible for providing ACR credentials for kubelet
+Homepage: https://github.com/kubernetes-sigs/cloud-provider-azure
+Depends: libc6 (>= 2.34), libssl3
+SHA256: ec6e2c3a490ce06b7ad77a7fa30b4bf350707f975f79dcf67cea7e27735a7dff
+Size: 6775970
+Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.34.16-ubuntu24.04u6_amd64.deb
+
 Package: kubectl
 Version: 1.34.8-ubuntu24.04u25
 Architecture: amd64
@@ -71156,6 +72203,19 @@ Replaces: k8s-device-plugin (<< 0.17.4)
 SHA256: 1e8e4e83b6f91a0410df9da99d828622edc55cb6ee68abc39c90d252b7180693
 Size: 31103020
 Filename: pool/main/n/nvidia-device-plugin/nvidia-device-plugin_0.19.1-ubuntu24.04u30_amd64.deb
+
+Package: unbounded-agent
+Version: 0.21.0-ubuntu24.04u4
+Architecture: amd64
+Section: -
+Installed-Size: 56852
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Unbounded Linux worker agent
+Homepage: https://github.com/Azure/unbounded
+Depends: libc6 (>= 2.34), libssl3
+SHA256: d77f5e2cd6cec153ea06d9fa2fa019cfe60e03c133bce74d0dbb9e3b07ad7576
+Size: 12347386
+Filename: pool/main/u/unbounded-agent/unbounded-agent_0.21.0-ubuntu24.04u4_amd64.deb
 
 Package: kubectl-gadget
 Version: 0.50.1-ubuntu24.04u4
@@ -72209,6 +73269,19 @@ SHA256: ff7d56218ad9d8c0e2b58847535421db4b65637f9aedd912d175bdc0209026ef
 Size: 35030400
 Filename: pool/main/k/kubectl/kubectl_1.33.1-ubuntu24.04u4_amd64.deb
 
+Package: kubectl-gadget
+Version: 0.58.0-ubuntu24.04u10
+Architecture: amd64
+Section: -
+Installed-Size: 90627
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Inspektor Gadget is a set of tools and framework for data collection and system inspection on Kubernetes clusters and Linux hosts using eBPF.
+Homepage: https://www.inspektor-gadget.io
+Depends: libc6 (>= 2.34), libssl3t64
+SHA256: a96da80d8e314799b5800ce05686936945fc645ed52180e3799124652ea179b0
+Size: 21799692
+Filename: pool/main/k/kubectl-gadget/kubectl-gadget_0.58.0-ubuntu24.04u10_amd64.deb
+
 Package: kubectl
 Version: 1.35.2-ubuntu24.04u41
 Architecture: amd64
@@ -72314,6 +73387,19 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: 40a3a98e0895f23940ec9fb8b3852a3ebe256343f79606e71177c30b5cf3eda3
 Size: 17495498
 Filename: pool/main/k/kubectl/kubectl_1.31.1-ubuntu24.04u3_amd64.deb
+
+Package: kubernetes-coredns
+Version: 1.14.7-ubuntu24.04u14
+Architecture: amd64
+Section: -
+Installed-Size: 77123
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: CoreDNS is a DNS server/forwarder, that chains plugins. Each plugin performs a (DNS) function.
+Homepage: https://github.com/coredns/coredns
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 6faba47a760788b5fb8704fe8c89805075be204f5a36c137bdbd24ea6bab8484
+Size: 18253322
+Filename: pool/main/k/kubernetes-coredns/kubernetes-coredns_1.14.7-ubuntu24.04u14_amd64.deb
 
 Package: kubectl-gadget
 Version: 0.49.0-ubuntu24.04u4
@@ -73027,6 +74113,19 @@ SHA256: a8977ad0bdee78c3b032c2cc734c8d289509cfa60bc86e05ee863c8e9d8e068b
 Size: 31482982
 Filename: pool/main/n/nvidia-device-plugin/nvidia-device-plugin_0.20.2-ubuntu24.04u3_amd64.deb
 
+Package: kubelogin
+Version: 0.2.19-ubuntu24.04u15
+Architecture: amd64
+Section: -
+Installed-Size: 49865
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: This is a client-go credential (exec) plugin implementing azure authentication. This plugin provides features that are not available in kubectl. It is supported on kubectl v1.11+
+Homepage: https://github.com/Azure/kubelogin
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 8630b04b86a606828c76c65fecfdb1cae6da63e54a83a5f858214c9f24197357
+Size: 13328192
+Filename: pool/main/k/kubelogin/kubelogin_0.2.19-ubuntu24.04u15_amd64.deb
+
 Package: k8s-device-plugin
 Version: 0.17.3-ubuntu24.04u20
 Architecture: amd64
@@ -73053,6 +74152,19 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: 51bd6a08b457ed14879fac68ac22531315541a1dba0a2e9b8ad12b2fd68a0741
 Size: 34567546
 Filename: pool/main/k/kubectl/kubectl_1.35.5-ubuntu24.04u17_amd64.deb
+
+Package: kubelogin
+Version: 0.2.12-ubuntu24.04u22
+Architecture: amd64
+Section: -
+Installed-Size: 49964
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: This is a client-go credential (exec) plugin implementing azure authentication. This plugin provides features that are not available in kubectl. It is supported on kubectl v1.11+
+Homepage: https://github.com/Azure/kubelogin
+Depends: libc6 (>= 2.34), libssl3
+SHA256: f21b8a501ec681eff96a11b4d8bcadf7e839c9c4142afebda3c3a356e604ef6c
+Size: 13390978
+Filename: pool/main/k/kubelogin/kubelogin_0.2.12-ubuntu24.04u22_amd64.deb
 
 Package: kubelet
 Version: 1.35.7-ubuntu24.04u8
@@ -73440,6 +74552,21 @@ Replaces: dra-driver-nvidia-gpu (<< 0.4.0)
 SHA256: ca1441ac55f852fc1f5084725a6816986bd81041d7cca7475e931afc553cbf02
 Size: 12245470
 Filename: pool/main/d/dra-driver-nvidia-gpu/dra-driver-nvidia-gpu_0.4.0-ubuntu24.04u1_amd64.deb
+
+Package: containernetworking-plugins
+Version: 1.9.0-ubuntu24.04u82
+Architecture: amd64
+Section: -
+Installed-Size: 81286
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: reference cni plugins (not azure but used by kubenet and containerd)
+Homepage: https://github.com/containernetworking/plugins
+Depends: libc6 (>= 2.34), libssl3
+Provides: cni-plugins (= 1.9.0)
+Replaces: cni-plugins (<< 1.9.0)
+SHA256: 1b035292b03dc75c4a9f466da21e2b32bb7e37738bc951333b80feaeb878a4a3
+Size: 12551118
+Filename: pool/main/c/containernetworking-plugins/containernetworking-plugins_1.9.0-ubuntu24.04u82_amd64.deb
 
 Package: moby-tini
 Version: 0.19.0-ubuntu24.04u2
@@ -74972,6 +76099,19 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: 5c93875603f976b386a0a87c2ce40c9758083f835ed5ee323f729808917502c3
 Size: 46304472
 Filename: pool/main/i/ig/ig_0.53.0-ubuntu24.04u19_amd64.deb
+
+Package: node-exporter-kubernetes
+Version: 1.10.2-ubuntu24.04u30
+Architecture: amd64
+Section: -
+Installed-Size: 17578
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Node exporter.
+Homepage: https://github.com/prometheus/node_exporter
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 2e20bbd849e3365f1aacf958ddc0e5530432615b65477aafbc3486896b6e2546
+Size: 5632060
+Filename: pool/main/n/node-exporter-kubernetes/node-exporter-kubernetes_1.10.2-ubuntu24.04u30_amd64.deb
 
 Package: kubectl
 Version: 1.32.10-ubuntu24.04u1
@@ -77655,6 +78795,19 @@ SHA256: 7837f96e3b5e6a5622167706f784c447329fb310c14a8e797d23d249c802bc0a
 Size: 18233372
 Filename: pool/main/n/node-problem-detector-kubernetes/node-problem-detector-kubernetes_0.8.20-ubuntu24.04u35_amd64.deb
 
+Package: azure-acr-credential-provider
+Version: 1.35.13-ubuntu24.04u4
+Architecture: amd64
+Section: -
+Installed-Size: 27880
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: The acr credential provider is responsible for providing ACR credentials for kubelet
+Homepage: https://github.com/kubernetes-sigs/cloud-provider-azure
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 292ef6b811280052694947f3e6f8500c1a0747bb48406e15cdd2d350d721c853
+Size: 6766356
+Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.35.13-ubuntu24.04u4_amd64.deb
+
 Package: kubelet
 Version: 1.34.6-ubuntu24.04u30
 Architecture: amd64
@@ -78017,6 +79170,22 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: 9b968b956106fa5e49b740e3a0a4a345665ddefaaa2d4dbc264573ac74da53a8
 Size: 35228884
 Filename: pool/main/k/kubectl/kubectl_1.36.2-ubuntu24.04u29_amd64.deb
+
+Package: moby-cli
+Version: 29.5.3-ubuntu24.04u8
+Architecture: amd64
+Section: -
+Installed-Size: 31995
+Maintainer: Azure Container Upstream
+Description: The docker client binary used for connecting to Docker
+Homepage: https://github.com/docker/cli
+Conflicts: docker, docker-ce, docker-ce-cli, docker-ee, docker-ee-cli, docker-engine, docker-engine-cs, docker.io, lxc-docker, lxc-docker-virtual-package
+Depends: libc6 (>= 2.34)
+Recommends: moby-engine
+Replaces: docker, docker-ce, docker-ce-cli, docker-ee, docker-ee-cli, docker-engine, docker-engine-cs, docker.io, lxc-docker, lxc-docker-virtual-package
+SHA256: befc9a1179e84e4110581a4cd1cf91aced10575112da1be7f999fd6a60ed667d
+Size: 8779102
+Filename: pool/main/m/moby-cli/moby-cli_29.5.3-ubuntu24.04u8_amd64.deb
 
 Package: kubectl
 Version: 1.36.3-ubuntu24.04u15
@@ -79399,6 +80568,19 @@ SHA256: 5f84a9133ab4f6d13b145dcf8dd8b1e9dfea09228a73dd2c710061b82e95f162
 Size: 20434924
 Filename: pool/main/k/kubeadm/kubeadm_1.34.11-ubuntu24.04u18_amd64.deb
 
+Package: kubelogin
+Version: 0.2.10-ubuntu24.04u22
+Architecture: amd64
+Section: -
+Installed-Size: 49800
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: This is a client-go credential (exec) plugin implementing azure authentication. This plugin provides features that are not available in kubectl. It is supported on kubectl v1.11+
+Homepage: https://github.com/Azure/kubelogin
+Depends: libc6 (>= 2.34), libssl3
+SHA256: ccbb20118fa8391b4e0385eddc4c0c59f90fb7bfbe8d8675a19089e2cd14fefc
+Size: 13333112
+Filename: pool/main/k/kubelogin/kubelogin_0.2.10-ubuntu24.04u22_amd64.deb
+
 Package: kubectl
 Version: 1.35.6-ubuntu24.04u102
 Architecture: amd64
@@ -79637,6 +80819,22 @@ SHA256: ee181255f2b6d153ce0b9cc3a9a2ec670284c164150ebff8f2deefd51252c6e9
 Size: 34593674
 Filename: pool/main/k/kubectl/kubectl_1.35.0-ubuntu24.04u26_amd64.deb
 
+Package: moby-engine
+Version: 29.3.1-ubuntu24.04u8
+Architecture: amd64
+Section: -
+Installed-Size: 92622
+Maintainer: Azure Container Upstream
+Description: Docker container platform (engine package)
+Homepage: https://github.com/moby/moby
+Conflicts: docker, docker-ce, docker-ee, docker-engine, docker-engine-cs, docker.io, lxc-docker, lxc-docker-virtual-package
+Depends: libc6 (>= 2.34), libnftables1 (>= 1.0.2), libsystemd0, iptables, moby-containerd (>= 1.7.0), moby-runc (>= 1.1.0), moby-tini (>= 0.19.0), nftables
+Recommends: apparmor, ca-certificates, kmod, moby-cli, pigz, xz-utils
+Replaces: docker, docker-ce, docker-ee, docker-engine, docker-engine-cs, docker.io, lxc-docker, lxc-docker-virtual-package
+SHA256: 41f843731e534727c8a7118d214333e6d63667ca34ec2339f1f5cca49df22a63
+Size: 24056382
+Filename: pool/main/m/moby-engine/moby-engine_29.3.1-ubuntu24.04u8_amd64.deb
+
 Package: kubeadm
 Version: 1.34.12-ubuntu24.04u4
 Architecture: amd64
@@ -79711,6 +80909,19 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: ba5baf3e4c32334b6d169e827a611c6497e28b03990ebb7df6921589cb51a08e
 Size: 5361022
 Filename: pool/main/n/node-exporter-kubernetes/node-exporter-kubernetes_1.10.0-ubuntu24.04u8_amd64.deb
+
+Package: kubelogin
+Version: 0.2.14-ubuntu24.04u21
+Architecture: amd64
+Section: -
+Installed-Size: 49952
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: This is a client-go credential (exec) plugin implementing azure authentication. This plugin provides features that are not available in kubectl. It is supported on kubectl v1.11+
+Homepage: https://github.com/Azure/kubelogin
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 341eff3c0d96997f2b2d9f35fadd265258b8c2d8f0eecb1a5925d0ffa3e5f395
+Size: 13386642
+Filename: pool/main/k/kubelogin/kubelogin_0.2.14-ubuntu24.04u21_amd64.deb
 
 Package: kubectl
 Version: 1.34.6-ubuntu24.04u30
@@ -81318,6 +82529,22 @@ SHA256: ec8acefd131b68dffb895f8d9ecbb03e26e8eb1ab514c7e75d6c9ca0988e197e
 Size: 18102870
 Filename: pool/main/k/kubelet/kubelet_1.35.3-ubuntu24.04u12_amd64.deb
 
+Package: moby-cli
+Version: 29.3.1-ubuntu24.04u8
+Architecture: amd64
+Section: -
+Installed-Size: 31795
+Maintainer: Azure Container Upstream
+Description: The docker client binary used for connecting to Docker
+Homepage: https://github.com/docker/cli
+Conflicts: docker, docker-ce, docker-ce-cli, docker-ee, docker-ee-cli, docker-engine, docker-engine-cs, docker.io, lxc-docker, lxc-docker-virtual-package
+Depends: libc6 (>= 2.34)
+Recommends: moby-engine
+Replaces: docker, docker-ce, docker-ce-cli, docker-ee, docker-ee-cli, docker-engine, docker-engine-cs, docker.io, lxc-docker, lxc-docker-virtual-package
+SHA256: 931adbb80b93c021f594e0a2093f70033f0289a7452d7f48a2755074d085238c
+Size: 8725356
+Filename: pool/main/m/moby-cli/moby-cli_29.3.1-ubuntu24.04u8_amd64.deb
+
 Package: kubelet
 Version: 1.37.4-ubuntu24.04u1
 Architecture: amd64
@@ -82381,6 +83608,19 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: 5e094020a8c1cc88cb8d20e67290237e5860e477413b84a4b9de422f30834416
 Size: 46778126
 Filename: pool/main/i/ig/ig_0.52.0-ubuntu24.04u68_amd64.deb
+
+Package: kubelogin
+Version: 0.2.22-ubuntu24.04u6
+Architecture: amd64
+Section: -
+Installed-Size: 49869
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: This is a client-go credential (exec) plugin implementing azure authentication. This plugin provides features that are not available in kubectl. It is supported on kubectl v1.11+
+Homepage: https://github.com/Azure/kubelogin
+Depends: libc6 (>= 2.34), libssl3
+SHA256: fb3b8a82035c305e90ebd448eeb12510226903b77049c15e2ccafe197fcc1efb
+Size: 13342826
+Filename: pool/main/k/kubelogin/kubelogin_0.2.22-ubuntu24.04u6_amd64.deb
 
 Package: kubectl
 Version: 1.34.9-ubuntu24.04u5
@@ -83928,6 +85168,22 @@ SHA256: 54683b0cec60b098df4cfdadeecfccb7c6a7c706b155c50070b40d4ba07d40ee
 Size: 19896070
 Filename: pool/main/k/kubeadm/kubeadm_1.35.5-ubuntu24.04u3_amd64.deb
 
+Package: moby-containerd
+Version: 2.0.14-ubuntu24.04u7
+Architecture: amd64
+Section: -
+Installed-Size: 92713
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: containerd is an industry-standard container runtime with an emphasis on simplicity, robustness, and portability.
+Homepage: https://github.com/containerd/containerd
+Conflicts: docker, docker-ce, docker-ee, docker-engine, docker-engine-cs, docker.io
+Depends: libc6 (>= 2.34), moby-runc (>= 1.1.0)
+Recommends: ca-certificates, pigz, xz-utils
+Replaces: docker, docker-ce, docker-ee, docker-engine, docker-engine-cs, docker.io
+SHA256: d2f0932d6ccc11b62a8aaad2b6de8607640aac7ea59492fe6e7323df4c083551
+Size: 26086994
+Filename: pool/main/m/moby-containerd/moby-containerd_2.0.14-ubuntu24.04u7_amd64.deb
+
 Package: moby-runc
 Version: 1.3.7-ubuntu24.04u1
 Architecture: amd64
@@ -84495,6 +85751,19 @@ Recommends: moby-cli
 SHA256: c8c49c9434bd19c22c19b23941e14bc0302e82745343c9bf52d67eda111a50d4
 Size: 18249348
 Filename: pool/main/m/moby-buildx/moby-buildx_0.37.2-ubuntu24.04u5_amd64.deb
+
+Package: node-problem-detector-kubernetes
+Version: 0.8.21-ubuntu24.04u29
+Architecture: amd64
+Section: -
+Installed-Size: 69891
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Node problem detector.
+Homepage: https://github.com/kubernetes/node-problem-detector
+Depends: libc6 (>= 2.34), libssl3
+SHA256: bacd3cc608781fdaaa17a4df115bee985b2766b7caaf5489b49507794486a3bb
+Size: 18122716
+Filename: pool/main/n/node-problem-detector-kubernetes/node-problem-detector-kubernetes_0.8.21-ubuntu24.04u29_amd64.deb
 
 Package: moby-compose
 Version: 5.7.2-ubuntu24.04u1
@@ -85490,6 +86759,19 @@ SHA256: daabf27373ecac7d85d9fa36b81f62c962de5ea6ab6cd6824125e8cf83c14d30
 Size: 21174916
 Filename: pool/main/k/kubectl-gadget/kubectl-gadget_0.51.1-ubuntu24.04u54_amd64.deb
 
+Package: azurelustre-csi
+Version: 0.7.0-ubuntu24.04u12
+Architecture: amd64
+Section: -
+Installed-Size: 70833
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: This driver allows Kubernetes to access Azure Lustre file system.
+Homepage: https://github.com/kubernetes-sigs/azurelustre-csi-driver
+Depends: libc6 (>= 2.34), ca-certificates, curl, gpg, iproute2, kmod, libatomic1, libssl3, symcrypt, symcrypt-openssl
+SHA256: 95410e39de9979d90048f33f8f52dc19dfb4015e0877d8d27e9231a3b26254d8
+Size: 14118404
+Filename: pool/main/a/azurelustre-csi/azurelustre-csi_0.7.0-ubuntu24.04u12_amd64.deb
+
 Package: kubeadm
 Version: 1.34.11-ubuntu24.04u7
 Architecture: amd64
@@ -85706,6 +86988,19 @@ Replaces: docker, docker-ce, docker-ee, docker-engine, docker-engine-cs, docker.
 SHA256: 18dd35f5973335b14092354a000442cfb9b5714ba257e2aad85487f4b273263e
 Size: 21984052
 Filename: pool/main/m/moby-containerd/moby-containerd_2.3.6-ubuntu24.04u6_amd64.deb
+
+Package: containerd-accelerated-container-image
+Version: 1.4.4-ubuntu24.04u22
+Architecture: amd64
+Section: -
+Installed-Size: 64579
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Containerd snapshotter for overlaybd image format
+Homepage: https://github.com/containerd/accelerated-container-image
+Depends: libc6 (>= 2.34), libssl3
+SHA256: ebf04ef67772ad281e07c9b909b9142fde7d3c1e4a27ae67ac7f016daaa302d8
+Size: 20524920
+Filename: pool/main/c/containerd-accelerated-container-image/containerd-accelerated-container-image_1.4.4-ubuntu24.04u22_amd64.deb
 
 Package: kubectl-gadget
 Version: 0.58.1-ubuntu24.04u3
@@ -86781,6 +88076,22 @@ SHA256: 80784a790033c9ab8bafd7df5ee94f2a2f95d85292b1824ecd0a922ade12fdc3
 Size: 21903820
 Filename: pool/main/k/kubectl-gadget/kubectl-gadget_0.57.0-ubuntu24.04u1_amd64.deb
 
+Package: moby-containerd
+Version: 2.4.3-ubuntu24.04u2
+Architecture: amd64
+Section: -
+Installed-Size: 78975
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: containerd is an industry-standard container runtime with an emphasis on simplicity, robustness, and portability.
+Homepage: https://github.com/containerd/containerd
+Conflicts: docker, docker-ce, docker-ee, docker-engine, docker-engine-cs, docker.io
+Depends: libc6 (>= 2.34), moby-runc (>= 1.1.0)
+Recommends: ca-certificates, pigz, xz-utils
+Replaces: docker, docker-ce, docker-ee, docker-engine, docker-engine-cs, docker.io
+SHA256: e34e1f18e1c929a05bdcbdc0069d876bdaa549ad4a7be9b2713defa0f25121c2
+Size: 22420678
+Filename: pool/main/m/moby-containerd/moby-containerd_2.4.3-ubuntu24.04u2_amd64.deb
+
 Package: azure-acr-credential-provider
 Version: 1.34.11-ubuntu24.04u5
 Architecture: amd64
@@ -87117,6 +88428,19 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: 5f94d2f282a402d412a08f416005fe9c3e92a9e9f23ee4219c70aa7379326dee
 Size: 21127452
 Filename: pool/main/k/kubectl-gadget/kubectl-gadget_0.53.0-ubuntu24.04u18_amd64.deb
+
+Package: kubectl-gadget
+Version: 0.59.0-ubuntu24.04u3
+Architecture: amd64
+Section: -
+Installed-Size: 95105
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Inspektor Gadget is a set of tools and framework for data collection and system inspection on Kubernetes clusters and Linux hosts using eBPF.
+Homepage: https://www.inspektor-gadget.io
+Depends: libc6 (>= 2.34), libssl3t64
+SHA256: c2bbce3ce7d1c8afc305c4589cd34531ae3395ea4265ff0e70a66d3c3efbe74a
+Size: 23364404
+Filename: pool/main/k/kubectl-gadget/kubectl-gadget_0.59.0-ubuntu24.04u3_amd64.deb
 
 Package: ig
 Version: 0.54.1-ubuntu24.04u1
@@ -87567,6 +88891,19 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: 0c142c4229227e5c7545d66bcee40e38f4e3a5f0b929acdd087997e7505f961c
 Size: 6914128
 Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.35.10-ubuntu24.04u1_amd64.deb
+
+Package: unbounded-agent
+Version: 0.27.0-ubuntu24.04u2
+Architecture: amd64
+Section: -
+Installed-Size: 57766
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Unbounded Linux worker agent
+Homepage: https://github.com/Azure/unbounded
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 31758ba420ef65ad027fb45a092aa162c61f7d5b2d6b7eb148dcb4626306faac
+Size: 12832378
+Filename: pool/main/u/unbounded-agent/unbounded-agent_0.27.0-ubuntu24.04u2_amd64.deb
 
 Package: dra-driver-nvidia-gpu
 Version: 0.4.1-ubuntu24.04u24
@@ -89463,6 +90800,19 @@ SHA256: 069099c72d0633cbc79b857c761c34a2bd93a89c216a4dbaef8bf5945a2e1620
 Size: 13148288
 Filename: pool/main/k/kubelogin/kubelogin_0.2.16-ubuntu24.04u11_amd64.deb
 
+Package: kubectx
+Version: 0.10.0-ubuntu24.04u12
+Architecture: amd64
+Section: -
+Installed-Size: 13075
+Maintainer: Azure Container Upstream
+Description: Faster way to switch between clusters (contexts) in kubectl
+Homepage: https://github.com/ahmetb/kubectx
+Depends: libc6 (>= 2.34), libssl3
+SHA256: b3dd4f5cbd7efedee282e67ada8a97946015179b25598c04833887a0002e7f20
+Size: 4202098
+Filename: pool/main/k/kubectx/kubectx_0.10.0-ubuntu24.04u12_amd64.deb
+
 Package: kubelet
 Version: 1.35.7-ubuntu24.04u3
 Architecture: amd64
@@ -89606,6 +90956,19 @@ SHA256: ad1a758474995ca890f255e974a156a829a9ae03944e5ce2bbf114bf5af19298
 Size: 60366006
 Filename: pool/main/m/msft-golang/msft-golang_1.26.12-ubuntu24.04u1_amd64.deb
 
+Package: azure-acr-credential-provider
+Version: 1.34.20-ubuntu24.04u2
+Architecture: amd64
+Section: -
+Installed-Size: 27940
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: The acr credential provider is responsible for providing ACR credentials for kubelet
+Homepage: https://github.com/kubernetes-sigs/cloud-provider-azure
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 5cc829b61aa51af209ea7697059b7c7d92f465210fd2c917cfaa9aebfc5b85d9
+Size: 6787540
+Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.34.20-ubuntu24.04u2_amd64.deb
+
 Package: kubectl
 Version: 1.33.5-ubuntu24.04u4
 Architecture: amd64
@@ -89632,6 +90995,22 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: f05ee7ff226dd549441aeeea439190c4e2cae4d1618dd7140bbab56b6d77aa8b
 Size: 16994262
 Filename: pool/main/k/kubernetes-coredns/kubernetes-coredns_1.13.2-ubuntu24.04u10_amd64.deb
+
+Package: moby-containerd
+Version: 2.3.8-ubuntu24.04u2
+Architecture: amd64
+Section: -
+Installed-Size: 79310
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: containerd is an industry-standard container runtime with an emphasis on simplicity, robustness, and portability.
+Homepage: https://github.com/containerd/containerd
+Conflicts: docker, docker-ce, docker-ee, docker-engine, docker-engine-cs, docker.io
+Depends: libc6 (>= 2.34), moby-runc (>= 1.1.0)
+Recommends: ca-certificates, pigz, xz-utils
+Replaces: docker, docker-ce, docker-ee, docker-engine, docker-engine-cs, docker.io
+SHA256: 4fff8fcdc7477d0545478c643e2861f20eca8355eea18b4a00ee08ce2b04e055
+Size: 22474124
+Filename: pool/main/m/moby-containerd/moby-containerd_2.3.8-ubuntu24.04u2_amd64.deb
 
 Package: kubectl
 Version: 1.35.4-ubuntu24.04u11
@@ -89660,6 +91039,19 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: fc97207c4df251f8d11037ce990c9addf28aeefbc5268f79643f2fdb309f8abf
 Size: 36244196
 Filename: pool/main/k/kubectl/kubectl_1.37.2-ubuntu24.04u3_amd64.deb
+
+Package: azure-acr-credential-provider
+Version: 1.36.12-ubuntu24.04u2
+Architecture: amd64
+Section: -
+Installed-Size: 27979
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: The acr credential provider is responsible for providing ACR credentials for kubelet
+Homepage: https://github.com/kubernetes-sigs/cloud-provider-azure
+Depends: libc6 (>= 2.34), libssl3
+SHA256: fac1913f0a5af51d449cc2402b26c8b811d04c130950dc6976f260aedc906faf
+Size: 6807488
+Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.36.12-ubuntu24.04u2_amd64.deb
 
 Package: kubectl-gadget
 Version: 0.54.1-ubuntu24.04u17
@@ -90935,6 +92327,19 @@ SHA256: 65f6570abbce01557fb0c894d589ee1dcdbc0e392b694c00ef3b93209aaf9021
 Size: 19946364
 Filename: pool/main/k/kubeadm/kubeadm_1.35.7-ubuntu24.04u4_amd64.deb
 
+Package: kubectl-gadget
+Version: 0.56.2-ubuntu24.04u15
+Architecture: amd64
+Section: -
+Installed-Size: 86235
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Inspektor Gadget is a set of tools and framework for data collection and system inspection on Kubernetes clusters and Linux hosts using eBPF.
+Homepage: https://www.inspektor-gadget.io
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 21af54711fdb0ac5f7a024d9187989f5c52fa0630f767b21d416602eb5bd42fe
+Size: 21430382
+Filename: pool/main/k/kubectl-gadget/kubectl-gadget_0.56.2-ubuntu24.04u15_amd64.deb
+
 Package: kubelet
 Version: 1.30.100-ubuntu24.04u20
 Architecture: amd64
@@ -92043,6 +93448,19 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: a0fbf22dca33e707cd8d903443fd4f32064932ef99ac5f564739e33fb5fa69c6
 Size: 13148504
 Filename: pool/main/k/kubelogin/kubelogin_0.2.15-ubuntu24.04u11_amd64.deb
+
+Package: kubelogin
+Version: 0.2.15-ubuntu24.04u19
+Architecture: amd64
+Section: -
+Installed-Size: 49952
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: This is a client-go credential (exec) plugin implementing azure authentication. This plugin provides features that are not available in kubectl. It is supported on kubectl v1.11+
+Homepage: https://github.com/Azure/kubelogin
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 021f08bf0c6f3558c43e3e7d8e14c9c4644a7706b0e2d023f293302baa696c79
+Size: 13387070
+Filename: pool/main/k/kubelogin/kubelogin_0.2.15-ubuntu24.04u19_amd64.deb
 
 Package: containernetworking-plugins
 Version: 1.9.1-ubuntu24.04u42
@@ -93901,6 +95319,21 @@ SHA256: 7d1bab4f6a03885fbc334580b69725433fd739c0012fc958cd1f0da87b0e69ed
 Size: 8261202
 Filename: pool/main/m/moby-cli/moby-cli_29.1.2-ubuntu24.04u2_amd64.deb
 
+Package: kubeadm
+Version: 1.32.100-ubuntu24.04u10
+Architecture: amd64
+Section: -
+Installed-Size: 110212
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Command-line utility for administering a Kubernetes cluster
+Homepage: https://github.com/aks-lts/kubernetes
+Depends: libc6 (>= 2.34), libssl3
+Provides: kubernetes-kubeadm (= 1.32.100)
+Replaces: kubernetes-kubeadm (<< 1.32.100)
+SHA256: 8b52d34f195963996b2ce228bea696d2e32f03f6d7ef66cc1d181b86eb65f247
+Size: 20180348
+Filename: pool/main/k/kubeadm/kubeadm_1.32.100-ubuntu24.04u10_amd64.deb
+
 Package: kubelogin
 Version: 0.2.16-ubuntu24.04u8
 Architecture: amd64
@@ -94680,6 +96113,19 @@ Replaces: docker, docker-ce, docker-ee, docker-engine, docker-engine-cs, docker.
 SHA256: 7f953c4af5a8133bbd23aea3622557a56a9dd7fe4b300c77ae8af4e4a418852a
 Size: 22976384
 Filename: pool/main/m/moby-containerd/moby-containerd_2.4.0-ubuntu24.04u1_amd64.deb
+
+Package: ig
+Version: 0.55.1-ubuntu24.04u18
+Architecture: amd64
+Section: -
+Installed-Size: 189211
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Inspektor Gadget is a set of tools and framework for data collection and system inspection on Kubernetes clusters and Linux hosts using eBPF.
+Homepage: https://www.inspektor-gadget.io
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 6309c2d41b7d0f71d4e2512f2e4cb5a96727e69f04f31287d3bb6b92fd1fc1bb
+Size: 46933654
+Filename: pool/main/i/ig/ig_0.55.1-ubuntu24.04u18_amd64.deb
 
 Package: nvidia-device-plugin
 Version: 0.19.1-ubuntu24.04u28
@@ -97857,6 +99303,19 @@ SHA256: 2f59864fd37b1b8d025152de003f69a7df9ad1d957a50ef162ba61be7f4afb8b
 Size: 21126340
 Filename: pool/main/k/kubectl-gadget/kubectl-gadget_0.52.0-ubuntu24.04u23_amd64.deb
 
+Package: kubectx
+Version: 0.10.2-ubuntu24.04u11
+Architecture: amd64
+Section: -
+Installed-Size: 13087
+Maintainer: Azure Container Upstream
+Description: Faster way to switch between clusters (contexts) in kubectl
+Homepage: https://github.com/ahmetb/kubectx
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 2ae8e9c2eb4cf6d358e86cb39a29dc803e35eb2838a93dfa535a99208dcee88e
+Size: 4208870
+Filename: pool/main/k/kubectx/kubectx_0.10.2-ubuntu24.04u11_amd64.deb
+
 Package: node-exporter-kubernetes
 Version: 1.11.0-ubuntu24.04u5
 Architecture: amd64
@@ -98089,6 +99548,19 @@ Replaces: docker, docker-ce, docker-ee, docker-engine, docker-engine-cs, docker.
 SHA256: f8d39653fb225e45352f9043157fd03a11fd63d916a6a246d6dd42f4cbda0a96
 Size: 23174938
 Filename: pool/main/m/moby-containerd/moby-containerd_2.2.9-ubuntu24.04u3_amd64.deb
+
+Package: dcgm-exporter
+Version: 4.8.3-ubuntu24.04u22
+Architecture: amd64
+Section: -
+Installed-Size: 54857
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Exports Nvidia GPU Metrics to Prometheus
+Homepage: https://github.com/NVIDIA/dcgm-exporter
+Depends: libc6 (>= 2.34), datacenter-gpu-manager-4-core (= 1:4.6.0-1), datacenter-gpu-manager-4-proprietary (= 1:4.6.0-1), libcap2-bin
+SHA256: 94f2973376ec63430b7c50ed38e56c7d22997729a59c13909a026dd9d9ca3404
+Size: 11838944
+Filename: pool/main/d/dcgm-exporter/dcgm-exporter_4.8.3-ubuntu24.04u22_amd64.deb
 
 Package: azure-acr-credential-provider
 Version: 1.32.12-ubuntu24.04u8
@@ -98354,6 +99826,19 @@ SHA256: 4538c70d0c48433e7f3ced684376d777c94d4e3cb0a83d56f64d5bb42b682afc
 Size: 2222
 Filename: pool/main/a/aadsshlogin-selinux/aadsshlogin-selinux_1.0.027980001_amd64.deb
 
+Package: node-problem-detector-kubernetes
+Version: 0.8.23-ubuntu24.04u17
+Architecture: amd64
+Section: -
+Installed-Size: 74123
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Node problem detector.
+Homepage: https://github.com/kubernetes/node-problem-detector
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 67371da7dc141d5c4db89657cdc70828e3d8f802c3b5637021190456cfcbfe11
+Size: 19007120
+Filename: pool/main/n/node-problem-detector-kubernetes/node-problem-detector-kubernetes_0.8.23-ubuntu24.04u17_amd64.deb
+
 Package: kubectl
 Version: 1.36.1-ubuntu24.04u34
 Architecture: amd64
@@ -98552,6 +100037,22 @@ Replaces: dra-driver-nvidia-gpu (<< 0.4.0)
 SHA256: 0d7c65a9c14868d292c81cffcff046c87e17ec50d5d6a07816fc56c6f4d57621
 Size: 11940288
 Filename: pool/main/d/dra-driver-nvidia-gpu/dra-driver-nvidia-gpu_25.8.0-ubuntu24.04u12_amd64.deb
+
+Package: moby-runc
+Version: 1.2.8-ubuntu24.04u61
+Architecture: amd64
+Section: -
+Installed-Size: 10465
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: CLI tool for spawning and running containers according to the OCI specification
+Homepage: https://github.com/opencontainers/runc
+Conflicts: runc, runc-io
+Depends: libc6 (>= 2.38), libseccomp2 (>= 2.5.0)
+Provides: runc (= 1.2.8)
+Replaces: runc (<= 1.2.8), runc-io (<= 1.2.8)
+SHA256: 85bc5814c9ebd14412d4c2eb45b6f3fe02f7aaa8a841f05cac3fb128caaaeae8
+Size: 3517314
+Filename: pool/main/m/moby-runc/moby-runc_1.2.8-ubuntu24.04u61_amd64.deb
 
 Package: kubectl
 Version: 1.33.6-ubuntu24.04u2
@@ -99277,6 +100778,19 @@ SHA256: 360b369ea240ffb251a695c10ba41e19f1fef202e0caf4d00fee72b0c604891a
 Size: 46589540
 Filename: pool/main/i/ig/ig_0.55.1-ubuntu24.04u3_amd64.deb
 
+Package: kubectl-gadget
+Version: 0.58.1-ubuntu24.04u5
+Architecture: amd64
+Section: -
+Installed-Size: 90635
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Inspektor Gadget is a set of tools and framework for data collection and system inspection on Kubernetes clusters and Linux hosts using eBPF.
+Homepage: https://www.inspektor-gadget.io
+Depends: libc6 (>= 2.34), libssl3t64
+SHA256: db6e4d2dbcdc86fce8dfe72f67501a581dcfb49dfb776b6128054470837bd053
+Size: 21801354
+Filename: pool/main/k/kubectl-gadget/kubectl-gadget_0.58.1-ubuntu24.04u5_amd64.deb
+
 Package: containerd-accelerated-container-image
 Version: 1.4.5-ubuntu24.04u4
 Architecture: amd64
@@ -99376,6 +100890,19 @@ Replaces: runc (<= 1.5.1), runc-io (<= 1.5.1)
 SHA256: 2c28d3d0061acb8422c7d35eb0ef4fa6b8053e8a2449f552e9a0b187666c4ea4
 Size: 2903108
 Filename: pool/main/m/moby-runc/moby-runc_1.5.1-ubuntu24.04u30_amd64.deb
+
+Package: containerd-accelerated-container-image
+Version: 1.4.1-ubuntu24.04u22
+Architecture: amd64
+Section: -
+Installed-Size: 66715
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Containerd snapshotter for overlaybd image format
+Homepage: https://github.com/containerd/accelerated-container-image
+Depends: libc6 (>= 2.34), libssl3
+SHA256: f14859a3e20919991b960c05052e9581b53e224349f60655a48457f4db85d7bf
+Size: 21131436
+Filename: pool/main/c/containerd-accelerated-container-image/containerd-accelerated-container-image_1.4.1-ubuntu24.04u22_amd64.deb
 
 Package: nvidia-device-plugin
 Version: 0.19.1-ubuntu24.04u10
@@ -101569,6 +103096,19 @@ SHA256: d8a1f6cd78dc9096b2d83a8343db638bfd9b890d9f7db1d91d4e6b195c67cdeb
 Size: 19807700
 Filename: pool/main/k/kubelet/kubelet_1.30.100-ubuntu24.04u7_amd64.deb
 
+Package: kubelogin
+Version: 0.2.13-ubuntu24.04u21
+Architecture: amd64
+Section: -
+Installed-Size: 49952
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: This is a client-go credential (exec) plugin implementing azure authentication. This plugin provides features that are not available in kubectl. It is supported on kubectl v1.11+
+Homepage: https://github.com/Azure/kubelogin
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 9e807fd11ebf77e9397292cfdccceb2a1c0b73e685d3676021658468c538610e
+Size: 13384668
+Filename: pool/main/k/kubelogin/kubelogin_0.2.13-ubuntu24.04u21_amd64.deb
+
 Package: azure-acr-credential-provider
 Version: 1.31.10-ubuntu24.04u3
 Architecture: amd64
@@ -102941,6 +104481,19 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: 8e0eabbdfa78aee2b6c4e5bfda3bfe2f072c8966ca43b9ad8d4b05e592b1390b
 Size: 9292992
 Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.35.0-ubuntu24.04u9_amd64.deb
+
+Package: kubelogin
+Version: 0.2.20-ubuntu24.04u8
+Architecture: amd64
+Section: -
+Installed-Size: 49866
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: This is a client-go credential (exec) plugin implementing azure authentication. This plugin provides features that are not available in kubectl. It is supported on kubectl v1.11+
+Homepage: https://github.com/Azure/kubelogin
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 6ba17bdf3611fc381d07e1c728767fe42edcbcc19ee2cc7ff795df918baa4512
+Size: 13348446
+Filename: pool/main/k/kubelogin/kubelogin_0.2.20-ubuntu24.04u8_amd64.deb
 
 Package: azure-acr-credential-provider
 Version: 1.34.10-ubuntu24.04u9
@@ -105191,6 +106744,19 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: 3cf14ba3a7dfc9a26c7bd6a2ec845b8c81cb75d24feb8ea4c569a1e2e26500b9
 Size: 35545962
 Filename: pool/main/k/kubectl/kubectl_1.34.3-ubuntu24.04u25_amd64.deb
+
+Package: trivy
+Version: 0.72.0-ubuntu24.04u32
+Architecture: amd64
+Section: -
+Installed-Size: 239139
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Trivy is a comprehensive and versatile security scanner.
+Homepage: https://github.com/aquasecurity/trivy
+Depends: libc6 (>= 2.34), libssl3t64
+SHA256: 6795fdd59f339d8f8730a3e3e8d7ac6d509689a890a7aeb9c71d117db18f2221
+Size: 54289924
+Filename: pool/main/t/trivy/trivy_0.72.0-ubuntu24.04u32_amd64.deb
 
 Package: moby-buildx
 Version: 0.17.1-ubuntu24.04u1
@@ -108452,6 +110018,19 @@ SHA256: 5d127c9008be73a64969dfc75d5aba46f3edf21e935fc6c69d0d512dee7b45f9
 Size: 9295260
 Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.32.15-ubuntu24.04u9_amd64.deb
 
+Package: azure-acr-credential-provider
+Version: 1.32.25-ubuntu24.04u4
+Architecture: amd64
+Section: -
+Installed-Size: 42656
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: The acr credential provider is responsible for providing ACR credentials for kubelet
+Homepage: https://github.com/kubernetes-sigs/cloud-provider-azure
+Depends: libc6 (>= 2.34), libssl3
+SHA256: e1331aaa83dc843dcb254bca00f82f7f6dab73e71550be572687bbd89858b172
+Size: 9566304
+Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.32.25-ubuntu24.04u4_amd64.deb
+
 Package: kubelet
 Version: 1.34.0-ubuntu24.04u49
 Architecture: amd64
@@ -109471,6 +111050,22 @@ SHA256: e9f1d63c2196f8a528c58a08defadbd4e796214753b3dc7ceb9a5fa16a9238a4
 Size: 18397492
 Filename: pool/main/k/kubelet/kubelet_1.36.0-ubuntu24.04u32_amd64.deb
 
+Package: moby-cli
+Version: 29.4.3-ubuntu24.04u8
+Architecture: amd64
+Section: -
+Installed-Size: 31971
+Maintainer: Azure Container Upstream
+Description: The docker client binary used for connecting to Docker
+Homepage: https://github.com/docker/cli
+Conflicts: docker, docker-ce, docker-ce-cli, docker-ee, docker-ee-cli, docker-engine, docker-engine-cs, docker.io, lxc-docker, lxc-docker-virtual-package
+Depends: libc6 (>= 2.34)
+Recommends: moby-engine
+Replaces: docker, docker-ce, docker-ce-cli, docker-ee, docker-ee-cli, docker-engine, docker-engine-cs, docker.io, lxc-docker, lxc-docker-virtual-package
+SHA256: 674c490625249723d7046c6a1517b94def08b4ea3e58d45e6ed5b52fbc0df59d
+Size: 8770280
+Filename: pool/main/m/moby-cli/moby-cli_29.4.3-ubuntu24.04u8_amd64.deb
+
 Package: kubectx
 Version: 0.11.0-ubuntu24.04u36
 Architecture: amd64
@@ -109513,6 +111108,19 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: 2ebf161e4b0cf7a46e30191fde7054613b65f15de64d12c7f82bccc9e1a253cb
 Size: 18403252
 Filename: pool/main/k/kubelet/kubelet_1.36.1-ubuntu24.04u24_amd64.deb
+
+Package: azure-acr-credential-provider
+Version: 1.37.6-ubuntu24.04u2
+Architecture: amd64
+Section: -
+Installed-Size: 28968
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: The acr credential provider is responsible for providing ACR credentials for kubelet
+Homepage: https://github.com/kubernetes-sigs/cloud-provider-azure
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 3ade8f46199f5abc4efe416f6e350a6f5aea3dca4a57688173e1896c36b7461b
+Size: 6963966
+Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.37.6-ubuntu24.04u2_amd64.deb
 
 Package: azurelustre-csi
 Version: 0.4.0-ubuntu24.04u32
@@ -110474,6 +112082,19 @@ SHA256: a5c3aa5d07f0414278eddcc12e20e388b51afaedad9f60c22cb04c23e749433f
 Size: 45147530
 Filename: pool/main/i/ig/ig_0.51.1-ubuntu24.04u18_amd64.deb
 
+Package: kubens
+Version: 0.9.5-ubuntu24.04u12
+Architecture: amd64
+Section: -
+Installed-Size: 33527
+Maintainer: Azure Container Upstream
+Description: Faster way to switch between namespaces in kubectl
+Homepage: https://github.com/ahmetb/kubectx
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 437f492893b250ffc9fba8f42ad5ce3a48c6263e3643eec48e3bc921d572d56b
+Size: 8100630
+Filename: pool/main/k/kubens/kubens_0.9.5-ubuntu24.04u12_amd64.deb
+
 Package: kubectl-gadget
 Version: 0.56.2-ubuntu24.04u7
 Architecture: amd64
@@ -110636,6 +112257,19 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: 0f63b935da2ff2e2bfdcf906d871553d564abfa7669cfa2c6aacb8060a76dba8
 Size: 18120688
 Filename: pool/main/k/kubelet/kubelet_1.35.3-ubuntu24.04u15_amd64.deb
+
+Package: ig
+Version: 0.56.0-ubuntu24.04u17
+Architecture: amd64
+Section: -
+Installed-Size: 189411
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Inspektor Gadget is a set of tools and framework for data collection and system inspection on Kubernetes clusters and Linux hosts using eBPF.
+Homepage: https://www.inspektor-gadget.io
+Depends: libc6 (>= 2.34), libssl3
+SHA256: f755f8b1e43c7d3d9e6f6bf576812f3160f4d317066059a0249677d8621f1d4b
+Size: 46944964
+Filename: pool/main/i/ig/ig_0.56.0-ubuntu24.04u17_amd64.deb
 
 Package: kubelet
 Version: 1.34.1-ubuntu24.04u103
@@ -111439,6 +113073,19 @@ SHA256: 2722078032d5e0f925d0f4bf43c2dcd236cb8758dbb077ef9bab22e8b7368254
 Size: 20053584
 Filename: pool/main/k/kubeadm/kubeadm_1.35.1-ubuntu24.04u10_amd64.deb
 
+Package: azure-acr-credential-provider
+Version: 1.33.22-ubuntu24.04u4
+Architecture: amd64
+Section: -
+Installed-Size: 27301
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: The acr credential provider is responsible for providing ACR credentials for kubelet
+Homepage: https://github.com/kubernetes-sigs/cloud-provider-azure
+Depends: libc6 (>= 2.34), libssl3
+SHA256: fdaa2ebf1c2483336e3dec8584497aac4b94c0e6fd00c0e0a7ff13d4584a0baf
+Size: 6614186
+Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.33.22-ubuntu24.04u4_amd64.deb
+
 Package: kubectl
 Version: 1.35.1-ubuntu24.04u1
 Architecture: amd64
@@ -111921,6 +113568,20 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: 762107c850986af05db209812c868bd8f26a23306e44a01ee1edc4a576c3f24a
 Size: 9493562
 Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.33.5-ubuntu24.04u9_amd64.deb
+
+Package: kubectl
+Version: 1.32.100-ubuntu24.04u10
+Architecture: amd64
+Section: -
+Installed-Size: 175283
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Command-line utility for interacting with a Kubernetes cluster
+Homepage: https://github.com/aks-lts/kubernetes
+Conflicts: kubernetes, kubernetes-client
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 66610df1259466cfb67fb2ebd51026502f642ea55864f9e3ed4d7f176830ba53
+Size: 34457074
+Filename: pool/main/k/kubectl/kubectl_1.32.100-ubuntu24.04u10_amd64.deb
 
 Package: kubectl
 Version: 1.33.11-ubuntu24.04u4
@@ -114131,6 +115792,38 @@ SHA256: 68961049583a00feeec0a519407b1e7474b46609c93153b56902712f76caf16c
 Size: 21327134
 Filename: pool/main/k/kubectl-gadget/kubectl-gadget_0.54.1-ubuntu24.04u28_amd64.deb
 
+Package: moby-engine
+Version: 29.9.3-ubuntu24.04u3
+Architecture: amd64
+Section: -
+Installed-Size: 100018
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Docker container platform (engine package)
+Homepage: https://github.com/moby/moby
+Conflicts: docker, docker-ce, docker-ee, docker-engine, docker-engine-cs, docker.io, lxc-docker, lxc-docker-virtual-package
+Depends: libc6 (>= 2.34), libsystemd0, iptables, moby-containerd (>= 1.7.0), moby-runc (>= 1.2.0), moby-tini (>= 0.19.0), nftables
+Recommends: apparmor, ca-certificates, kmod, moby-cli, pigz, xz-utils
+Replaces: docker, docker-ce, docker-ee, docker-engine, docker-engine-cs, docker.io, lxc-docker, lxc-docker-virtual-package
+SHA256: bf99746a8ea6e0303a0b249982ed4616f70e49537c16dc0130edcf7c23631720
+Size: 25735170
+Filename: pool/main/m/moby-engine/moby-engine_29.9.3-ubuntu24.04u3_amd64.deb
+
+Package: moby-engine
+Version: 29.7.2-ubuntu24.04u7
+Architecture: amd64
+Section: -
+Installed-Size: 96934
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Docker container platform (engine package)
+Homepage: https://github.com/moby/moby
+Conflicts: docker, docker-ce, docker-ee, docker-engine, docker-engine-cs, docker.io, lxc-docker, lxc-docker-virtual-package
+Depends: libc6 (>= 2.34), libsystemd0, iptables, moby-containerd (>= 1.7.0), moby-runc (>= 1.2.0), moby-tini (>= 0.19.0), nftables
+Recommends: apparmor, ca-certificates, kmod, moby-cli, pigz, xz-utils
+Replaces: docker, docker-ce, docker-ee, docker-engine, docker-engine-cs, docker.io, lxc-docker, lxc-docker-virtual-package
+SHA256: 9f6ebd92913b0c25fb5bb8e9d509e3964a87b1a22f4875c933dc3fd1ae672a16
+Size: 25154612
+Filename: pool/main/m/moby-engine/moby-engine_29.7.2-ubuntu24.04u7_amd64.deb
+
 Package: kubectl
 Version: 1.34.4-ubuntu24.04u47
 Architecture: amd64
@@ -114926,6 +116619,19 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: 80d7d45af817b039fde25fa0dd5d4bd96bce3edc9f09169145d22c2417c6284b
 Size: 46476414
 Filename: pool/main/i/ig/ig_0.54.1-ubuntu24.04u10_amd64.deb
+
+Package: kubectl-gadget
+Version: 0.56.1-ubuntu24.04u15
+Architecture: amd64
+Section: -
+Installed-Size: 86235
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Inspektor Gadget is a set of tools and framework for data collection and system inspection on Kubernetes clusters and Linux hosts using eBPF.
+Homepage: https://www.inspektor-gadget.io
+Depends: libc6 (>= 2.34), libssl3
+SHA256: f6a05a17d271f96ff890f713bf7837619d24816f7e057d4bb7e17f9d44bb1666
+Size: 21431444
+Filename: pool/main/k/kubectl-gadget/kubectl-gadget_0.56.1-ubuntu24.04u15_amd64.deb
 
 Package: dcgm-exporter
 Version: 4.6.0-ubuntu24.04u26
@@ -116196,6 +117902,19 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: 21ea7f0d92835669ff61c386427b7d87b697ee726e1d4a75a7bd01c69ec39366
 Size: 18414542
 Filename: pool/main/k/kubelet/kubelet_1.34.8-ubuntu24.04u30_amd64.deb
+
+Package: azure-acr-credential-provider
+Version: 1.32.22-ubuntu24.04u7
+Architecture: amd64
+Section: -
+Installed-Size: 42543
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: The acr credential provider is responsible for providing ACR credentials for kubelet
+Homepage: https://github.com/kubernetes-sigs/cloud-provider-azure
+Depends: libc6 (>= 2.34), libssl3
+SHA256: d0c63f3c6ec5430aa229a5990107d2cdec2cdbf2692a8add03e5185e203a2b37
+Size: 9555590
+Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.32.22-ubuntu24.04u7_amd64.deb
 
 Package: kubelet
 Version: 1.36.3-ubuntu24.04u9
@@ -119537,6 +121256,19 @@ Replaces: kubernetes-kubeadm (<< 1.35.2)
 SHA256: 94ae6c930d9593f16cf409cd3a337d284cdbff65345eb02fecfeb5db7a8ee306
 Size: 20014120
 Filename: pool/main/k/kubeadm/kubeadm_1.35.2-ubuntu24.04u36_amd64.deb
+
+Package: kubens
+Version: 0.11.0-ubuntu24.04u39
+Architecture: amd64
+Section: -
+Installed-Size: 35838
+Maintainer: Azure Container Upstream
+Description: Faster way to switch between namespaces in kubectl
+Homepage: https://github.com/ahmetb/kubectx
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 238070e11b7ccd0c61b444dc7df59568349f281dab6208060a245feb3ed190f5
+Size: 8305714
+Filename: pool/main/k/kubens/kubens_0.11.0-ubuntu24.04u39_amd64.deb
 
 Package: mde-netfilter-src
 Version: 100.69.62-2
@@ -123150,6 +124882,19 @@ SHA256: 4164e4f17a546a6d4510e86bd9fe688c0c5a4b5e01e5e95e4be67e18699dac3e
 Size: 14679818
 Filename: pool/main/k/kubelet/kubelet_1.35.9-ubuntu24.04u8_amd64.deb
 
+Package: azure-acr-credential-provider
+Version: 1.37.2-ubuntu24.04u4
+Architecture: amd64
+Section: -
+Installed-Size: 28956
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: The acr credential provider is responsible for providing ACR credentials for kubelet
+Homepage: https://github.com/kubernetes-sigs/cloud-provider-azure
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 4a68e5013ac53652eba243a9522e6bbb2b7f34b6094cd206380e55e0f6a349be
+Size: 6958580
+Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.37.2-ubuntu24.04u4_amd64.deb
+
 Package: kubelet
 Version: 1.34.0-ubuntu24.04u19
 Architecture: amd64
@@ -123375,6 +125120,22 @@ Depends: libc6 (>= 2.34), ca-certificates, curl, gpg, iproute2, kmod, libatomic1
 SHA256: 582dc7af573bc3513a5e74371df336986dd23fdbf8c4a970f0308f2fec3d72c3
 Size: 14108952
 Filename: pool/main/a/azurelustre-csi/azurelustre-csi_0.7.0-ubuntu24.04u4_amd64.deb
+
+Package: moby-engine
+Version: 29.8.2-ubuntu24.04u5
+Architecture: amd64
+Section: -
+Installed-Size: 99053
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Docker container platform (engine package)
+Homepage: https://github.com/moby/moby
+Conflicts: docker, docker-ce, docker-ee, docker-engine, docker-engine-cs, docker.io, lxc-docker, lxc-docker-virtual-package
+Depends: libc6 (>= 2.34), libsystemd0, iptables, moby-containerd (>= 1.7.0), moby-runc (>= 1.2.0), moby-tini (>= 0.19.0), nftables
+Recommends: apparmor, ca-certificates, kmod, moby-cli, pigz, xz-utils
+Replaces: docker, docker-ce, docker-ee, docker-engine, docker-engine-cs, docker.io, lxc-docker, lxc-docker-virtual-package
+SHA256: 2cdeb497df95979fd2c31764c16bf074ed0bd4b86404401039dd543e3f7001d6
+Size: 25550008
+Filename: pool/main/m/moby-engine/moby-engine_29.8.2-ubuntu24.04u5_amd64.deb
 
 Package: mdatp
 Version: 101.25092.0005
@@ -124008,6 +125769,19 @@ SHA256: 61bd029fe46dcfce019b0d67362be2b63896177e576705cc959184bd13efae36
 Size: 9311552
 Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.35.4-ubuntu24.04u5_amd64.deb
 
+Package: azure-acr-credential-provider
+Version: 1.33.20-ubuntu24.04u6
+Architecture: amd64
+Section: -
+Installed-Size: 27305
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: The acr credential provider is responsible for providing ACR credentials for kubelet
+Homepage: https://github.com/kubernetes-sigs/cloud-provider-azure
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 1638743bdd0efd93918bccc957d4873882faa2dcf334fab28103828ab459c203
+Size: 6615982
+Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.33.20-ubuntu24.04u6_amd64.deb
+
 Package: kubectl-gadget
 Version: 0.45.0-ubuntu24.04u23
 Architecture: amd64
@@ -124393,6 +126167,19 @@ SHA256: 20e9be2578ec14a092d31df4b8f5b0dcfa280d3be277504741974d6f4c762e47
 Size: 54053386
 Filename: pool/main/p/powershell-lts/powershell-lts_7.6.10-1.deb_amd64.deb
 
+Package: azure-acr-credential-provider
+Version: 1.36.11-ubuntu24.04u2
+Architecture: amd64
+Section: -
+Installed-Size: 27979
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: The acr credential provider is responsible for providing ACR credentials for kubelet
+Homepage: https://github.com/kubernetes-sigs/cloud-provider-azure
+Depends: libc6 (>= 2.34), libssl3
+SHA256: ca48794c7c2dc0c6530f9f4fc68366ca1a4319adc8348c39136ba8f2298f74e7
+Size: 6807098
+Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.36.11-ubuntu24.04u2_amd64.deb
+
 Package: moby-cli
 Version: 29.5.3-ubuntu24.04u7
 Architecture: amd64
@@ -124741,6 +126528,19 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: 20c2411167372c744d82142097edb2a3cb99032e793dca01ce5fe1d9917b0906
 Size: 19806500
 Filename: pool/main/k/kubelet/kubelet_1.30.100-ubuntu24.04u28_amd64.deb
+
+Package: azure-acr-credential-provider
+Version: 1.32.23-ubuntu24.04u6
+Architecture: amd64
+Section: -
+Installed-Size: 42652
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: The acr credential provider is responsible for providing ACR credentials for kubelet
+Homepage: https://github.com/kubernetes-sigs/cloud-provider-azure
+Depends: libc6 (>= 2.34), libssl3
+SHA256: d6e0329b243cdd4b5bf8138064391d74a43d0d51547d38e645198257e5f76c99
+Size: 9566098
+Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.32.23-ubuntu24.04u6_amd64.deb
 
 Package: kubectl
 Version: 1.34.1-ubuntu24.04u3
@@ -125290,6 +127090,22 @@ Depends: libc6 (>= 2.34), libssl3t64
 SHA256: 3ca596ce193dd0ef45beb8f81d55dc2151134a25cb49ac8cc75f9878ec2c2a83
 Size: 53622858
 Filename: pool/main/t/trivy/trivy_0.69.3-ubuntu24.04u2_amd64.deb
+
+Package: moby-cli
+Version: 29.6.2-ubuntu24.04u8
+Architecture: amd64
+Section: -
+Installed-Size: 32230
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: The docker client binary used for connecting to Docker
+Homepage: https://github.com/docker/cli
+Conflicts: docker, docker-ce, docker-ce-cli, docker-ee, docker-ee-cli, docker-engine, docker-engine-cs, docker.io, lxc-docker, lxc-docker-virtual-package
+Depends: libc6 (>= 2.34)
+Recommends: moby-engine
+Replaces: docker, docker-ce, docker-ce-cli, docker-ee, docker-ee-cli, docker-engine, docker-engine-cs, docker.io, lxc-docker, lxc-docker-virtual-package
+SHA256: 3fc5496a22f11639476e338651f32081465b6c5e70835bc6eeaee124cd556641
+Size: 8836934
+Filename: pool/main/m/moby-cli/moby-cli_29.6.2-ubuntu24.04u8_amd64.deb
 
 Package: kubeadm
 Version: 1.29.100-ubuntu24.04u5
@@ -127201,6 +129017,19 @@ SHA256: bfca2b9925e5e29cab5eaea273e11d9bc57b22aa274906fe9ae01b1752f409c9
 Size: 20415228
 Filename: pool/main/k/kubeadm/kubeadm_1.34.5-ubuntu24.04u103_amd64.deb
 
+Package: azure-acr-credential-provider
+Version: 1.35.15-ubuntu24.04u2
+Architecture: amd64
+Section: -
+Installed-Size: 27896
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: The acr credential provider is responsible for providing ACR credentials for kubelet
+Homepage: https://github.com/kubernetes-sigs/cloud-provider-azure
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 77b7bc278c1f83076d13fbf1b687401aba57a27cadb39be3a9a094f723abcc19
+Size: 6773072
+Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.35.15-ubuntu24.04u2_amd64.deb
+
 Package: kubectl
 Version: 1.29.100-ubuntu24.04u20
 Architecture: amd64
@@ -128891,6 +130720,19 @@ SHA256: bad6b2e2d7d9d15945d93e2dcb8e0678f8c7c8471d4beaf817639b434c22a11e
 Size: 35817434
 Filename: pool/main/k/kubectl/kubectl_1.34.5-ubuntu24.04u47_amd64.deb
 
+Package: azure-acr-credential-provider
+Version: 1.34.19-ubuntu24.04u2
+Architecture: amd64
+Section: -
+Installed-Size: 27940
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: The acr credential provider is responsible for providing ACR credentials for kubelet
+Homepage: https://github.com/kubernetes-sigs/cloud-provider-azure
+Depends: libc6 (>= 2.34), libssl3
+SHA256: b0b4408e3c65c32274e69a167ee150eb2a1c9f0e1e7d450a66c179967d124d77
+Size: 6787776
+Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.34.19-ubuntu24.04u2_amd64.deb
+
 Package: moby-cli
 Version: 29.4.2-ubuntu24.04u3
 Architecture: amd64
@@ -130300,6 +132142,19 @@ SHA256: 29e44d2fc04c1712c05e74e69b381172c4caabea5cc0e0142fef112eb244dbaf
 Size: 35506236
 Filename: pool/main/k/kubectl/kubectl_1.34.7-ubuntu24.04u2_amd64.deb
 
+Package: azure-acr-credential-provider
+Version: 1.37.0-ubuntu24.04u7
+Architecture: amd64
+Section: -
+Installed-Size: 28794
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: The acr credential provider is responsible for providing ACR credentials for kubelet
+Homepage: https://github.com/kubernetes-sigs/cloud-provider-azure
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 4a39e38eabd13b050e335f7465d274f58ae549a289839e78710d8dbf2f94337c
+Size: 7120566
+Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.37.0-ubuntu24.04u7_amd64.deb
+
 Package: moby-cli
 Version: 29.5.3-ubuntu24.04u6
 Architecture: amd64
@@ -130754,6 +132609,19 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: 2adfd5acf88d202a323798fda7bd28134a2447c7ddf90294f0d6f80ce1e6fa66
 Size: 9249196
 Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.32.10-ubuntu24.04u2_amd64.deb
+
+Package: kubelogin
+Version: 0.2.18-ubuntu24.04u15
+Architecture: amd64
+Section: -
+Installed-Size: 49956
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: This is a client-go credential (exec) plugin implementing azure authentication. This plugin provides features that are not available in kubectl. It is supported on kubectl v1.11+
+Homepage: https://github.com/Azure/kubelogin
+Depends: libc6 (>= 2.34), libssl3
+SHA256: a9b6bb12de9f425334b0fc7ce525140309d274bbe110b39ef9bd86afb4a373f7
+Size: 13390472
+Filename: pool/main/k/kubelogin/kubelogin_0.2.18-ubuntu24.04u15_amd64.deb
 
 Package: kubeadm
 Version: 1.33.12-ubuntu24.04u14
@@ -131935,6 +133803,21 @@ SHA256: b902f284af2b6c9966fb3f1c3de634d3e3736eedc0561f3876ff6cb498d8761b
 Size: 20218198
 Filename: pool/main/k/kubeadm/kubeadm_1.33.5-ubuntu24.04u1_amd64.deb
 
+Package: containernetworking-plugins
+Version: 1.9.1-ubuntu24.04u85
+Architecture: amd64
+Section: -
+Installed-Size: 72004
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: reference cni plugins (not azure but used by kubenet and containerd)
+Homepage: https://github.com/containernetworking/plugins
+Depends: libc6 (>= 2.34), libssl3
+Provides: cni-plugins (= 1.9.1)
+Replaces: cni-plugins (<< 1.9.1)
+SHA256: 01e047b26b178dd09c2c559b809f5407865ea8f0c41af513880dee64b791fa15
+Size: 10995308
+Filename: pool/main/c/containernetworking-plugins/containernetworking-plugins_1.9.1-ubuntu24.04u85_amd64.deb
+
 Package: kubectx
 Version: 0.9.5-ubuntu24.04u8
 Architecture: amd64
@@ -132364,6 +134247,19 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: c55bfa106c25c7e0957103d62b3171d7dceb83969fd44a5def3f8ed3592190f2
 Size: 9139010
 Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.31.5-ubuntu24.04u9_amd64.deb
+
+Package: ig
+Version: 0.52.0-ubuntu24.04u80
+Architecture: amd64
+Section: -
+Installed-Size: 191163
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Inspektor Gadget is a set of tools and framework for data collection and system inspection on Kubernetes clusters and Linux hosts using eBPF.
+Homepage: https://www.inspektor-gadget.io
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 4a36ba4379ae4fd4267854bd80b389e5502d39a1c7415705edcaad554a182377
+Size: 46774536
+Filename: pool/main/i/ig/ig_0.52.0-ubuntu24.04u80_amd64.deb
 
 Package: azure-acr-credential-provider
 Version: 1.31.14-ubuntu24.04u2
@@ -133926,6 +135822,19 @@ SHA256: 1a578edcf946f211d6f02e3907e62664ad777aff9e1db978223a3d7b0273317c
 Size: 20110802
 Filename: pool/main/k/kubeadm/kubeadm_1.37.0-ubuntu24.04u3_amd64.deb
 
+Package: azure-acr-credential-provider
+Version: 1.32.26-ubuntu24.04u2
+Architecture: amd64
+Section: -
+Installed-Size: 42656
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: The acr credential provider is responsible for providing ACR credentials for kubelet
+Homepage: https://github.com/kubernetes-sigs/cloud-provider-azure
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 098d893e0b4df1148e9863d86d4a74b1f51a8da46ecbbfbd72a551184d4522aa
+Size: 9568188
+Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.32.26-ubuntu24.04u2_amd64.deb
+
 Package: kubeadm
 Version: 1.35.7-ubuntu24.04u23
 Architecture: amd64
@@ -135168,6 +137077,19 @@ SHA256: 578894ac9ad87c3dfadeb9cadf91dee4f146b5ed7f667c80c06ee0d9eee87c50
 Size: 35604414
 Filename: pool/main/k/kubectl/kubectl_1.34.11-ubuntu24.04u4_amd64.deb
 
+Package: azure-acr-credential-provider
+Version: 1.31.16-ubuntu24.04u7
+Architecture: amd64
+Section: -
+Installed-Size: 40335
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: The acr credential provider is responsible for providing ACR credentials for kubelet
+Homepage: https://github.com/kubernetes-sigs/cloud-provider-azure
+Depends: libc6 (>= 2.34), libssl3
+SHA256: d7c453816fcaa59f89565d7a9c845967a084531848ddffedb0ca0dea81f4c590
+Size: 9199894
+Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.31.16-ubuntu24.04u7_amd64.deb
+
 Package: kubectl-gadget
 Version: 0.56.2-ubuntu24.04u9
 Architecture: amd64
@@ -135193,6 +137115,19 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: c1821bc15a616b218b868f9fe7d80fa86fa63c1def87862edfb0bf8bf3a83aac
 Size: 45321502
 Filename: pool/main/i/ig/ig_0.51.1-ubuntu24.04u64_amd64.deb
+
+Package: ig
+Version: 0.54.1-ubuntu24.04u31
+Architecture: amd64
+Section: -
+Installed-Size: 188376
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Inspektor Gadget is a set of tools and framework for data collection and system inspection on Kubernetes clusters and Linux hosts using eBPF.
+Homepage: https://www.inspektor-gadget.io
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 6cf2b8f282b4e9322f16644bd29b8410fb2b61d3a7e039653378cf87cbb12fd6
+Size: 46645454
+Filename: pool/main/i/ig/ig_0.54.1-ubuntu24.04u31_amd64.deb
 
 Package: nvidia-device-plugin
 Version: 0.18.1-ubuntu24.04u34
@@ -136266,6 +138201,19 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: 0ff30a69c853994eab7c7ea63a8cbfc83952ae30046c5fb0f12bf90f470d0400
 Size: 18224588
 Filename: pool/main/k/kubelet/kubelet_1.34.8-ubuntu24.04u22_amd64.deb
+
+Package: kubectl-gadget
+Version: 0.54.1-ubuntu24.04u29
+Architecture: amd64
+Section: -
+Installed-Size: 85917
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Inspektor Gadget is a set of tools and framework for data collection and system inspection on Kubernetes clusters and Linux hosts using eBPF.
+Homepage: https://www.inspektor-gadget.io
+Depends: libc6 (>= 2.34), libssl3
+SHA256: dd333a99e2704e6b7517989cbbc49c36bc7f686ee9e5ecc7b84ef1683b99f571
+Size: 21340134
+Filename: pool/main/k/kubectl-gadget/kubectl-gadget_0.54.1-ubuntu24.04u29_amd64.deb
 
 Package: powershell
 Version: 7.4.14-1.deb
@@ -138358,6 +140306,19 @@ SHA256: 0d0cc8065671fd555f407e9b96614e270fb0de6427efb17b280bd43c735e3df5
 Size: 12516832
 Filename: pool/main/c/containernetworking-plugins/containernetworking-plugins_1.9.0-ubuntu24.04u39_amd64.deb
 
+Package: azure-acr-credential-provider
+Version: 1.36.10-ubuntu24.04u4
+Architecture: amd64
+Section: -
+Installed-Size: 27963
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: The acr credential provider is responsible for providing ACR credentials for kubelet
+Homepage: https://github.com/kubernetes-sigs/cloud-provider-azure
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 74063705e14db94803c8074b26a950db7899d15df21e6f67234ccbe9c03d0c26
+Size: 6803364
+Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.36.10-ubuntu24.04u4_amd64.deb
+
 Package: kubectl
 Version: 1.36.7-ubuntu24.04u4
 Architecture: amd64
@@ -139030,6 +140991,19 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: 3de5874d2565cd0f3edcf1baab52595e0c0650db03366b873cb2da059299888f
 Size: 6757418
 Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.36.3-ubuntu24.04u7_amd64.deb
+
+Package: azure-acr-credential-provider
+Version: 1.35.14-ubuntu24.04u2
+Architecture: amd64
+Section: -
+Installed-Size: 27896
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: The acr credential provider is responsible for providing ACR credentials for kubelet
+Homepage: https://github.com/kubernetes-sigs/cloud-provider-azure
+Depends: libc6 (>= 2.34), libssl3
+SHA256: d26f9b5ebff4784bc1ca56500d7d5d5b4244c254ca889503da19a8e68beb5e17
+Size: 6773216
+Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.35.14-ubuntu24.04u2_amd64.deb
 
 Package: kubeadm
 Version: 1.34.10-ubuntu24.04u30
@@ -139715,6 +141689,19 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: a212b723ac12f6a72a2a82fd5da52877e85f72ab3ecd62ceb566a2c2b88564ed
 Size: 19806320
 Filename: pool/main/k/kubelet/kubelet_1.30.100-ubuntu24.04u22_amd64.deb
+
+Package: kubernetes-cri-tools
+Version: 1.36.0-ubuntu24.04u37
+Architecture: amd64
+Section: -
+Installed-Size: 58390
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Command-line tools for interacting with Kubernetes Container Runtime Interface (CRI), including crictl and critest.
+Homepage: https://github.com/kubernetes-sigs/cri-tools
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 968dcc41a7c365176ccd1ce39ec9dcb71da183527d269fd37aa932d1ef203685
+Size: 17462954
+Filename: pool/main/k/kubernetes-cri-tools/kubernetes-cri-tools_1.36.0-ubuntu24.04u37_amd64.deb
 
 Package: kubectx
 Version: 0.10.0-ubuntu24.04u11
@@ -140696,6 +142683,19 @@ Replaces: k8s-device-plugin (<< 0.17.4)
 SHA256: 0374ddf57074cca005d38b3061c89a5f29f582ec01b21fdfcc10984abc87a18b
 Size: 30951416
 Filename: pool/main/n/nvidia-device-plugin/nvidia-device-plugin_0.18.0-ubuntu24.04u9_amd64.deb
+
+Package: containerd-accelerated-container-image
+Version: 1.4.2-ubuntu24.04u22
+Architecture: amd64
+Section: -
+Installed-Size: 66715
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Containerd snapshotter for overlaybd image format
+Homepage: https://github.com/containerd/accelerated-container-image
+Depends: libc6 (>= 2.34), libssl3
+SHA256: e47136d5a4fa05baeced9d17103f76b8196664bd8eac0a31d97fd5e38bec1959
+Size: 21127194
+Filename: pool/main/c/containerd-accelerated-container-image/containerd-accelerated-container-image_1.4.2-ubuntu24.04u22_amd64.deb
 
 Package: mssql-tools18
 Version: 18.7.1.1-1
@@ -143225,6 +145225,19 @@ SHA256: d5f9708bdcf3cfc1ede14ec39694cb9dfcc51aab30bfad8e77f545df65108248
 Size: 20032854
 Filename: pool/main/k/kubeadm/kubeadm_1.36.3-ubuntu24.04u8_amd64.deb
 
+Package: kubectl-gadget
+Version: 0.57.0-ubuntu24.04u13
+Architecture: amd64
+Section: -
+Installed-Size: 89215
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Inspektor Gadget is a set of tools and framework for data collection and system inspection on Kubernetes clusters and Linux hosts using eBPF.
+Homepage: https://www.inspektor-gadget.io
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 47d129387befcbb20eef14311a4b85ca3f4e83cb4769a3f90ea3e3559adeb081
+Size: 21975426
+Filename: pool/main/k/kubectl-gadget/kubectl-gadget_0.57.0-ubuntu24.04u13_amd64.deb
+
 Package: moby-engine
 Version: 29.6.2-ubuntu24.04u3
 Architecture: amd64
@@ -143483,6 +145496,19 @@ Replaces: docker, docker-ce, docker-ce-cli, docker-ee, docker-ee-cli, docker-eng
 SHA256: 819e7420f39fa1ebe9a0390c15cf3de0b585fe7d39e5f9725363fe94a21ed2e5
 Size: 17192438
 Filename: pool/main/m/moby-cli/moby-cli_27.0.3-ubuntu24.04u1_amd64.deb
+
+Package: azure-acr-credential-provider
+Version: 1.33.21-ubuntu24.04u4
+Architecture: amd64
+Section: -
+Installed-Size: 27301
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: The acr credential provider is responsible for providing ACR credentials for kubelet
+Homepage: https://github.com/kubernetes-sigs/cloud-provider-azure
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 7b380b90ba2d575f33e0de92e058ec5f874225a6d2cc42015ad39f38b5467534
+Size: 6614750
+Filename: pool/main/a/azure-acr-credential-provider/azure-acr-credential-provider_1.33.21-ubuntu24.04u4_amd64.deb
 
 Package: kubeadm
 Version: 1.34.8-ubuntu24.04u22
@@ -145500,6 +147526,19 @@ Depends: libc6 (>= 2.34), libssl3
 SHA256: f4d0822597309ae9f37200991cd903d82a821a8340be8acd542275651915fb02
 Size: 35180084
 Filename: pool/main/k/kubectl/kubectl_1.36.3-ubuntu24.04u102_amd64.deb
+
+Package: ig
+Version: 0.51.1-ubuntu24.04u108
+Architecture: amd64
+Section: -
+Installed-Size: 183529
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Inspektor Gadget is a set of tools and framework for data collection and system inspection on Kubernetes clusters and Linux hosts using eBPF.
+Homepage: https://www.inspektor-gadget.io
+Depends: libc6 (>= 2.34), libssl3
+SHA256: 4d8c37c05fc6709f07847c1ff5a682b6d176696f5bcc41e68a7ffc6d5232cfa5
+Size: 45589464
+Filename: pool/main/i/ig/ig_0.51.1-ubuntu24.04u108_amd64.deb
 
 Package: kubelet
 Version: 1.36.4-ubuntu24.04u21
@@ -147768,6 +149807,20 @@ SHA256: 6f174ac510cee26a73d6b15f77023af4d4e499387b88b7ecc23403ae4011d204
 Size: 3231342
 Filename: pool/main/m/moby-runc/moby-runc_1.4.3-ubuntu24.04u4_amd64.deb
 
+Package: kubelet
+Version: 1.32.100-ubuntu24.04u11
+Architecture: amd64
+Section: -
+Installed-Size: 96958
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Node agent for Kubernetes clusters
+Homepage: https://github.com/aks-lts/kubernetes
+Conflicts: kubernetes
+Depends: libc6 (>= 2.34), libssl3
+SHA256: e65b3a5e7480bd87bdafa5a0439a03db54e7bf215c2abd4efab833276dd15939
+Size: 17850438
+Filename: pool/main/k/kubelet/kubelet_1.32.100-ubuntu24.04u11_amd64.deb
+
 Package: kubens
 Version: 0.10.0-ubuntu24.04u8
 Architecture: amd64
@@ -149988,6 +152041,19 @@ Replaces: kubernetes-kubeadm (<< 1.34.0)
 SHA256: 6398ee84c2266e42390f53d6a59d0d61ea849ef4ef376a5ab06dd9445e553db7
 Size: 20396482
 Filename: pool/main/k/kubeadm/kubeadm_1.34.0-ubuntu24.04u45_amd64.deb
+
+Package: ig
+Version: 0.53.2-ubuntu24.04u30
+Architecture: amd64
+Section: -
+Installed-Size: 188288
+Maintainer: Azure Container Upstream <dalec@users.noreply.github.com>
+Description: Inspektor Gadget is a set of tools and framework for data collection and system inspection on Kubernetes clusters and Linux hosts using eBPF.
+Homepage: https://www.inspektor-gadget.io
+Depends: libc6 (>= 2.34), libssl3
+SHA256: f199265b4908ad036d7393272c111a8192653d8c62c25e04f3f1ea0beddba4d6
+Size: 46667674
+Filename: pool/main/i/ig/ig_0.53.2-ubuntu24.04u30_amd64.deb
 
 Package: aadsshlogin-selinux
 Version: 1.0.033070001
