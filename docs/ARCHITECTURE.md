@@ -149,18 +149,19 @@ build.sh + dpkg-buildpackage  submodule trong ppa      .deb vào pool/ + dists/
 
 ### Script build nằm ở đâu
 
-Có **9** `build.sh` trong workspace, chia 5 nhóm khác nhau:
+Có **8** `build.sh` trong workspace, chia 4 nhóm khác nhau:
 
 | Nhóm | File | Dòng | Sync |
 |---|---|---:|---|
-| legacy | `src/diepxuan/build.sh` (không workflow nào gọi) | 143 | — |
 | wrapper | `ductn-lar`, `ductn-m2` (2 bản chỉ khác tên) | 394 | tay |
-| tổng hợp | `management` | 659 | — |
-| php | `php-ext` + `php-sqlsrv`, `php-pdo_sqlsrv`, `php-runkit7` | 564 | 1 nguồn: `php-ext` |
-| keyring | `diepxuan-archive-keyring` | 413 | — |
+| tổng hợp | `management` | 767 | — |
+| php | `php-ext` + `php-sqlsrv`, `php-pdo_sqlsrv`, `php-runkit7` | 643 | 1 nguồn: `php-ext` |
+| keyring | `diepxuan-archive-keyring` | 436 | — |
 
-Số dòng đo tại các pin submodule hiện tại (`df639ff` cho nhóm php, `7a5ad78`
-cho management, ...).
+Số dòng luôn chạy được bằng `wc -l`, nên đừng ghi cứng cho cả file — dòng
+trong bảng chỉ là snapshot. Mọi `build.sh` của module nằm ở
+`<module>/src/build.sh`; `debian/` cũng nằm dưới `src/` (đã chuyển từ commit
+`0d41422`, 2026-05-02).
 
 Nhóm php có **một nguồn**: `diepxuan/php-ext`. Phát hiện dữ kiện, không đoán:
 `.github/workflows/main.yml` của `php-ext` có job `package-sync`, trên push vào
@@ -170,9 +171,12 @@ bằng run `50278349887`: sau khi merge vào `php-ext`, 3 repo con nhận đúng
 sync. Workflow này trước đây chạy **cả trên `pull_request`** (run
 `25239075578`, event=pull_request, package-sync success) nên đã bị chặn lại.
 
-`src/diepxuan/build.sh` là bản cũ (dput lên Launchpad) và **không được gọi ở
-đâu** — workflow nguồn gọi `src/build.sh` trong chính repo đó. File này giữ
-lại làm tham chiếu lịch sử, xoá được nếu Sếp đồng ý.
+`src/diepxuan/build.sh` (bản cũ, dput lên Launchpad, không workflow nào gọi)
+đã bị **xoá**. Nó còn hỏng với layout hiện tại: còn dùng đường dẫn
+`$source_dir/debian/changelog` trong khi mọi module đã chuyển thành
+`src/debian/`, và `set -e` khiến script chết ngay ở bước đọc changelog
+(thực đo: `dpkg-parsechangelog` exit 25). Nếu cần xem lại, lấy từ lịch sử git
+(commit cuối là `c064eff`, 2026-04-21).
 
 `dput` lên Launchpad `caothu91ppa` đã bị tắt ở mọi nơi (`DPUT_ENABLED=false` ở
 `management`, `php-ext`, `diepxuan-archive-keyring`; `ductn-lar`/`ductn-m2` bỏ
