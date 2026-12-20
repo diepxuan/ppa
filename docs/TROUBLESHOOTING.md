@@ -34,16 +34,24 @@ curl -fsSL https://ppa.diepxuan.com/install.sh | bash -s -- --repository-only
 sudo apt-get update
 ```
 
-Installer mới sẽ tự kiểm tra fingerprint và refresh keyring nếu keyring hiện tại sai hoặc cũ.
+Installer cài package `diepxuan-archive-keyring` (chủ sở hữu keyring). Nếu
+keyring trên máy khác nội dung bản của package (do bị ghi đè hoặc bản cũ),
+installer ép `apt-get install --reinstall` để dpkg trả file về đúng bản.
 
 ### Reset thủ công
 
-Nếu muốn reset hoàn toàn keyring local:
+Keyring thuộc sở hữu package, đừng xoá tay — xoá tay khiến `dpkg -V` báo file
+modified và `apt` không có keyring cho tới lần cài lại. Cách đúng:
 
 ```bash
-sudo rm -f /usr/share/keyrings/diepxuan.gpg
-curl -fsSL https://ppa.diepxuan.com/install.sh | bash -s -- --repository-only
+sudo apt-get install --reinstall diepxuan-archive-keyring
 sudo apt-get update
+```
+
+Kiểm tra keyring do package quản lý:
+
+```bash
+dpkg -S /usr/share/keyrings/diepxuan.gpg
 ```
 
 ## 2. Kiểm tra fingerprint key

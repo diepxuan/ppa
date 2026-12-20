@@ -507,15 +507,20 @@ jobs:
 
 #### Thêm PPA
 
+Cách đúng là chạy installer — nó cài keyring qua package
+`diepxuan-archive-keyring` và ghi source list:
+
 ```bash
-# Thêm DiepXuan PPA
+curl -fsSL https://ppa.diepxuan.com/install.sh | bash -s -- --repository-only
+```
+
+Làm tay thì **không tự ghi keyring**: keyring thuộc sở hữu package. Chỉ thêm
+source list và cài package nếu đã có nguồn keyring (ví dụ từ máy khác):
+
+```bash
 echo "deb [signed-by=/usr/share/keyrings/diepxuan.gpg] \
 https://ppa.diepxuan.com $(lsb_release -cs) main" | \
 sudo tee /etc/apt/sources.list.d/diepxuan.list
-
-# Import GPG key
-curl -fsSL https://ppa.diepxuan.com/key.gpg | \
-sudo gpg --dearmor -o /usr/share/keyrings/diepxuan.gpg
 
 # Cập nhật danh sách package
 sudo apt update

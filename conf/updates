@@ -31,16 +31,17 @@ VerifyRelease: EB3E94ADBE1229CF|EE4D7792F748182B
 FilterList: deinstall updates-ms
 
 # Debian 13 (Trixie)
-# Microsoft doi key sang EE4D7792F748182B (Microsoft Corporation - General GPG Signer)
-# Key nay co san trong he thong (da duoc import truoc do)
+# Microsoft doi key sang EE4D7792F748182B (Microsoft Corporation - General GPG Signer).
+# Ca hai key nay deu co trong keyrings/ (microsoft.asc +
+# microsoft-2025.asc) va duoc publish job import vao GNUPGHOME truoc khi
+# `reprepro update`, nen VerifyRelease kiem duoc (khong con blindtrust).
 # https://github.com/microsoft/linux-package-repositories/issues/305
 Name: trixie-microsoft
 Method: https://packages.microsoft.com/debian/13/prod
 Suite: trixie
 Architectures: amd64
 Components: main
-#VerifyRelease: EB3E94ADBE1229CF|EE4D7792F748182B
-VerifyRelease: blindtrust
+VerifyRelease: EB3E94ADBE1229CF|EE4D7792F748182B
 FilterList: deinstall updates-ms
 
 # Ubuntu 18.04 (Bionic)
