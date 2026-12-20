@@ -168,3 +168,35 @@ apt-cache policy ductn
 ```
 
 Gửi đầy đủ output lỗi để maintainer xác định nguyên nhân nhanh hơn.
+
+## 8. `File has unexpected size (... != ...) · Mirror sync in progress?`
+
+Lỗi này xảy ra khi PPA vừa publish mà CDN Cloudflare còn giữ bản cũ:
+
+```text
+Err:5 https://ppa.diepxuan.com trixie/main amd64 Packages
+  File has unexpected size (7152 != 7304). Mirror sync in progress?
+```
+
+`InRelease` là `DYNAMIC` (max-age 600s), còn `Packages.gz` bị cache
+`max-age=14400` (4 giờ). Trong cửa sổ cache, `InRelease` mới có digest mới
+nhưng index vẫn bản cũ → size/hash lệch.
+
+Hành vi của `install.sh` từ 2026-12-20:
+
+- Bootstrap thêm query `?cb=...` để buộc CDN lấy bản từ origin, và thử lại
+  tối đa 3 lần cho InRelease + index + `.deb`.
+- `apt-get update` cuối cũng thử lại 3 lần.
+
+Người dùng chỉ cần chạy lại sau vài phút. Nếu vẫn lỗi, chạy lại installer:
+
+```bash
+curl -fsSL https://ppa.diepxuan.com/install.sh | bash -s -- --repository-only
+```
+
+Kiểm tra cache trạng thái CDN:
+
+```bash
+curl -sI https://ppa.diepxuan.com/dists/trixie/main/binary-amd64/Packages.gz \
+  | grep -iE "age:|cache-control|cf-cache"
+```

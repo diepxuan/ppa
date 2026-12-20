@@ -57,6 +57,24 @@ ensure_gnupg() {
     fi
 }
 
+# apt-get update có thể gặp index lệch cache CDN ngay sau khi publish
+# ("File has unexpected size ... Mirror sync in progress?"). Thử lại vài lần
+# thay vì làm hỏng cả cài đặt.
+apt_update_with_retry() {
+    local attempt
+    for attempt in 1 2 3; do
+        if run_as_sudo apt-get update; then
+            return 0
+        fi
+        if [[ "$attempt" -lt 3 ]]; then
+            echo "apt-get update lỗi (có thể do cache CDN lệch), thử lại $((attempt + 1))/3..."
+            sleep 5
+        fi
+    done
+    echo "Error: apt-get update failed after 3 attempts." >&2
+    return 1
+}
+
 detect_codename() {
     local codename=""
 
@@ -156,7 +174,7 @@ verify_index() {
         --keyring "$keyring" --verify "$inrelease" >/dev/null 2>&1; then
         echo "Error: InRelease signature verification failed." >&2
         rm -rf "$gnupg_home"
-        exit 1
+        return 1
     fi
 
     release_file="$tmp_dir/Release"
@@ -164,7 +182,7 @@ verify_index() {
         --keyring "$keyring" --output "$release_file" --decrypt "$inrelease" >/dev/null 2>&1; then
         echo "Error: cannot read signed Release." >&2
         rm -rf "$gnupg_home"
-        exit 1
+        return 1
     fi
     rm -rf "$gnupg_home"
 
@@ -179,10 +197,29 @@ verify_index() {
         echo "Error: $index_relpath hash mismatch against signed Release." >&2
         echo "Expected: ${expected:-unknown}" >&2
         echo "Actual:   $actual" >&2
-        exit 1
+        return 1
     fi
 
     echo "Verified InRelease signature and index digest."
+    return 0
+}
+
+# CDN (Cloudflare) cache Packages.gz 4 giờ, lâu hơn InRelease (600s) và
+# thay đổi theo từng lần publish. Trong cửa sổ đó, InRelease mới có digest
+# mới nhưng index còn bản cũ → hash mismatch. Thêm query param để buộc CDN
+# MISS, lấy bản từ origin; chỉ áp cho http(s), giữ nguyên URL file:// cho
+# test local.
+cache_buster_url() {
+    local url="$1"
+    if [[ "$url" == http://* || "$url" == https://* ]]; then
+        if [[ "$url" == *"?"* ]]; then
+            printf '%s&cb=%s%s\n' "$url" "$RANDOM" "$RANDOM"
+        else
+            printf '%s?cb=%s%s\n' "$url" "$RANDOM" "$RANDOM"
+        fi
+    else
+        printf '%s\n' "$url"
+    fi
 }
 
 # Cài keyring bằng package diepxuan-archive-keyring.
@@ -217,53 +254,77 @@ install_archive_keyring() {
 
     echo "Verifying $REPO_URL for $CODENAME/$arch..."
     inrelease="$tmp_dir/InRelease"
-    download_file "$base_url/InRelease" "$inrelease"
 
-    if try_download_file "$index_dir/Packages.gz" "$tmp_dir/Packages.gz" 2>/dev/null; then
-        gzip -dc "$tmp_dir/Packages.gz" > "$tmp_dir/Packages"
-        packages_rel="main/binary-$arch/Packages.gz"
-        packages_file="$tmp_dir/Packages.gz"
-    elif try_download_file "$index_dir/Packages" "$tmp_dir/Packages" 2>/dev/null; then
-        packages_rel="main/binary-$arch/Packages"
-        packages_file="$tmp_dir/Packages"
-    else
-        echo "Error: cannot download package index from $index_dir" >&2
+    local attempt verified=false
+    for attempt in 1 2 3; do
+        if [[ "$attempt" -gt 1 ]]; then
+            echo "Retry $attempt/3: tải lại InRelease + index (bỏ qua cache CDN)..."
+            rm -rf "$tmp_dir/extract"
+        fi
+
+        download_file "$(cache_buster_url "$base_url/InRelease")" "$inrelease"
+
+        if try_download_file "$(cache_buster_url "$index_dir/Packages.gz")" "$tmp_dir/Packages.gz" 2>/dev/null; then
+            gzip -dc "$tmp_dir/Packages.gz" > "$tmp_dir/Packages"
+            packages_rel="main/binary-$arch/Packages.gz"
+            packages_file="$tmp_dir/Packages.gz"
+        elif try_download_file "$(cache_buster_url "$index_dir/Packages")" "$tmp_dir/Packages" 2>/dev/null; then
+            packages_rel="main/binary-$arch/Packages"
+            packages_file="$tmp_dir/Packages"
+        else
+            echo "Error: cannot download package index from $index_dir" >&2
+            exit 1
+        fi
+
+        metadata=$(package_metadata "$tmp_dir/Packages")
+        if [[ -z "$metadata" ]]; then
+            echo "Error: diepxuan-archive-keyring not found for $CODENAME/$arch" >&2
+            echo "This codename may not be published yet." >&2
+            exit 1
+        fi
+        filename=${metadata%%$'\t'*}
+        expected_sha=${metadata##*$'\t'}
+
+        deb_path="$tmp_dir/diepxuan-archive-keyring.deb"
+        if ! try_download_file "$(cache_buster_url "$REPO_URL/$filename")" "$deb_path" 2>/dev/null; then
+            echo "Error: cannot download $filename (index và PPA có thể đang lệch cache)." >&2
+            continue
+        fi
+        if [[ "$(sha256_of "$deb_path")" != "$expected_sha" ]]; then
+            echo "Error: SHA256 mismatch for $filename (index/deb lệch cache)." >&2
+            continue
+        fi
+
+        mkdir -p "$tmp_dir/extract"
+        if ! dpkg-deb -x "$deb_path" "$tmp_dir/extract" >/dev/null 2>&1; then
+            echo "Error: cannot extract $filename." >&2
+            exit 1
+        fi
+        keyring_file="$tmp_dir/extract/usr/share/keyrings/diepxuan.gpg"
+        if [[ ! -f "$keyring_file" ]]; then
+            echo "Error: $filename does not contain the keyring." >&2
+            exit 1
+        fi
+
+        fingerprint=$(fingerprint_of "$keyring_file")
+        if [[ "$fingerprint" != "$EXPECTED_KEY_FINGERPRINT" ]]; then
+            echo "Error: keyring fingerprint mismatch in package." >&2
+            echo "Expected: $EXPECTED_KEY_FINGERPRINT" >&2
+            echo "Actual:   ${fingerprint:-unknown}" >&2
+            exit 1
+        fi
+
+        if verify_index "$inrelease" "$keyring_file" "$packages_file" "$packages_rel" "$tmp_dir"; then
+            verified=true
+            break
+        fi
+    done
+
+    if [[ "$verified" != "true" ]]; then
+        echo "Error: không xác minh được index sau 3 lần thử." >&2
+        echo "PPA có thể đang publish dở, hoặc CDN cache lệch — thử lại sau ít phút." >&2
         exit 1
     fi
-
-    metadata=$(package_metadata "$tmp_dir/Packages")
-    if [[ -z "$metadata" ]]; then
-        echo "Error: diepxuan-archive-keyring not found for $CODENAME/$arch" >&2
-        echo "This codename may not be published yet." >&2
-        exit 1
-    fi
-    filename=${metadata%%$'\t'*}
-    expected_sha=${metadata##*$'\t'}
-
-    deb_path="$tmp_dir/diepxuan-archive-keyring.deb"
-    download_file "$REPO_URL/$filename" "$deb_path"
-    if [[ "$(sha256_of "$deb_path")" != "$expected_sha" ]]; then
-        echo "Error: SHA256 mismatch for $filename" >&2
-        exit 1
-    fi
-
-    mkdir -p "$tmp_dir/extract"
-    dpkg-deb -x "$deb_path" "$tmp_dir/extract" >/dev/null 2>&1
-    keyring_file="$tmp_dir/extract/usr/share/keyrings/diepxuan.gpg"
-    if [[ ! -f "$keyring_file" ]]; then
-        echo "Error: $filename does not contain the keyring." >&2
-        exit 1
-    fi
-
-    fingerprint=$(fingerprint_of "$keyring_file")
-    if [[ "$fingerprint" != "$EXPECTED_KEY_FINGERPRINT" ]]; then
-        echo "Error: keyring fingerprint mismatch in package." >&2
-        echo "Expected: $EXPECTED_KEY_FINGERPRINT" >&2
-        echo "Actual:   ${fingerprint:-unknown}" >&2
-        exit 1
-    fi
-
-    verify_index "$inrelease" "$keyring_file" "$packages_file" "$packages_rel" "$tmp_dir"
 
     # Dùng apt (không phải `dpkg -i`) để dependency của package được resolve.
     # Bản 1.0.3 đã publish còn Depends lsb-release/curl/gnupg; `dpkg -i` để
@@ -322,7 +383,7 @@ repo_line="deb [signed-by=$KEYRING_PATH] $REPO_URL $CODENAME main"
 echo "Configuring repository: $repo_line"
 printf '%s\n' "$repo_line" | run_as_sudo tee "$SOURCES_LIST_PATH" >/dev/null
 
-run_as_sudo apt-get update
+apt_update_with_retry
 
 if [[ "$REPOSITORY_ONLY" == "false" ]]; then
     run_as_sudo apt install ductn -y --purge --auto-remove
