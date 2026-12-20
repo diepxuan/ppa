@@ -1,21 +1,23 @@
 Package: diepxuan-archive-keyring
-Version: 1.0.3+ubuntu~18.04
+Version: 1.0.4+ubuntu~18.04
 Architecture: all
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
-Installed-Size: 21
-Depends: curl, gnupg, lsb-release, apt-transport-https, dpkg
+Installed-Size: 18
 Homepage: https://github.com/diepxuan/diepxuan-archive-keyring
 Priority: optional
 Section: misc
-Filename: pool/main/d/diepxuan-archive-keyring/diepxuan-archive-keyring_1.0.3+ubuntu~18.04_all.deb
-Size: 5296
-SHA256: 56e124afb0840935bd57e23318604f52f698feda000c082d8285569bbc52bd13
-SHA1: f56a53b33e5d35788d6f9364cb8a71213ad1b85b
-MD5sum: ea5a37e1f7c5cb16a1e7c6574be83032
-Description: DiepXuan Microsoft APT repository setup
-  This package adds Microsoft APT repository and GPG key to the system.
-  It enables installation of msodbcsql18, unixodbc-dev and other
-  Microsoft packages for PHP SQL Server extensions.
+Filename: pool/main/d/diepxuan-archive-keyring/diepxuan-archive-keyring_1.0.4+ubuntu~18.04_all.deb
+Size: 6080
+SHA256: 13a3bfefe1025e4d48321a54d47b0493f881b92063b7c7fee1d3580f27abf2f6
+SHA1: 90cf02310e73613d250f2b0c57d39f716860a1f7
+MD5sum: b1dca3e3131c8eaafb868db2ba86219c
+Description: DiepXuan PPA archive keyring
+  Installs the DiepXuan PPA signing key at
+  /usr/share/keyrings/diepxuan.gpg, the keyring referenced by
+  /etc/apt/sources.list.d/diepxuan.list.
+  .
+  This package ships only the keyring. The APT source list is owned by
+  install.sh; the package never writes, replaces or removes it.
 
 Package: diepxuan-repositories
 Version: 1.0.2+ubuntu~18.04
