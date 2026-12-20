@@ -46,14 +46,23 @@ C8BD5D6C638E8A11938929267E0EC917A5074BD3
 
 ## 3. Checklist khi sửa GPG key logic
 
+Kiến trúc: `diepxuan-archive-keyring` sở hữu keyring
+(`/usr/share/keyrings/diepxuan.gpg`); `install.sh` sở hữu sources.list
+(`/etc/apt/sources.list.d/diepxuan.list`) và cài package để có keyring.
+
 Phải đảm bảo installer:
 
-1. Tải key từ nguồn chính thức.
-2. Kiểm tra fingerprint key tải về.
-3. Không tin keyring local chỉ vì file tồn tại.
-4. Refresh keyring nếu fingerprint sai hoặc thiếu.
-5. Dùng `signed-by=/usr/share/keyrings/diepxuan.gpg` trong source list.
-6. Báo lỗi rõ nếu fingerprint không khớp.
+1. Tải `InRelease` + index từ HTTPS, đối chiếu SHA256 `.deb`.
+2. Trích keyring trong `.deb` và so fingerprint với hằng số ghim.
+3. Xác minh chữ ký `InRelease` bằng chính keyring đó + hash index khớp digest đã ký.
+4. Cài keyring bằng package (`apt-get install`), không tự ghi keyring.
+5. Ép `--reinstall` nếu package đã có nhưng keyring khác bản của package.
+6. Dùng `signed-by=/usr/share/keyrings/diepxuan.gpg` trong source list.
+7. Không xoá `sources.list` khi package purge; không ship file đó trong `.deb`.
+8. Báo lỗi rõ nếu fingerprint/hash không khớp.
+
+Khi sửa keyring: đổi `src/keyrings/diepxuan.gpg` trong repo
+`diepxuan-archive-keyring` (file tĩnh), không export từ secret CI.
 
 ## 4. Test giả lập an toàn
 

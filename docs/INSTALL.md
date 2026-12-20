@@ -14,12 +14,14 @@ Lệnh trên sẽ:
 
 1. Xác định distro codename.
 2. Cài `gnupg` nếu hệ Debian/Ubuntu chưa có `gpg`.
-3. Tải GPG public key.
-4. Kiểm tra fingerprint của key.
-5. Cài hoặc refresh keyring tại `/usr/share/keyrings/diepxuan.gpg`.
-6. Ghi APT source tại `/etc/apt/sources.list.d/diepxuan.list`.
-7. Chạy `apt-get update`.
-8. Cài package `ductn`.
+3. Tải `InRelease` + index của đúng codename/architecture.
+4. Lấy `.deb` của `diepxuan-archive-keyring` từ index, đối chiếu SHA256.
+5. Trích keyring trong `.deb`, kiểm fingerprint với hằng số ghim.
+6. Xác minh chữ ký `InRelease` bằng chính keyring đó, đối chiếu SHA256 của index với digest trong `Release` đã ký.
+7. Cài package `diepxuan-archive-keyring` — package ghi keyring `/usr/share/keyrings/diepxuan.gpg`.
+8. Ghi APT source tại `/etc/apt/sources.list.d/diepxuan.list` (installer sở hữu).
+9. Chạy `apt-get update`.
+10. Cài package `ductn`.
 
 ## 2. Chỉ thêm repository
 
@@ -53,20 +55,17 @@ wget -qO- https://ppa.diepxuan.com/install.sh | bash -s -- --repository-only
 
 Chỉ dùng cách thủ công khi cần debug hoặc khi installer không phù hợp với môi trường hiện tại.
 
+Keyring thuộc sở hữu của package `diepxuan-archive-keyring`; không nên ghi đè
+bằng tay, nếu không `dpkg` sẽ báo file bị sửa.
+
 ### 4.1. Cài dependency
 
 ```bash
 sudo apt-get update
-sudo apt-get install -y gnupg curl
+sudo apt-get install -y gnupg curl ca-certificates
 ```
 
-### 4.2. Tải và cài keyring
-
-```bash
-curl -fsSL https://ppa.diepxuan.com/key.gpg | sudo gpg --dearmor -o /usr/share/keyrings/diepxuan.gpg
-```
-
-### 4.3. Thêm source list
+### 4.2. Thêm source list
 
 Thay `<codename>` bằng codename của hệ điều hành, ví dụ `bookworm`, `bullseye`, `jammy`, `noble`.
 
@@ -80,10 +79,24 @@ Ví dụ Debian 12 Bookworm:
 echo "deb [signed-by=/usr/share/keyrings/diepxuan.gpg] https://ppa.diepxuan.com bookworm main" | sudo tee /etc/apt/sources.list.d/diepxuan.list
 ```
 
-### 4.4. Cập nhật APT index
+### 4.3. Cập nhật APT index
 
 ```bash
 sudo apt-get update
+```
+
+### 4.4. Cài keyring từ package
+
+Cách đúng để có keyring là cài package (installer làm bước này tự động):
+
+```bash
+sudo apt-get install diepxuan-archive-keyring
+```
+
+Sau khi package cài, kiểm tra keyring do package quản lý:
+
+```bash
+dpkg -S /usr/share/keyrings/diepxuan.gpg
 ```
 
 ## 5. GPG key chuẩn
@@ -141,8 +154,10 @@ Nếu cần gỡ repository khỏi máy:
 
 ```bash
 sudo rm -f /etc/apt/sources.list.d/diepxuan.list
-sudo rm -f /usr/share/keyrings/diepxuan.gpg
+sudo apt-get purge diepxuan-archive-keyring
 sudo apt-get update
 ```
 
-Lưu ý: thao tác này chỉ gỡ cấu hình repository và keyring, không tự gỡ các package đã cài từ repository.
+Lưu ý: thao tác này chỉ gỡ cấu hình repository và keyring, không tự gỡ các
+package đã cài từ repository. Gỡ tay file keyring là sai vì file thuộc sở hữu
+package, `apt-get purge` là cách đúng.

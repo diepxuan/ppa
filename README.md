@@ -82,13 +82,22 @@ Fingerprint: C8BD 5D6C 638E 8A11 9389 2926 7E0E C917 A507 4BD3
 
 Installer sẽ:
 
-1. Tải public key từ `https://ppa.diepxuan.com/key.gpg`.
-2. Kiểm tra fingerprint của key tải về.
-3. Cài hoặc refresh keyring tại `/usr/share/keyrings/diepxuan.gpg`.
-4. Ghi APT source vào `/etc/apt/sources.list.d/diepxuan.list`.
-5. Chạy `apt-get update`.
+1. Tải `InRelease` + index của đúng codename/architecture từ `https://ppa.diepxuan.com`.
+2. Lấy `.deb` của `diepxuan-archive-keyring` từ index, đối chiếu SHA256.
+3. Trích keyring trong `.deb`, kiểm fingerprint với hằng số ghim.
+4. Xác minh chữ ký `InRelease` bằng chính keyring đó, rồi đối chiếu SHA256 của index với digest trong `Release` đã ký.
+5. Cài `diepxuan-archive-keyring` bằng `apt` — keyring tại `/usr/share/keyrings/diepxuan.gpg` do **package** quản lý (`dpkg -S` báo package).
+6. Ghi APT source vào `/etc/apt/sources.list.d/diepxuan.list` (file này do installer sở hữu, package không ghi/xoá).
+7. Chạy `apt-get update`.
 
-Điểm quan trọng: installer không chỉ kiểm tra file keyring có tồn tại hay không. Installer kiểm tra fingerprint thực tế để tránh lỗi key cũ hoặc sai key.
+Điểm quan trọng: keyring là artifact cố định do package `diepxuan-archive-keyring` ship, không sinh lại mỗi lần build (binding signature không đổi). Installer không tự ghi keyring; nó cài package và để package làm việc đó.
+
+Kiểm tra keyring trên máy:
+
+```bash
+dpkg -S /usr/share/keyrings/diepxuan.gpg
+gpg --show-keys --with-fingerprint --keyid-format long /usr/share/keyrings/diepxuan.gpg
+```
 
 ## Kiểm tra nhanh
 
@@ -131,13 +140,16 @@ curl -fsSL https://ppa.diepxuan.com/install.sh | bash -s -- --repository-only
 sudo apt-get update
 ```
 
-Nếu máy đang có keyring cũ, có thể reset thủ công:
+Nếu máy đang có keyring cũ hoặc keyring bị ghi đè, installer sẽ tự cài lại
+package để trả file về bản của package:
 
 ```bash
-sudo rm -f /usr/share/keyrings/diepxuan.gpg
 curl -fsSL https://ppa.diepxuan.com/install.sh | bash -s -- --repository-only
 sudo apt-get update
 ```
+
+Không nên xoá tay keyring: nó thuộc sở hữu của package, muốn reset thì
+`sudo apt-get install --reinstall diepxuan-archive-keyring`.
 
 Xem hướng dẫn chi tiết tại:
 

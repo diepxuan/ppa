@@ -80,8 +80,9 @@ ppa/
 ├── dists/<codename>/    InRelease, Release, Release.gpg, main/binary-<arch>/
 ├── pool/main/<letter>/<package>/<package>_<version>_<arch>.deb
 ├── lists/               *_microsoft_*_Packages + _<codename>_lastseen
-├── keyrings/            diepxuan.gpg, MicrosoftGPGKey*.gpg, microsoft*.asc
-├── key.gpg              public key publish cho client
+├── keyrings/            MicrosoftGPGKey*.gpg, microsoft*.asc (verify upstream)
+│                        diepxuan.gpg = keyring PPA, cùng bytes key.gpg
+├── key.gpg              public key publish cho client (cố định)
 ├── Release.gpg          chữ ký của chính file key
 ├── install.sh           installer, có kiểm tra fingerprint
 ├── src/                 8 submodule (xem §4)
@@ -241,12 +242,24 @@ apt-get  ── verify dists/<codename>/InRelease
 key.gpg                              → C8BD5D6C638E8A11938929267E0EC917A5074BD3
 keyrings/diepxuan.gpg                → C8BD5D6C638E8A11938929267E0EC917A5074BD3
 install.sh EXPECTED_KEY_FINGERPRINT  → C8BD5D6C638E8A11938929267E0EC917A5074BD3
+package diepxuan-archive-keyring      → cùng keyring (file tĩnh src/keyrings/)
 dists/*/InRelease                    → 10/10 Good signature
 ```
 
-Installer so fingerprint của **key tải về** và của **keyring đã cài**, không
-chỉ kiểm tra file tồn tại. Đây là điểm sửa so với script cũ, xem
-`docs/TROUBLESHOOTING.md` §1.
+Sở hữu (từ 2026-12-20):
+
+- `diepxuan-archive-keyring` **sở hữu keyring** `/usr/share/keyrings/diepxuan.gpg`.
+  Keyring là file tĩnh trong repo nguồn, không export từ secret CI → binding
+  không đổi giữa các lần build (sqv Debian 13 đòi binding có hiệu lực tại thời
+  điểm chữ ký InRelease).
+- `install.sh` **sở hữu** `/etc/apt/sources.list.d/diepxuan.list`, và cài
+  package để lấy keyring. Package không ship/ghi/xoá file sources.list.
+- `install.sh` bootstrap khi chưa có PPA: tải InRelease + index HTTPS, lấy
+  `.deb`, so SHA256, trích keyring, so fingerprint với hằng số ghim, verify
+  chữ ký InRelease bằng keyring đó + hash index khớp digest đã ký, rồi
+  `apt-get install` (resolve dependency; `--reinstall` nếu keyring lệch).
+- `gpg-setup` action **không** export key.gpg nữa; `gpgsetup.yml` cũng không
+  export — key công khai chỉ đổi khi sửa file tĩnh + bump package.
 
 Cấm commit private key. `key.gpg`, `Release.gpg`, `keyrings/*.gpg` đều là
 public key — commit bình thường.
@@ -267,14 +280,21 @@ conf/updates-ms   allowlist: msodbcsql18, unixodbc-dev, libc6, libstdc++6,
 Chỉ 5/10 codename bật `Update` (bullseye, bookworm, noble, oracular, plucky).
 5 codename còn lại bị comment: buster, trixie, bionic, focal, jammy.
 
-Hai điểm cần biết:
+Điểm cần biết:
 
-- `trixie-microsoft` dùng `VerifyRelease: blindtrust` kèm comment giải thích
-  Microsoft đổi key sang `EE4D7792F748182B`. Đây là ngoại lệ có chủ đích,
-  không phải cấu hình thiếu.
+- `trixie-microsoft` (từ 2026-12-20) dùng
+  `VerifyRelease: EB3E94ADBE1229CF|EE4D7792F748182B` — cả hai key có trong
+  `keyrings/` và được publish job import vào `GNUPGHOME`; không còn
+  `blindtrust`.
 - `lists/` giữ index Microsoft đã tải (`*_microsoft_*_Packages`) và file
   `_<codename>_lastseen` để reprepro biết đã xử lý tới đâu. 5 file lastseen
   khớp đúng 5 codename bật Update.
+
+reprepro không có option chọn keyring theo distribution: nó dùng **toàn bộ**
+key trong `GNUPGHOME` để verify Release upstream (`VerifyRelease`) và secret
+key trong đó để ký Release/InRelease (`SignWith: 7E0EC917A5074BD3`). Vì vậy
+keyring Microsoft được import vào cùng `GNUPGHOME` với secret key PPA
+(action `gpg-setup` import secret key vào `~/.gnupg`).
 
 ---
 
@@ -285,7 +305,7 @@ Chỉ có 2 file, khác với danh sách trong tài liệu cũ:
 | File | Vai trò | Trigger |
 |---|---|---|
 | `main.yml` | Điều phối build matrix theo submodule thay đổi | push/PR `main`, `workflow_dispatch` |
-| `gpgsetup.yml` | Gia hạn GPG key, export `key.gpg` + `keyrings/diepxuan.gpg`, push | chỉ `workflow_dispatch` |
+| `gpgsetup.yml` | Gia hạn GPG key (không export key.gpg — key công khai là artifact cố định) | chỉ `workflow_dispatch` |
 
 `main.yml` bỏ qua path `**.md`, `docs/**`, chính nó. `concurrency` cancel
 theo ref. `package-build` cần `contents: write` để CI commit `.deb` trở lại.

@@ -371,7 +371,7 @@ plucky); 5 codename còn lại bị comment.
 | File | Vai trò | Trigger |
 |---|---|---|
 | `.github/workflows/main.yml` | Điều phối build đa distro | push/PR `main`, `workflow_dispatch` |
-| `.github/workflows/gpgsetup.yml` | Gia hạn key, export `key.gpg` | chỉ `workflow_dispatch` |
+| `.github/workflows/gpgsetup.yml` | Gia hạn key (không export `key.gpg`) | chỉ `workflow_dispatch` |
 | `.github/workflows/docs-check.yml` | Bảng version khớp index | push/PR đổi `docs/`, `scripts/`, `dists/` |
 | `.github/workflows/reprepro-remove.yml` | Xoá package khỏi codename | chỉ `workflow_dispatch`, `dry_run` mặc định `true` |
 
@@ -529,6 +529,11 @@ Kỳ vọng sau một lần publish thành công: `pool` và index cùng số fi
   `concurrency` với group cố định để serialize — xem MAX-PARALLEL.md §5.2.
 - Không commit private key. `key.gpg`, `Release.gpg`, `keyrings/*.gpg` là
   public key — commit bình thường.
+- Không export key công khai từ secret CI: keyring thuộc package
+  `diepxuan-archive-keyring` (file tĩnh) và `key.gpg` của repo này; export
+  mỗi lần build làm binding churn và sqv Debian 13 từ chối InRelease cũ.
+- `install.sh` cài keyring qua package, không tự ghi `/usr/share/keyrings`;
+  file `sources.list` do `install.sh` sở hữu, package không ship/xoá.
 - Không chạy `reprepro-remove` với `dry_run=false` mà chưa xem dry-run trước.
 - Không probe EOL bằng một URL duy nhất rồi kết luận — xem bẫy 8 và 9.
 

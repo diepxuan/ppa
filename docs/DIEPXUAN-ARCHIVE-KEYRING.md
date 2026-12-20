@@ -1,3 +1,23 @@
+
+> **Cập nhật 2026-12-20 — đã chốt và triển khai.** Package trở thành chủ sở
+> hữu keyring thay vì chia quyền hay để `install.sh` làm chủ. Nội dung dưới
+> đây giữ nguyên làm hồ sơ phân tích lúc 2026-12-12; các điểm đã đổi:
+>
+> - Package **chỉ ship** `/usr/share/keyrings/diepxuan.gpg` — file keyring
+>   tĩnh trong repo nguồn (`src/keyrings/diepxuan.gpg`), không export từ
+>   secret CI. Bỏ `etc/apt/sources.list.d/diepxuan.list` khỏi package;
+>   `install.sh` sở hữu file đó, package không ghi/xoá.
+> - `install.sh` không tự ghi keyring nữa: bootstrap qua index HTTPS (so
+>   SHA256, fingerprint, verify InRelease bằng keyring trong `.deb`), rồi
+>   cài `diepxuan-archive-keyring`.
+> - `Description`, `README` đã sửa đúng chức năng DiepXuan PPA; `postinst`
+>   chạy `apt-get update` khi PPA đã cấu hình.
+> - `preinst`/`postrm` dùng `dpkg-maintscript-helper` để nâng cấp từ 1.0.3
+>   giữ nguyên `sources.list` (không để lại obsolete conffile bị purge xoá).
+> - Version: push/PR lấy từ `debian/changelog`; chỉ release/tag mới override.
+> - Đề xuất ở §6 và phần "Mô tả vẫn nói Microsoft" ở §2: đã thực hiện, trừ
+>   việc gộp/đổi tên hai package (chưa làm).
+
 # diepxuan-archive-keyring — chức năng thực tế
 
 **Phân tích ngày:** 2026-12-12
