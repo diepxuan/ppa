@@ -40,19 +40,19 @@ Description: DiepXuan Microsoft APT repository setup
 
 Package: ductn
 Source: diepxuan
-Version: 5.8.12+ubuntu~25.04
+Version: 5.8.13+ubuntu~25.04
 Architecture: amd64
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
-Installed-Size: 15732
+Installed-Size: 15736
 Depends: ductn-ll (>= 1.0.0), net-tools, jq, curl, bash-completion, openssl, unzip, apt-transport-https, sudo, dnsutils, lsof, locales
 Homepage: https://ppa.diepxuan.com
 Priority: optional
 Section: devel
-Filename: pool/main/d/diepxuan/ductn_5.8.12+ubuntu~25.04_amd64.deb
-Size: 15903490
-SHA256: cb8d3a8ad56de2daf0e4a0f1c98ff549e15df0625baeab5ea92efc15c8018a90
-SHA1: e480244c542c23de62a0a469afcbb97257d9640b
-MD5sum: 3bc2379f0b982eeb46fdfba32ed136e1
+Filename: pool/main/d/diepxuan/ductn_5.8.13+ubuntu~25.04_amd64.deb
+Size: 15906744
+SHA256: e38a8aa5247dffc2ceebd52576adf84b492246740f522214d4c9e03d01adfddb
+SHA1: 63c5764644821ff9214435a6a616a0d494e34e47
+MD5sum: 07b5a77c71c852b9d8a1966a42fef9b8
 Description: DiepXuan super package
   Private package for DiepXuan Co.,Ltd
   Building by Tran Ngoc Duc
@@ -115,7 +115,7 @@ Description: DiepXuan Magento 2 CLI wrapper
 
 Package: lar
 Source: diepxuan
-Version: 5.8.12+ubuntu~25.04
+Version: 5.8.13+ubuntu~25.04
 Architecture: all
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 Installed-Size: 14
@@ -123,17 +123,17 @@ Depends: ductn-lar
 Homepage: https://ppa.diepxuan.com
 Priority: optional
 Section: devel
-Filename: pool/main/d/diepxuan/lar_5.8.12+ubuntu~25.04_all.deb
-Size: 7392
-SHA256: d7a62fc3fca63118e8a75a6324d00df450a7977a91d871b4c38eb9470a299096
-SHA1: c5f2d03bab1eb29c9115120bc2403f2f9faa5ad5
-MD5sum: 40513ce6284c1ff351d8c8a04b8aeaa8
+Filename: pool/main/d/diepxuan/lar_5.8.13+ubuntu~25.04_all.deb
+Size: 7496
+SHA256: 6fe8868fefb6a1001b505ed04fb1d2ba1ab24ac3bac774df1342b2c4ba106399
+SHA1: 7f0834f74037a5984fbdcaa35dba909366e966a8
+MD5sum: 87f9632d77e9990477721e11b5743161
 Description: Transitional package for ductn-lar
  This package safely migrates existing lar installations to ductn-lar.
 
 Package: m2
 Source: diepxuan
-Version: 5.8.12+ubuntu~25.04
+Version: 5.8.13+ubuntu~25.04
 Architecture: all
 Maintainer: Tran Ngoc Duc <ductn@diepxuan.com>
 Installed-Size: 14
@@ -141,11 +141,11 @@ Depends: ductn-m2
 Homepage: https://ppa.diepxuan.com
 Priority: optional
 Section: devel
-Filename: pool/main/d/diepxuan/m2_5.8.12+ubuntu~25.04_all.deb
-Size: 7390
-SHA256: f8a7ec93b3b32b26a03f8107c59b9e1ca0663f30acd215a8a23efb5c15e42097
-SHA1: 542dbc4104e76791d5786c535ad1f13a24fd560f
-MD5sum: 5be32001b8e9eff2e21cf1c6695866f8
+Filename: pool/main/d/diepxuan/m2_5.8.13+ubuntu~25.04_all.deb
+Size: 7496
+SHA256: ab3b2e0ae82715f3592d82c33441d5861a49254db23dd5842ed2b32b3a750f27
+SHA1: f588e8317e634b4c4ad10c082c3ac302801312d8
+MD5sum: db6c0093d6fce300e334cc6892d8a992
 Description: Transitional package for ductn-m2
  This package safely migrates existing m2 installations to ductn-m2.
 
